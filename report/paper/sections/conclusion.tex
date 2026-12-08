@@ -1,0 +1,30 @@
+\section{Conclusion}
+Fine-tuning MACE-MP-0b3-medium on a few hundred antiperovskite frames removes most of its force error on the
+compositions it sees (49.5 to 11.8~meV/\AA{} at 200 frames), but only about a fifth on held-out compositions,
+almost all of it on the SCN compounds, and predicting zero force would still score better there. The clearest
+lesson is about evaluation: a model can improve on every per-frame metric, run stably in MD and reproduce AIMD
+pair distributions, and still get the sign of a decomposition energy wrong, because fine-tuning removed an
+error cancellation that the pretrained model relied on. Multihead replay of 1{,}000 pretraining structures
+repaired every held-out reaction sign in all three seeds at both budgets, at the cost of 18\% (3{,}632 frames)
+to 46\% (200 frames) of the held-out force gain; a matched single-head control did not. Other pretrained potentials are a strong baseline: GRACE-3L got all 42 signs right without training,
+although its forces are close to the zero-force baseline on seen frames and its training data could not be
+fully checked. For this chemistry we would first score pretrained potentials on a small DFT reaction test,
+label about 200 well-spread frames if fine-tuning is still needed (more for thermally disordered
+configurations), consider replay (three seeds, one base model), and check reaction signs on structures outside the
+training set before trusting any model on new compositions.
+
+\section*{Acknowledgements}
+The author thanks Nick Rolston and Qijun Hong for guidance. The DFT data were computed by the author in
+the Rolston Lab (ASU) with the VASP code, under a license provided by Qijun Hong. Fine-tuning and evaluation ran on the Sol supercomputer of ASU Research Computing. Claude and Codex were used through ASU's enterprise accounts. This report was written for MAE 551 (Dr.\ Houlong Zhuang, Fall 2026).
+
+\section*{Code and data availability}
+\begin{sloppypar}
+Code, split definitions, per-run metrics and figure scripts are at
+\url{https://github.com/rolston-lab-asu/mae551-antiperovskite-mlip}; the README gives the commands. The
+DFT data belong to the Rolston Lab (ASU) and were cleared for course use; raw frames are not in the
+repository. Trained models (about 4~GB) are kept on ASU's Sol cluster.
+\end{sloppypar}
+
+\section*{AI use}
+AI tools (Claude, Codex and ASU-hosted Voyager models) assisted with literature review, drafting, and checking numbers and citations.
+The author read, verified, and takes responsibility for all content.

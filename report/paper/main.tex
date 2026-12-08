@@ -1,0 +1,43 @@
+% MAE 551 final report -- layout follows "Attention Is All You Need" (Vaswani et al., NIPS 2017):
+% 10pt Times, 5.5in x 9in text block, numbered sections, natbib references.
+% Build:  latexmk -pdf main.tex   (from report/paper/)
+% Rubric weights: report/RUBRIC.md. Section text: sections/*.tex. Numbers only from FACTS.md or tables/*.tex.
+\documentclass[10pt]{article}
+\usepackage[letterpaper, textwidth=5.5in, textheight=9in, top=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[numbers,sort&compress]{natbib}
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{1.5pt}
+\usepackage{graphicx,booktabs,amsmath,xcolor,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[version=4]{mhchem}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\definecolor{seenc}{HTML}{0072B2}
+\definecolor{heldc}{HTML}{D55E00}
+
+\newcommand{\todo}[1]{\par\noindent\fcolorbox{red}{red!5}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small\textbf{TODO:} #1}}\par}
+\newcommand{\NEEDNUM}[1]{\textcolor{red}{[NEED: #1]}}
+\graphicspath{{../../results/figures/report/}}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.75}
+
+\title{Fine-Tuning a Foundation Interatomic Potential for Antiperovskites:\\ Data Budgets and a Lost Error Cancellation}
+\author{Hithesh Rai Purushothama\\ School for Engineering of Matter, Transport and Energy (SEMTE)\\ Arizona State University \\ \url{https://github.com/rolston-lab-asu/mae551-antiperovskite-mlip}}
+\date{MAE 551, Fall 2026}
+
+\begin{document}
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}   % [Problem and Motivation, 15%]
+\input{sections/background}
+\input{sections/methods}        % [Understanding of Methods, 25%]
+\input{sections/results}        % [Results and Analysis, 30%]
+\input{sections/discussion}     % [Critical Thinking and Originality, 15%]
+\input{sections/conclusion}
+
+\bibliographystyle{unsrtnat}
+\bibliography{../literature/references}
+
+\end{document}

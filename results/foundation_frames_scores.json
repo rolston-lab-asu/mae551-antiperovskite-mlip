@@ -1,0 +1,30 @@
+{
+ "MACE-MP-0b3": {
+  "aimd_force_mae_meV_A": null,
+  "seen_force_mae_meV_A": 49.483367638361294,
+  "seen_n_frames": 1053,
+  "heldout_matched_force_mae_meV_A": 85.0929178960463,
+  "heldout_n_frames": 298
+ },
+ "GRACE-2L-OMAT": {
+  "aimd_force_mae_meV_A": 15.659052129214375,
+  "seen_force_mae_meV_A": 45.452501259628576,
+  "seen_n_frames": 1053,
+  "heldout_matched_force_mae_meV_A": 56.25812514684407,
+  "heldout_n_frames": 298
+ },
+ "GRACE-3L-OMAT-large-ft-AM": {
+  "aimd_force_mae_meV_A": 6.228563491173666,
+  "seen_force_mae_meV_A": 10.397153674554184,
+  "seen_n_frames": 1053,
+  "heldout_matched_force_mae_meV_A": 24.1392783887717,
+  "heldout_n_frames": 298
+ },
+ "mace-omat-0-medium": {
+  "aimd_force_mae_meV_A": 11.18722119258906,
+  "seen_force_mae_meV_A": 43.80183355874749,
+  "seen_n_frames": 1053,
+  "heldout_matched_force_mae_meV_A": 67.53661178376332,
+  "heldout_n_frames": 298
+ }
+}

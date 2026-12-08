@@ -1,0 +1,28 @@
+{
+  "model": "/scratch/USER/mae551/results/finetune/uni/n3632/seed2/uni_n3632_s2.model",
+  "model_sha256": "57585bbc5507c89693301ed6af9b98a3bda46144dbc79e88b40edfd264755ec6",
+  "dataset_sha256": "5788c7b9bc2e4e67672aea2368e0f965d6439f3cd2cd273de7fdd5b15c7f31bf",
+  "python": "3.12.15",
+  "ase": "3.29.0",
+  "torch": "2.5.1+cu124",
+  "mace": "0.3.17",
+  "device": "cuda",
+  "head": null,
+  "default_dtype": "float64",
+  "threads": 1,
+  "dispersion_added": false,
+  "geometry_policy": "Unchanged archived DFT static geometries; no MACE relaxation",
+  "metrics": {
+    "all": {
+      "count": 42,
+      "reaction_MAE_meV_per_atom": 15.693515531979404,
+      "reaction_RMSE_meV_per_atom": 22.622358787024293
+    },
+    "qc_pass": {
+      "count": 32,
+      "reaction_MAE_meV_per_atom": 13.542636091636597,
+      "reaction_RMSE_meV_per_atom": 19.455631667390147
+    }
+  },
+  "caution": "Raw total-energy offsets may differ by model reference convention. Balanced reaction energies cancel constant elemental offsets. These selected-reaction energies are not full convex-hull energies."
+}

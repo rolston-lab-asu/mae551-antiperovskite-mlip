@@ -1,0 +1,36 @@
+{
+ "scales": {
+  "pool_L2": 1.1050752907535386,
+  "pool_L1": 0.9453855034994818,
+  "pool_late30_L2": 0.44362169392046663,
+  "pool_late30_L1": 0.1507729856173347
+ },
+ "sets": {
+  "seen": {
+   "zero_shot_mae": 49.483367638361294,
+   "predict_zero_force_mae": 12.786912066714152,
+   "n_force_components": 75816,
+   "oracle_L2_scale": 0.10346351294838464,
+   "oracle_L1_scale": 0.024128500577617937,
+   "mae_pool_L2": 54.66627733898605,
+   "mae_pool_L1": 46.81670217399846,
+   "mae_pool_late30_L2": 24.343805263186038,
+   "mae_pool_late30_L1": 14.586733957294799,
+   "mae_oracle_L2": 13.559159637397972,
+   "mae_oracle_L1": 12.654042690408398
+  },
+  "heldout": {
+   "zero_shot_mae": 85.0929178960463,
+   "predict_zero_force_mae": 30.792018939369346,
+   "n_force_components": 18489,
+   "oracle_L2_scale": 0.21251196570784783,
+   "oracle_L1_scale": 0.03350309703523271,
+   "mae_pool_L2": 94.30394395598098,
+   "mae_pool_L1": 80.47463980415601,
+   "mae_pool_late30_L2": 45.29476564480331,
+   "mae_pool_late30_L1": 32.5365190978572,
+   "mae_oracle_L2": 34.528222028971925,
+   "mae_oracle_L1": 30.451482788300083
+  }
+ }
+}

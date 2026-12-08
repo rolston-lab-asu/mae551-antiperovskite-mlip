@@ -1,0 +1,267 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Seen compositions}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.88\linewidth]{fig1_learning_curves.pdf}
+  \caption{Learning curves. (a) Force MAE and (b) composition-centered energy MAE against the number of
+  fine-tuning frames (log--log). Blue: test frames of seen compositions; orange: held-out compositions,
+  scored on the matched last-20\% frames. Solid: full fine-tuning; dashed: frozen. Dotted: zero-shot.
+  Lines are means over 3 seeds; bands span the minimum and maximum.}
+  \label{fig:curves}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{Errors on all tests, mean over 3 seeds. $F$ MAE in meV/\AA; $E$ MAE is composition-centered, in
+  meV/atom; reaction MAE in meV/atom over the 30 seen and 12 held-out reactions; flips count reactions whose
+  predicted sign differs from DFT (of 42); AIMD $F$ is the force MAE on the $\approx$460~K \ce{Na3OCl} frames.
+  ``Held'' force and energy columns use the matched last-20\% frames (held-out reactions are the 12 static reactions). ``Frozen (5 layers)'' is \texttt{--freeze 5}
+  (Sec.~\ref{sec:methods}). Min--max over seeds is in \texttt{results/figures/report/seed\_spread.csv}.}
+  \label{tab:main}
+  \scriptsize
+  \setlength{\tabcolsep}{3.5pt}
+  \input{tables/main.tex}
+\end{table}
+
+Fine-tuning lowers the seen-composition force error at every budget (Fig.~\ref{fig:curves}, Table~\ref{tab:main}).
+With full fine-tuning it falls from 49.5~meV/\AA{} (zero-shot) to 20.3 at 100 frames, 11.8 at 200 frames and
+5.4 at 3{,}632 frames, a 9.1-fold reduction; frozen fine-tuning, which trains 14.9\% of the parameters,
+reaches 9.8 (5.0-fold). Neither curve has levelled off, so more data may further reduce the error on these
+compositions. At 25 frames, where each subset covers only 25 of the 56 compositions, the strategies cannot
+be separated (42.7 vs 43.5); from 50 frames on full fine-tuning is lower, and from 200 frames the seed bands
+no longer overlap (11.8 vs 16.7; seed ranges 11.3--12.3 and 16.0--17.6). The composition-centered energy
+improves less, from 8.9 to 5.4~meV/atom (full) and 6.7 (frozen), consistent with the loss weighting forces
+ten times more (Eq.~\ref{eq:loss}), which we did not vary.
+
+\subsection{Held-out compositions}
+
+On held-out compositions the gain is small and stops early (Fig.~\ref{fig:curves}a, orange). The held-out
+force MAE falls from 85.1 to 70.1 at 100 frames and 68.8 at 200 frames, then stays between 68.8 and 69.2 up
+to 3{,}632 frames, inside the seed ranges (66.2--71.3 overall), while the seen error keeps falling.
+Frozen fine-tuning reaches 75.9. The aggregate hides different behaviours (Fig.~\ref{fig:heldout}).
+\ce{K2OHX} is already accurate zero-shot (19.8~meV/\AA) and barely changes (19.1 full, 19.2 frozen). The SCN
+compounds, moved to the held-out set after the zero-shot evaluation, have the largest errors and provide
+almost all of the gain: \ce{Na3O(SCN)} falls from 134.5 to 82.1 (full; 84.6 frozen), \ce{Na3S(SCN)} from
+50.6 to 33.1 (40.4) and \ce{Na2OH(SCN)} from 133.0 to 107.3 (119.8), staying above 100 at every budget. The other
+held-out compositions (\ce{Li3OX}, \ce{Na3SeX}, \ce{Na3TeX}) are 5-atom cells with zero forces and are
+tested only by the reactions below. The held-out force MAE is therefore a statistic over 6 of the 15 held-out compositions (\ce{K2OHX} with X = Cl, Br, I and the three SCN compounds), and because the SCN family was moved to the held-out set after the zero-shot evaluation, the set was not chosen independently of model performance; the held-out force results describe this particular split, not a general rate of transfer.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.88\linewidth]{fig2_heldout_by_composition.pdf}
+  \caption{Held-out force MAE by composition group for (a) full and (b) frozen fine-tuning (matched
+  frames; mean and min--max over 3 seeds). Zero-shot values are dotted lines and diamonds at the left edge
+  (the \ce{Na2OH(SCN)} and \ce{Na3O(SCN)} diamonds are offset sideways because their values nearly
+  coincide). K$_2$OHX is a frame-weighted mean over X = Cl, Br, I.}
+  \label{fig:heldout}
+\end{figure}
+
+\paragraph{Is the held-out gain a rescaling, and is it accurate?} A single factor fitted to the zero-shot
+forces on the pool is $s = 1.105$ (least squares; the $L_1$-optimal scale is 0.945), so by the least-squares criterion the
+pretrained forces are about 10\% too small on these relaxation frames, as \citet{deng2025systematic} report. Applying it makes every test set worse (seen 49.5 to 54.7,
+matched held-out 85.1 to 94.3, AIMD 26.0 to 42.8~meV/\AA), so the held-out gain is not reproduced by one
+factor fitted on the pool. The pool frames are earlier in their relaxations than the test frames, so we
+repeated the control in the test regime (\texttt{scripts/force\_rescale\_regime.py}, no model run): fitted on
+the late 30\% of each pool run the scale is 0.44 (least squares) or 0.15 ($L_1$), and on the test frames
+themselves 0.10 (seen) and 0.21 (held-out). On near-equilibrium frames the pretrained forces are thus too
+large, not too small, because the DFT forces are small: predicting zero force scores 12.8 (seen) and
+30.8~meV/\AA{} (held-out). Fine-tuning (5.4 seen) beats this baseline on seen compositions but not on
+held-out ones (68.8), so the held-out gain should not be read as a model that is accurate there.
+
+\subsection{Reaction energies}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.88\linewidth]{fig3_downstream.pdf}
+  \caption{Downstream tests. (a) MAE of 42 decomposition-reaction energies (30 seen, 12 held-out
+  compositions). (b) Force MAE on 1{,}050 frames of \ce{Na3OCl} AIMD ($\approx$460~K), a seen composition in an
+  unseen thermal state. (c) Held-out reaction error by family at 3{,}632 frames, mean and min--max over
+  3 seeds. Styles as in Fig.~\ref{fig:curves}.}
+  \label{fig:downstream}
+\end{figure}
+
+For the 30 seen reactions the full-fine-tuning MAE falls from 25.5~meV/atom to a minimum of 8.9 at 200 frames
+and then rises to 12.6 at 3{,}632 frames (Fig.~\ref{fig:downstream}a, Table~\ref{tab:main}); the seed ranges
+(7.6--9.8 and 11.4--13.9) do not overlap. Frozen fine-tuning has the same shape (13.9, 17.5). Over the same
+budgets the centered energy MAE keeps falling, so selecting a model by it would not pick the best one for
+reactions. We have not isolated the cause of the rise; the number of epochs falls with the budget and was not
+controlled. The 12 held-out reactions improve from 51.8 to 36.1~meV/atom (full) and 31.4 (frozen) at
+3{,}632 frames, but the families move in opposite directions (Fig.~\ref{fig:downstream}c): the mean
+$|$error$|$ falls for \ce{Na3SeX} (58.3 to 23.3 full) and \ce{Na3TeX} (78.2 to 33.0), changes little for SCN
+(57.7 to 49.2), and rises for \ce{Li3OX} (12.8 to 38.8).
+
+\paragraph{Sign flips.} The zero-shot model gets one of 42 signs wrong, that of \ce{Na3O(CN)} (DFT
+0.7~meV/atom). Full fine-tuning on 3{,}632 frames averages 3.7 flips (frozen 6.0), 2.0 of them above
+10~meV/atom. Most flipped reactions have DFT energies near zero. Five are larger: \ce{K3OCl} ($-22.5$,
+at 25 frames) and \ce{K3OBr} (11.3, at 50 frames) flip only in seed 1, in both strategies;
+\ce{Na2OH(BF4)} ($-14.4$) mainly in frozen runs; \ce{Li3OCl} ($-14.7$) in every seed of both strategies from 200
+frames on; and \ce{Li3OBr} ($-25.7$) in every seed from 400 frames on and in 2 of 3 at 200. Our DFT values agree
+with the literature, which puts \ce{Li3OCl} 13.9--22~meV/atom and \ce{Li3OBr} 25.8~meV/atom above the
+decomposition products \citep{emly2013phase,fang2017cluster}. Both are metastable in DFT at 0~K, but the
+fine-tuned models predict them stable.
+
+\begin{table}[!htb]
+  \centering
+  \caption{Decomposition of the \ce{Li3OX} reaction error (meV/atom, mean over 3 seeds) for
+  \ce{Li3OX -> Li2O + LiX}. With $e$ the per-atom MACE$-$DFT energy error, the reaction error is the
+  reference term $(3e[\ce{Li2O}] + 2e[\ce{LiX}])/5$ minus the \ce{Li3OX} term $e[\ce{Li3OX}]$. Entries are
+  X = Cl / Br / I.}
+  \label{tab:li3ox}
+  \small
+  \begin{tabular}{lccc}
+    \toprule
+    Model & Reference term & \ce{Li3OX} term & Reaction error \\
+    \midrule
+    Zero-shot & 38.7 / 40.2 / 37.1 & 29.3 / 27.0 / 21.1 & 9.4 / 13.1 / 16.0 \\
+    Full, 100 & 0.6 / 1.0 / 0.5 & $-20.1$ / $-22.1$ / $-16.9$ & 20.7 / 23.1 / 17.3 \\
+    Full, 3{,}632 & $-1.6$ / 1.2 / 0.6 & $-35.2$ / $-46.6$ / $-34.4$ & 33.7 / 47.8 / 35.0 \\
+    Frozen, 3{,}632 & $-0.7$ / 2.7 / 0.5 & $-28.2$ / $-37.7$ / $-18.2$ & 27.5 / 40.4 / 18.7 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Beyond \ce{Li3OX}.} Family means hide single reactions that get worse. Counting reactions whose error exceeds the zero-shot error in at least two of three seeds (exploratory, made after the main results; \texttt{scripts/reaction\_cancellation.py}) gives, for full fine-tuning, 12 of 42 at 200 frames, 14 at 1{,}600 and 14 at 3{,}632 (frozen: 11, 14, 19), across \ce{Li3OX}, \ce{Na3OX}, molecular-anion and SCN compounds. Robust sign reversals (zero-shot sign right, fine-tuned wrong in two of three seeds, $|$DFT$|$ at least 10~meV/atom) are \ce{Li3OCl} and \ce{Li3OBr} in both strategies at 200, 1{,}600 and 3{,}632 frames, and \ce{Na2OH(BF4)} (DFT $-14.4$) with frozen fine-tuning only. Splitting the errors as in Table~\ref{tab:li3ox} (native energy reference) shows two patterns: references corrected while the compound shifts (\ce{Li3OX}; \ce{Na3O(BH4)}, \ce{Na3OCl}, \ce{Na3OI} with small DFT energies), and reference errors that grow (\ce{Na3OBr}, \ce{Na3OI}, \ce{Na3OF} at 3{,}632 frames; frozen \ce{Na2OH(BF4)} at 3{,}632). We did not test their cause.
+
+\paragraph{Why \ce{Li3OX} gets worse.} Table~\ref{tab:li3ox} splits the \ce{Li3OX} reaction error into a
+term from the references (\ce{Li2O}, \ce{LiX}, seen compositions) and a term from the held-out antiperovskite.
+The zero-shot model underbinds both, by about 37--40~meV/atom for the references and 21--29 for \ce{Li3OX};
+the errors largely cancel, leaving reaction errors of 9.4--16.0. Fine-tuning corrects the references
+(0.5--1.0 already at 100 frames) but shifts \ce{Li3OX} too far: it becomes overbound by 16.9--22.1~meV/atom at
+100 frames and 34.4--46.6 at 3{,}632, so the over-shift keeps growing after the references have converged.
+The cancellation is lost, and for \ce{Li3OCl} and \ce{Li3OBr} the reaction error (33.7 and 47.8) exceeds the
+DFT reaction energy (14.7 and 25.7). A constant per-element shift would cancel exactly in a balanced
+reaction, so the learned correction depends on composition or environment. The only Li compounds in the pool
+are the references, so the shift must be driven by the Na and K antiperovskites or other pool environments; we did not
+test which. Because the \ce{Li3OX} cells have one frame each and zero forces, no force or centered-energy
+column of Table~\ref{tab:main} could have detected this; only the reaction columns do.
+
+\subsection{Does replay restore the \ce{Li3OX} signs?}
+
+\begin{table}[!htb]
+  \centering
+  \caption{Multihead replay (1{,}000 MPtrj structures) against plain full fine-tuning and a single-head control with the
+  replay loss and step count; mean [min, max] over seeds 0--2 on identical splits and evaluation sets
+  (\texttt{scripts/replay\_three\_seed.py}). $F$ MAE in meV/\AA{} (held-out: matched frames); reaction (Rx) MAE in meV/atom;
+  flips are reactions with the wrong sign, listed per seed (0/1/2) out of 42 and out of the 12 held-out reactions;
+  the last columns are the predicted decomposition energy of \ce{Li3OCl} (DFT $-14.7$) and \ce{Li3OBr} ($-25.7$),
+  negative meaning unstable, and AIMD $F$ MAE on the $\approx$460~K \ce{Na3OCl} frames.}
+  \label{tab:replay}
+  \scriptsize
+  \setlength{\tabcolsep}{2.5pt}
+  \resizebox{\textwidth}{!}{\input{tables/replay3}}
+\end{table}
+
+Yes, in all three seeds at both budgets (Table~\ref{tab:replay}). With replay, all 12 held-out reactions have the
+DFT sign in every one of the six runs (0 of 36 wrong at each budget), against 5 and 6 of 36 for plain fine-tuning and
+4 and 6 of 36 for the single-head control; these are repeated predictions of the same 12 reactions, not 72
+independent chemical systems. The remaining replay flips (1--3 of 42 per run) are all seen reactions with
+$|$DFT$|$ at most 7.7~meV/atom. \ce{Li3OCl} and \ce{Li3OBr}
+come out unstable by 21.0 and 31.6~meV/atom on average at 3{,}632 frames (ranges $-24.6$ to $-16.6$ and $-33.6$ to
+$-28.8$), somewhat too unstable rather than wrongly stable, and the ranges do not overlap those of plain fine-tuning or
+the control at 3{,}632 frames. The \ce{Li3OX} family error is 9.2~meV/atom (4.2--12.8) with replay at 3{,}632 frames against
+38.8 (38.5--39.4) for plain fine-tuning and 12.8 for zero-shot. In the seed-0 split of Table~\ref{tab:li3ox}, the reference term stays corrected (1.1 to 2.8~meV/atom) and the \ce{Li3OX} term is a small underbinding ($+8.2$, $+9.2$, $+21.3$ for Cl, Br, I) instead of the $-35$ to $-46$ over-shift. Seen results change little (at 3{,}632 frames seen force 4.7 vs 5.4, AIMD 20.4 vs 20.0).
+
+Replay does not help every aggregate metric equally. The held-out reaction MAE falls to 29.1 (29.0--29.1) at 3{,}632
+frames, against 36.1 (35.6--36.7) for plain fine-tuning and 31.0 (30.8--31.4) for the control, but at 200 frames
+replay's 35.8 (32.3--38.5) overlaps plain fine-tuning's 38.0 (36.2--39.7), and the single-head control has fewer
+flips over all 42 reactions at 200 frames (1/2/1 against 2/2/3). The cost is on held-out forces: 76.3 (74.6--78.5) at 200 frames and 71.6
+(69.0--74.7) at 3{,}632, against 68.8 for plain fine-tuning at both budgets, so the gain over zero-shot is 10\% and 16\% instead of
+19\%, mostly from \ce{Na2OH(SCN)}; replay thus gives up 46\% and 18\% of plain fine-tuning's gain. Because
+replay also changes the loss and step count (Sec.~\ref{sec:methods}), the single-head control matters: it
+lowers the wrong-sign predicted energy of \ce{Li3OCl} ($+11.2$ and $+7.5$ vs $+12.8$ and $+19.0$
+meV/atom) and the \ce{Li3OX} family error by 5\% and 26\% (25.4 and 28.7 vs 26.6 and 38.8), but keeps
+\ce{Li3OCl} wrong in all six runs and \ce{Li3OBr} wrong in four, so 10 of 12 \ce{Li3OCl}/\ce{Li3OBr} predictions. The loss and step count
+therefore explain part of the size of the shift, and replay the sign repair; the control does not separate the second head from the replay data.
+The control's held-out force error is lower than plain fine-tuning (65.1 and 64.9), so the cost of replay is its own.
+
+\subsection{Thermal configurations and molecular dynamics}
+
+On 1{,}050 frames of \ce{Na3OCl} AIMD at about 460~K, a seen composition in thermal states absent from the
+pool, there is no force gain below 400 frames: full fine-tuning on 200 frames gives 26.0~meV/\AA, the
+zero-shot value (Fig.~\ref{fig:downstream}b). It then reaches 22.9 at 400 frames and 20.0 at 3{,}632
+(frozen 24.5), and the centered energy MAE falls from 0.93 to 0.48~meV/atom. Transfer from relaxation frames
+to thermally disordered configurations thus needs more data than the seen test set suggests.
+
+\begin{table}[!htb]
+  \centering
+  \caption{Short MD of \ce{Na3OCl} (40 atoms, 464~K). Drift is the slope of the total energy over 5~ps of
+  NVE; RDF distance is $\int|g_{\mathrm{MD}}-g_{\mathrm{AIMD}}|\,\mathrm dr$ over 10~ps of NVT production,
+  and the last row is the same distance between the two halves of the AIMD run. All runs were stable and
+  held 463--464~K in NVT production.}
+  \label{tab:md}
+  \small
+  \begin{tabular}{lrrrr}
+    \toprule
+    & & \multicolumn{3}{c}{RDF distance to AIMD} \\
+    \cmidrule(lr){3-5}
+    Model & Drift (meV/atom/ps) & Na--O & Na--Cl & Na--Na \\
+    \midrule
+    Zero-shot & $9\times10^{-5}$ & 0.14 & 0.32 & 0.11 \\
+    Full, 200 (seed 0) & $-3\times10^{-4}$ & 0.10 & 0.07 & 0.12 \\
+    Full, 3{,}632 (seed 0) & $1\times10^{-4}$ & 0.08 & 0.06 & 0.06 \\
+    Full, 3{,}632 (seed 1) & $5\times10^{-5}$ & 0.08 & 0.09 & 0.07 \\
+    Full, 3{,}632 (seed 2) & $2\times10^{-4}$ & 0.09 & 0.09 & 0.06 \\
+    Frozen, 3{,}632 (seed 0) & $1\times10^{-4}$ & 0.13 & 0.22 & 0.10 \\
+    \midrule
+    AIMD, half vs half & & 0.12 & 0.10 & 0.09 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+All six models ran the full 17~ps without a stability flag (Table~\ref{tab:md}); the minimum interatomic
+distance stayed at 1.95--1.96~\AA{} and the NVE drift at most $3\times10^{-4}$~meV/atom/ps. Structure is where
+they differ. The zero-shot Na--Cl distribution is 0.32 from AIMD, three times the half-split reference of
+0.10. Full fine-tuning on 3{,}632 frames brings all three distances below the reference in every seed, with
+first-peak positions within one 0.05~\AA{} bin of AIMD; with 200 frames Na--O and Na--Cl already fall but
+Na--Na does not (0.12), and the frozen model removes about half of the Na--Cl excess (0.22). These are
+10~ps runs of one composition in a 40-atom cell, so they test short-time structure, not ion transport.
+
+\subsection{Zero-shot foundation models as a baseline}
+
+\begin{table}[!htb]
+  \centering
+  \caption{Pretrained potentials without any fine-tuning on the same tests, against fine-tuned MACE
+  (3-seed means) and a predict-zero-force baseline. Reaction MAE in meV/atom (30 seen / 12 held-out
+  reactions); flips of 42; $F$ MAE in meV/\AA{} (seen test frames / matched held-out frames); AIMD $F$ on
+  the $\approx$460~K \ce{Na3OCl} frames.}
+  \label{tab:fm}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lcccc}
+    \toprule
+    Model & Reaction MAE & Flips & $F$ MAE & AIMD $F$ \\
+    & seen / held-out & & seen / held-out & \\
+    \midrule
+    MACE-MP-0b3 (base, zero-shot) & 25.5 / 51.8 & 1 & 49.5 / 85.1 & 26.0 \\
+    MACE-OMAT-0 & 10.0 / 6.8 & 1 & 43.8 / 67.5 & 11.2 \\
+    GRACE-2L-OMAT & 10.5 / 6.7 & 1 & 45.5 / 56.3 & 15.7 \\
+    GRACE-3L-OMAT-large-ft-AM & 2.5 / 4.7 & 0 & 10.4 / 24.1 & 6.2 \\
+    \midrule
+    MACE-MP-0b3 fine-tuned, full, 200 frames & 8.9 / 38.0 & 4.3 & 11.8 / 68.8 & 26.0 \\
+    MACE-MP-0b3 fine-tuned, full, 3{,}632 frames & 12.6 / 36.1 & 3.7 & 5.4 / 68.8 & 20.0 \\
+    Predict zero force & --- & --- & 12.8 / 30.8 & --- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+To ask whether fine-tuning is needed at all, Table~\ref{tab:fm} scores three other pretrained potentials on
+the same tests without any training. On held-out reactions all three beat both the base model and fine-tuned MACE by a wide margin (4.7--6.8~meV/atom
+against 36--38 for fine-tuned MACE and 51.8 for the base model). On seen reactions GRACE-3L is best (2.5, no
+wrong sign), while MACE-OMAT-0 and GRACE-2L (10.0 and 10.5) lie between the fine-tuned values (8.9 and 12.6). All three also get the signs of
+\ce{Li3OCl} and \ce{Li3OBr}, which fine-tuning broke, right, with errors of 0.5--16.8~meV/atom. Forces tell
+a different story. MACE-OMAT-0 and GRACE-2L are only 11.5\% and 8\% better than MP-0b3 on seen frames
+and 21\% and 34\% on held-out frames, and above the zero-force baseline of 30.8; only GRACE-3L (10.4 seen,
+24.1 held-out) beats that baseline, and on seen frames it is close to it (12.8) and well above fine-tuned MACE
+(5.4). On the thermal AIMD frames all three are better than MP-0b3 (26.0): 11.2, 15.7 and 6.2~meV/\AA{}.
+A model can therefore have good reaction energies and poor forces on near-equilibrium frames,
+and a single metric would mislead.
+
+These are baselines, not evidence that GRACE extrapolates better. Three held-out compositions (\ce{Li3OCl},
+\ce{Li3OBr}, \ce{K2OHBr}) are in MPtrj by composition, and the GRACE-3L checkpoint may be fine-tuned on MPtrj
+and Alexandria; 27 of the 42 reaction compounds have an Alexandria entry, and the GRACE-3L reaction error is
+similar on those 27 (2.8~meV/atom) and on the other 15 (3.6), a descriptive comparison that does not show a dependence on having seen the composition. We could not
+check OMat24 overlap, and the downloaded checkpoint's training data was not verified (GRACE's documentation lists
+OMat24 pretraining followed by sAlex and MPtrj fine-tuning).

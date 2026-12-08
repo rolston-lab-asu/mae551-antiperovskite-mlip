@@ -1,0 +1,22 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.12}
+
+\begin{document}
+\begin{center}
+{\small MAE 551 --- Final Project Abstract\par}
+\vspace{0.6cm}
+{\Large\bfseries Data-Efficient Fine-Tuning and Compositional Transfer in Antiperovskite Interatomic Potentials\par}
+\vspace{0.45cm}
+{\normalsize Team member: Hithesh Rai Purushothama\par}
+\end{center}
+\vspace{0.45cm}
+
+This project will investigate how the amount of density functional theory (DFT)-labeled fine-tuning data affects the accuracy and compositional transferability of a pretrained machine-learning interatomic potential for antiperovskites. VASP energies and atomic forces from a chemically related antiperovskite family will undergo quality checks before being used to fine-tune a pretrained MACE graph neural network with increasing numbers of atomic configurations. Full fine-tuning and partially frozen fine-tuning will be compared with the unmodified pretrained model under identical data budgets and evaluation splits. Testing will distinguish new configurations of compositions represented during fine-tuning from entire compositions excluded from fine-tuning. Related relaxation or molecular-dynamics configurations will remain within the same partition to reduce information leakage. Performance will be evaluated using composition-specific force errors, energy errors per atom, and relative-energy differences, with consistent DFT settings and energy-reference conventions. Paired learning curves will show whether additional data improves predictions on compositions represented during fine-tuning and whether those improvements extend to excluded compositions. The project applies MAE 551 concepts in graph neural networks, backpropagation, optimization, regularization, and generalization to assess the data requirements and limits of adapting interatomic potentials for antiperovskite modeling.
+
+\end{document}

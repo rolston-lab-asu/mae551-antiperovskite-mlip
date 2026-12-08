@@ -1,0 +1,8 @@
+{
+ "model": "/scratch/USER/mae551/results/finetune/full/n200/seed0/full_n200_s0.model",
+ "n_frames": 1050,
+ "force_mae": 0.027372536805873017,
+ "force_rmse": 0.035645257059924336,
+ "force_rel": 0.09490643104355319,
+ "energy_mae_centered": 0.5776733692412411
+}

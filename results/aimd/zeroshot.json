@@ -1,0 +1,8 @@
+{
+ "model": "/home/USER/.cache/mace/macemp0b3mediummodel",
+ "n_frames": 1050,
+ "force_mae": 0.025980799789444446,
+ "force_rmse": 0.03232279424045223,
+ "force_rel": 0.08606028671807114,
+ "energy_mae_centered": 0.9315936882860197
+}

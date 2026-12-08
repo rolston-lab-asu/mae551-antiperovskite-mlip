@@ -1,0 +1,8 @@
+{
+ "model": "/scratch/USER/mae551/results/finetune/uni/n200/seed0/uni_n200_s0.model",
+ "n_frames": 1050,
+ "force_mae": 0.02464156113539683,
+ "force_rmse": 0.0317708237126593,
+ "force_rel": 0.08459065072285342,
+ "energy_mae_centered": 0.5315474032318523
+}

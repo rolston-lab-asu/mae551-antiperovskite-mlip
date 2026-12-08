@@ -1,0 +1,253 @@
+{
+ "pool": 3632,
+ "id_test": 1094,
+ "ood_test": 1493,
+ "gap_dropped": 506,
+ "short_runs_to_pool": [
+  "2026-08-21/na3obr/refs/nabr_relax",
+  "2026-08-21/na3ocl/refs/na2o",
+  "2026-08-21/na3ocl/refs/nacl",
+  "2026-08-21/na3ocl/relax",
+  "2026-08-21/na3oi/refs/nai_relax",
+  "2026-08-21/na3oi/relax",
+  "2026-08-25/refs/na2s/relax",
+  "2026-08-26/refs/nah/relax",
+  "2026-09-06/chalcogen_refs/na2se/relax",
+  "2026-09-06/chalcogen_refs/na2te/relax",
+  "2026-09-06/k3obr/refs/k2o_relax",
+  "2026-09-06/k3obr/refs/kbr_relax",
+  "2026-09-06/k3obr/relax",
+  "2026-09-06/k3ocl/refs/k2o_relax",
+  "2026-09-06/k3ocl/refs/kcl_relax",
+  "2026-09-06/k3ocl/relax",
+  "2026-09-06/k3oi/refs/k2o_relax",
+  "2026-09-06/k3oi/refs/ki_relax",
+  "2026-09-06/k3oi/relax",
+  "2026-09-06/li3obr/refs/li2o_relax",
+  "2026-09-06/li3obr/refs/libr_relax",
+  "2026-09-06/li3ocl/refs/li2o_relax",
+  "2026-09-06/li3ocl/refs/licl_relax",
+  "2026-09-06/li3oi/refs/li2o_relax",
+  "2026-09-06/li3oi/refs/lii_relax",
+  "2026-09-06/na3of/refs/naf_relax",
+  "2026-09-06/na3of/relax",
+  "2026-09-06/na3scl/relax",
+  "2026-09-06/na3si/relax",
+  "2026-09-14/refs/kbr/relax",
+  "2026-09-14/refs/kcl/relax",
+  "2026-09-14/refs/ki/relax"
+ ],
+ "pool_compositions": [
+  "K2O",
+  "K3OBr",
+  "K3OCl",
+  "K3OI",
+  "KBr",
+  "KCl",
+  "KI",
+  "KOH",
+  "Li2O",
+  "LiBr",
+  "LiCl",
+  "LiI",
+  "Na2O",
+  "Na2O3HN",
+  "Na2O4HN",
+  "Na2OH3N",
+  "Na2OH5B",
+  "Na2OHBF4",
+  "Na2OHBr",
+  "Na2OHCN",
+  "Na2OHCl",
+  "Na2OHI",
+  "Na2S",
+  "Na2Se",
+  "Na2Te",
+  "Na3O2H",
+  "Na3O2SN",
+  "Na3O3N",
+  "Na3O3SN",
+  "Na3O4N",
+  "Na3OBF4",
+  "Na3OBr",
+  "Na3OCN",
+  "Na3OCl",
+  "Na3OF",
+  "Na3OH",
+  "Na3OH2N",
+  "Na3OH4B",
+  "Na3OI",
+  "Na3SBF4",
+  "Na3SBr",
+  "Na3SCl",
+  "Na3SI",
+  "NaBF4",
+  "NaBr",
+  "NaCN",
+  "NaCl",
+  "NaF",
+  "NaH",
+  "NaH2N",
+  "NaH4B",
+  "NaI",
+  "NaO2N",
+  "NaO3N",
+  "NaOH",
+  "NaSCN"
+ ],
+ "ood_compositions": [
+  "K2OHBr",
+  "K2OHCl",
+  "K2OHI",
+  "Li3OBr",
+  "Li3OCl",
+  "Li3OI",
+  "Na2OSHCN",
+  "Na3OSCN",
+  "Na3S2CN",
+  "Na3SeBr",
+  "Na3SeCl",
+  "Na3SeI",
+  "Na3TeBr",
+  "Na3TeCl",
+  "Na3TeI"
+ ],
+ "budgets": {
+  "25": {
+   "seed0": {
+    "train": 20,
+    "valid": 5,
+    "n_compositions": 25
+   },
+   "seed1": {
+    "train": 20,
+    "valid": 5,
+    "n_compositions": 25
+   },
+   "seed2": {
+    "train": 20,
+    "valid": 5,
+    "n_compositions": 25
+   }
+  },
+  "50": {
+   "seed0": {
+    "train": 45,
+    "valid": 5,
+    "n_compositions": 50
+   },
+   "seed1": {
+    "train": 45,
+    "valid": 5,
+    "n_compositions": 50
+   },
+   "seed2": {
+    "train": 45,
+    "valid": 5,
+    "n_compositions": 50
+   }
+  },
+  "100": {
+   "seed0": {
+    "train": 90,
+    "valid": 10,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 90,
+    "valid": 10,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 90,
+    "valid": 10,
+    "n_compositions": 56
+   }
+  },
+  "200": {
+   "seed0": {
+    "train": 180,
+    "valid": 20,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 180,
+    "valid": 20,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 180,
+    "valid": 20,
+    "n_compositions": 56
+   }
+  },
+  "400": {
+   "seed0": {
+    "train": 360,
+    "valid": 40,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 360,
+    "valid": 40,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 360,
+    "valid": 40,
+    "n_compositions": 56
+   }
+  },
+  "800": {
+   "seed0": {
+    "train": 720,
+    "valid": 80,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 720,
+    "valid": 80,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 720,
+    "valid": 80,
+    "n_compositions": 56
+   }
+  },
+  "1600": {
+   "seed0": {
+    "train": 1440,
+    "valid": 160,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 1440,
+    "valid": 160,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 1440,
+    "valid": 160,
+    "n_compositions": 56
+   }
+  },
+  "3632": {
+   "seed0": {
+    "train": 3269,
+    "valid": 363,
+    "n_compositions": 56
+   },
+   "seed1": {
+    "train": 3269,
+    "valid": 363,
+    "n_compositions": 56
+   },
+   "seed2": {
+    "train": 3269,
+    "valid": 363,
+    "n_compositions": 56
+   }
+  }
+ }
+}

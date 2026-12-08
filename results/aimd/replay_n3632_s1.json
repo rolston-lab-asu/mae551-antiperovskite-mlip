@@ -1,0 +1,8 @@
+{
+ "model": "/scratch/USER/mae551/results/finetune/replay/n3632/seed1/replay_n3632_s1.model",
+ "n_frames": 1050,
+ "force_mae": 0.02048381269,
+ "force_rmse": 0.02592726854513438,
+ "force_rel": 0.06903203195280042,
+ "energy_mae_centered": 0.6488247882767311
+}

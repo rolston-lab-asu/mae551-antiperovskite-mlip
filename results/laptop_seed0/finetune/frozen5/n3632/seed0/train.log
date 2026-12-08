@@ -1,0 +1,73 @@
+MACE v1.0 replaces --energy_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --forces_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --stress_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --loss: the 11 named schemes become loss-composition presets over the 10 loss classes of. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --compute_stress: the observable spec drives this: an observable that is declared is computed, and one that is not is not. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --default_dtype: it becomes PrecisionConfig. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --model_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --checkpoints_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --log_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --results_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 removes --save_cpu: safetensors checkpoints are device-agnostic, so there is nothing to choose. See the MACE v1.0 migration guide.
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+2026-11-25 02:56:17.613 INFO: ===========VERIFYING SETTINGS===========
+2026-11-25 02:56:17.613 INFO: MACE version: 0.3.17
+2026-11-25 02:56:18.214 INFO: CUDA version: 12.4, CUDA device: 0
+2026-11-25 02:56:18.524 INFO: Using foundation model mace medium-0b3 as initial checkpoint.
+Using Materials Project MACE for MACECalculator with C:\Users\USER\.cache\mace/macemp0b3mediummodel
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+2026-11-25 02:56:19.542 INFO: CUDA version: 12.4, CUDA device: 0
+2026-11-25 02:56:19.583 INFO: Using head default out of  ['default']
+2026-11-25 02:56:19.583 WARNING: Default dtype float32 does not match model dtype float64, converting models to float32.
+2026-11-25 02:56:19.605 INFO: ===========LOADING INPUT DATA===========
+2026-11-25 02:56:19.605 INFO: Using heads: ['Default']
+2026-11-25 02:56:19.605 INFO: Using the key specifications to parse data:
+2026-11-25 02:56:19.605 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-11-25 02:56:19.605 INFO: =============    Processing head Default     ===========
+2026-11-25 02:56:22.024 INFO: Training set 1/1 [energy: 3269, stress: 3269, virials: 0, dipole components: 0, head: 3269, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 3269, charges: 0, magmom: 0, magforces: 0]
+2026-11-25 02:56:22.029 INFO: Total Training set [energy: 3269, stress: 3269, virials: 0, dipole components: 0, head: 3269, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 3269, charges: 0, magmom: 0, magforces: 0]
+2026-11-25 02:56:22.362 INFO: Validation set 1/1 [energy: 363, stress: 363, virials: 0, dipole components: 0, head: 363, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 363, charges: 0, magmom: 0, magforces: 0]
+2026-11-25 02:56:22.362 INFO: Total Validation set [energy: 363, stress: 363, virials: 0, dipole components: 0, head: 363, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 363, charges: 0, magmom: 0, magforces: 0]
+2026-11-25 02:56:22.362 INFO: Total number of configurations: train=3269, valid=363, tests=[],
+2026-11-25 02:56:22.381 INFO: Atomic Numbers used: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 89, 90, 91, 92, 93, 94]
+2026-11-25 02:56:22.391 INFO: Atomic Energies used (z: eV) for head Default: {1: -1.117340087890625, 3: -0.29754725098609924, 5: -0.2688501179218292, 6: -1.2617350816726685, 7: -3.1243879795074463, 8: -1.548387885093689, 9: -0.5188204646110535, 11: -0.22883163392543793, 16: -0.8916077017784119, 17: -0.25828272104263306, 19: -0.22697913646697998, 34: -0.7694103121757507, 35: -0.2221384346485138, 52: -0.6574087738990784, 53: -0.1896457076072693}
+2026-11-25 02:56:22.391 INFO: Processing datasets for head 'Default'
+2026-11-25 02:56:28.603 INFO: Combining 1 list datasets for head 'Default'
+2026-11-25 02:56:29.386 INFO: Combining 1 list datasets for head 'Default_valid'
+2026-11-25 02:56:29.386 INFO: Combined validation datasets for Default
+2026-11-25 02:56:29.386 INFO: Head 'Default' training dataset size: 3269
+2026-11-25 02:56:29.386 INFO: Computing average number of neighbors
+2026-11-25 02:56:33.062 INFO: Average number of neighbors: 60.26005935668945
+2026-11-25 02:56:33.064 INFO: During training the following quantities will be reported: energy, forces
+2026-11-25 02:56:33.064 INFO: ===========MODEL DETAILS===========
+2026-11-25 02:56:36.735 INFO: Loading FOUNDATION model
+2026-11-25 02:56:36.739 INFO: Using all elements from foundation model: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 89, 90, 91, 92, 93, 94]
+2026-11-25 02:56:36.741 INFO: Model configuration extracted from foundation model
+2026-11-25 02:56:36.741 INFO: Using weighted loss function for fine-tuning
+2026-11-25 02:56:36.742 INFO: Message passing with hidden irreps 128x0e+128x1o)
+2026-11-25 02:56:36.742 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-11-25 02:56:36.742 INFO: Radial cutoff: 6.0 A (total receptive field for each atom: 12.0 A)
+2026-11-25 02:56:36.742 INFO: Distance transform for radial basis functions: Agnesi
+2026-11-25 02:56:39.684 INFO: ===========OPTIMIZER INFORMATION===========
+2026-11-25 02:56:39.684 INFO: Using ADAM as parameter optimizer
+2026-11-25 02:56:39.684 INFO: Batch size: 4
+2026-11-25 02:56:39.684 INFO: Using Exponential Moving Average with decay: 0.99
+2026-11-25 02:56:39.684 INFO: Number of gradient updates: 8172
+2026-11-25 02:56:39.684 INFO: Learning rate: 0.0001, weight decay: 5e-07
+2026-11-25 02:56:39.684 INFO: WeightedEnergyForcesLoss(energy_weight=10.000, forces_weight=100.000)
+2026-11-25 02:56:39.687 INFO: Freezing interaction linear weights
+2026-11-25 02:56:39.687 INFO: Freezing embedding weights
+2026-11-25 02:56:39.689 INFO: === Layer's learning rates ===
+2026-11-25 02:56:39.689 INFO: Param group 0: lr = 0.0
+2026-11-25 02:56:39.689 INFO: Param group 1: lr = 0.0
+2026-11-25 02:56:39.689 INFO: Param group 2: lr = 0.0
+2026-11-25 02:56:39.689 INFO: Param group 3: lr = 0.0001
+2026-11-25 02:56:39.689 INFO: Param group 4: lr = 0.0001
+2026-11-25 02:56:39.693 INFO: Using gradient clipping with tolerance=10.000
+2026-11-25 02:56:39.693 INFO: 
+2026-11-25 02:56:39.693 INFO: ===========TRAINING===========
+2026-11-25 02:56:39.693 INFO: Started training, reporting errors on validation set
+2026-11-25 02:56:39.693 INFO: Loss metrics on validation set
+2026-11-25 02:56:54.763 INFO: Initial: head: Default, loss=0.43033952, RMSE_E_per_atom=  102.15 meV, RMSE_F=  135.06 meV / A
+2026-11-25 02:59:28.814 INFO: Epoch 0: head: Default, loss=0.15543708, RMSE_E_per_atom=   93.21 meV, RMSE_F=   79.57 meV / A
+2026-11-25 03:01:55.122 INFO: Epoch 1: head: Default, loss=0.07760566, RMSE_E_per_atom=   91.82 meV, RMSE_F=   51.38 meV / A

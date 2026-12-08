@@ -1,0 +1,327 @@
+formula,run,status,ENCUT,GGA,IBRION,ISIF,ISMEAR,ISPIN,IVDW,NSW,PREC,SIGMA,kmesh,live_snapshot,n_frames,n_scf_unconverged,natoms,nkpts,potcars
+,2026-08-20/cu_test,excluded_by_rule,,,,,,,,,,,,,,,,,
+BH4Na3O,2026-08-21/na3o_bh4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,9,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001
+BH4Na3O,2026-08-21/na3o_bh4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,7,0,9,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001
+H2NNa3O,2026-08-21/na3o_nh2/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,7,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE H 15Jun2001
+H2NNa3O,2026-08-21/na3o_nh2/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,63,0,7,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE H 15Jun2001
+NNa3O3,2026-08-21/na3o_no2/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,7,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+NNa3O3,2026-08-21/na3o_no2/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,74,0,7,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+,2026-08-21/na3obr/_wrong_potcar_na_run/final_static,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3obr/_wrong_potcar_na_run/refs/nabr_final,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3obr/_wrong_potcar_na_run/refs/nabr_relax,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3obr/_wrong_potcar_na_run/relax,excluded_by_rule,,,,,,,,,,,,,,,,,
+BrNa3O,2026-08-21/na3obr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+BrNa,2026-08-21/na3obr/refs/nabr_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Br 06Sep2000
+BrNa,2026-08-21/na3obr/refs/nabr_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Br 06Sep2000
+BrNa3O,2026-08-21/na3obr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,5,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+,2026-08-21/na3ocl/bands/path,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/bands/scf,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/dos,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e300,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e350,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e400,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e450,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e500,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e550,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e600,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e650,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/encut_conv/e700,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s100,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s101,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s102,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s103,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s104,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s96,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s97,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s98,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/eos/s99,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k10,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k12,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k4,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k6,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-21/na3ocl/kpoint_conv/k8,excluded_by_rule,,,,,,,,,,,,,,,,,
+Na8O4,2026-08-21/na3ocl/refs/na2o,ok,520.00000000,,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,12,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002
+Na8O4,2026-08-21/na3ocl/refs/na2o_final,ok,520.00000000,,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,12,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002
+Cl4Na4,2026-08-21/na3ocl/refs/nacl,ok,520.00000000,,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,8,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE Cl 06Sep2000
+Cl4Na4,2026-08-21/na3ocl/refs/nacl_final,ok,520.00000000,,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,8,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE Cl 06Sep2000
+ClNa3O,2026-08-21/na3ocl/relax,ok,520.00000000,,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+ClNa3O,2026-08-21/na3ocl/relax_final,ok,520.00000000,,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,35,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+INa3O,2026-08-21/na3oi/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+INa,2026-08-21/na3oi/refs/nai_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE I 08Apr2002
+INa,2026-08-21/na3oi/refs/nai_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE I 08Apr2002
+INa3O,2026-08-21/na3oi/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+B2H8Na2,2026-08-21/nabh4_ref/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,4 4 4,False,1,0,12,6,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001
+B2H8Na2,2026-08-21/nabh4_ref/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,4 4 4,False,13,0,12,6,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001
+H8N4Na4,2026-08-21/nanh2_ref/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,4 4 4,False,1,0,16,32,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002
+H8N4Na4,2026-08-21/nanh2_ref/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,4 4 4,False,21,0,16,32,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002
+NNaO2,2026-08-21/nano2_ref/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,4,63,PAW_PBE Na_pv 19Sep2006;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNaO2,2026-08-21/nano2_ref/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,23,0,4,63,PAW_PBE Na_pv 19Sep2006;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+B4H20Na8O4,2026-08-22/na2oh_bh4/relax3,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,150,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/final_static4,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/final_static5,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/relax2,ok,520.00000000,PE,1,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/relax3,ok,520.00000000,PE,1,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/relax4,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,150,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H12N4Na8O4,2026-08-22/na2oh_nh2/relax5,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,5,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H2Na2O2,2026-08-22/naoh_ref/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 8 6,False,1,0,6,72,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+H2Na2O2,2026-08-22/naoh_ref/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 8 6,False,21,0,6,72,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_47_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_48_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_49_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_50_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_51_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_52_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_53_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_54_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_55_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_56_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_57_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/Calculation/Calcfold_58_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_41_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_42_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_43_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_44_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_45_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_46_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_47_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_48_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run1_nsw100_zero_good/Calculation/Calcfold_49_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_40_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_41_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_42_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_43_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_44_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_45_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_46_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_47_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_48_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_na3o_nh2/run2_molecular_mode_composition_bug/Calculation/Calcfold_49_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_14_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_15_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_16_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_17_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_18_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_19_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-22/uspex_smoketest/Calculation/Calcfold_20_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+H4N4Na8O12,2026-08-24/na2oh_no2/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O12,2026-08-24/na2oh_no2/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O12,2026-08-24/na2oh_no2/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O12,2026-08-24/na2oh_no2/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,162,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O12,2026-08-24/na2oh_no2/relax3,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,141,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+,2026-08-24/na2oh_no2/test_oneapi_verified_working,excluded_by_rule,,,,,,,,,,,,,,,,,
+Cl8Na24O8,2026-08-25/aimd_pilot_na3ocl/aimd_800K,ok,520.00000000,PE,0,2,0,1,,2000,Normal,0.05000000,1 1 1,False,2000,0,40,1,PAW_PBE Na_pv 19Sep2006;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+Cl8Na24O8,2026-08-25/aimd_pilot_na3ocl_gpu/aimd_800K_gpu,ok,520.00000000,PE,0,2,0,1,,500,Normal,0.05000000,1 1 1,False,500,0,40,1,PAW_PBE Na_pv 19Sep2006;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+,2026-08-25/cu_smoketest,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-25/cu_smoketest_ssh_bootstrap,excluded_by_rule,,,,,,,,,,,,,,,,,
+BrNa3O,2026-08-25/isym0_check/na3obr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+BrNa3O,2026-08-25/isym0_check/na3obr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+ClNa3O,2026-08-25/isym0_check/na3ocl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+ClNa3O,2026-08-25/isym0_check/na3ocl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+INa3O,2026-08-25/isym0_check/na3oi/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+INa3O,2026-08-25/isym0_check/na3oi/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,1,0,5,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+H4N4Na8O16,2026-08-25/na2oh_no3/relax3,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,183,0,32,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4S4,2026-08-25/na2oh_scn/relax3,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,173,0,28,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O4,2026-08-25/na3o_no3/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,8,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+NNa3O4,2026-08-25/na3o_no3/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,8,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+NNa3O4,2026-08-25/na3o_no3/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,49,0,8,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+NNa3O4,2026-08-25/na3o_no3/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,16,0,8,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE N 08Apr2002
+HNa3O2,2026-08-25/na3o_oh/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,6,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE H 15Jun2001
+HNa3O2,2026-08-25/na3o_oh/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,102,0,6,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE H 15Jun2001
+BF4Na3S,2026-08-25/na3s_bf4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,9,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+BF4Na3S,2026-08-25/na3s_bf4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,10,0,9,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+CNNa3S2,2026-08-25/na3s_scn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3S2,2026-08-25/na3s_scn/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3S2,2026-08-25/na3s_scn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,122,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3S2,2026-08-25/na3s_scn/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,20,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3S2,2026-08-25/na3s_scn/relax3,ok,520.00000000,PE,1,3,0,1,,200,Accurate,0.05000000,6 6 6,False,4,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+Na2S,2026-08-25/refs/na2s/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000
+Na2S,2026-08-25/refs/na2s/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,3,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000
+B2F8Na2,2026-08-25/refs/nabf4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 4,False,1,0,12,24,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+B2F8Na2,2026-08-25/refs/nabf4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 4,False,33,0,12,24,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+N4Na4O12,2026-08-25/refs/nano3/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 5 4,False,1,0,20,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+N4Na4O12,2026-08-25/refs/nano3/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 5 4,False,29,0,20,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4N4Na4S4,2026-08-25/refs/nascn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 5 3,False,1,0,16,18,PAW_PBE Na_pv 19Sep2006;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002
+C4N4Na4S4,2026-08-25/refs/nascn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 5 3,False,43,0,16,18,PAW_PBE Na_pv 19Sep2006;PAW_PBE C 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002
+,2026-08-26/cu_smoketest_rc_fix,excluded_by_rule,,,,,,,,,,,,,,,,,
+Br4H4Na8O4,2026-08-26/na2oh_br/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Br4H4Na8O4,2026-08-26/na2oh_br/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Br4H4Na8O4,2026-08-26/na2oh_br/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,142,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Br4H4Na8O4,2026-08-26/na2oh_br/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,82,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4Na8O4,2026-08-26/na2oh_cl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4Na8O4,2026-08-26/na2oh_cl/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4Na8O4,2026-08-26/na2oh_cl/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,127,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4Na8O4,2026-08-26/na2oh_cl/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,100,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+H4I4Na8O4,2026-08-26/na2oh_i/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+H4I4Na8O4,2026-08-26/na2oh_i/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+H4I4Na8O4,2026-08-26/na2oh_i/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,165,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+H4I4Na8O4,2026-08-26/na2oh_i/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,89,0,20,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+BF4Na3O,2026-08-26/na3o_bf4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,9,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+BF4Na3O,2026-08-26/na3o_bf4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,5,0,9,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE B 06Sep2000;PAW_PBE F 08Apr2002
+CNNa3O,2026-08-26/na3o_cn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,6,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3O,2026-08-26/na3o_cn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,79,0,6,256,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+HNa3O,2026-08-26/na3o_h/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE H 15Jun2001
+HNa3O,2026-08-26/na3o_h/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,7,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE H 15Jun2001
+CNNa3OS,2026-08-26/na3o_scn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3OS,2026-08-26/na3o_scn/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3OS,2026-08-26/na3o_scn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,113,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+CNNa3OS,2026-08-26/na3o_scn/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,8,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE S 06Sep2000;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+NNa3O2S,2026-08-26/na3s_no2/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O2S,2026-08-26/na3s_no2/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O2S,2026-08-26/na3s_no2/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,95,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O2S,2026-08-26/na3s_no2/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,41,0,7,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O3S,2026-08-26/na3s_no3/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,8,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O3S,2026-08-26/na3s_no3/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 6,False,1,0,8,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O3S,2026-08-26/na3s_no3/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,116,0,8,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+NNa3O3S,2026-08-26/na3s_no3/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 6,False,82,0,8,108,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C2N2Na2,2026-08-26/refs/nacn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 6 4,False,1,0,6,18,PAW_PBE Na_pv 19Sep2006;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+C2N2Na2,2026-08-26/refs/nacn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 6 4,False,29,0,6,18,PAW_PBE Na_pv 19Sep2006;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002
+HNa,2026-08-26/refs/nah/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001
+HNa,2026-08-26/refs/nah/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001
+,2026-08-27/concurrency_test/rep1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-27/concurrency_test/rep2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-27/concurrency_test/rep3,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-27/concurrency_test/rep4,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-31/cu_smoketest_verify/rep1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-31/cu_smoketest_verify/rep2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-08-31/cu_smoketest_verify/rep3,excluded_by_rule,,,,,,,,,,,,,,,,,
+Cl8Na24O8,2026-09-01/aimd_na3ocl_800K_continue1,ok,520.00000000,PE,0,2,0,1,,8000,Normal,0.05000000,1 1 1,False,8000,0,40,1,PAW_PBE Na_pv 19Sep2006;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+,2026-09-01/kconv_check/na3o_cn,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-01/kconv_check/nacn,excluded_by_rule,,,,,,,,,,,,,,,,,
+B4F16H4Na8O4,2026-09-01/na2oh_bf4/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+B4F16H4Na8O4,2026-09-01/na2oh_bf4/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+B4F16H4Na8O4,2026-09-01/na2oh_bf4/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,165,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+B4F16H4Na8O4,2026-09-01/na2oh_bf4/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,160,0,36,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE B 06Sep2000;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/final_static2,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/final_static3,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/relax2,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+C4H4N4Na8O4,2026-09-01/na2oh_cn/relax3,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,24,38,PAW_PBE Na_pv 19Sep2006;PAW_PBE H 15Jun2001;PAW_PBE C 08Apr2002;PAW_PBE N 08Apr2002;PAW_PBE O 08Apr2002
+,2026-09-04/cu_smoketest_stability_check/rep1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-04/cu_smoketest_stability_check/rep2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-04/cu_smoketest_stability_check/rep3,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-04/cu_smoketest_stability_check/rep4,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-04/cu_smoketest_stability_check/rep5,excluded_by_rule,,,,,,,,,,,,,,,,,
+Na2Se,2026-09-06/chalcogen_refs/na2se/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000
+Na2Se,2026-09-06/chalcogen_refs/na2se/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,3,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000
+Na2Te,2026-09-06/chalcogen_refs/na2te/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002
+Na2Te,2026-09-06/chalcogen_refs/na2te/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,3,0,3,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002
+BrK3O,2026-09-06/k3obr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+K4O2,2026-09-06/k3obr/refs/k2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+K4O2,2026-09-06/k3obr/refs/k2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+BrK,2026-09-06/k3obr/refs/kbr_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000
+BrK,2026-09-06/k3obr/refs/kbr_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000
+BrK3O,2026-09-06/k3obr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+ClK3O,2026-09-06/k3ocl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+K4O2,2026-09-06/k3ocl/refs/k2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+K4O2,2026-09-06/k3ocl/refs/k2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+ClK,2026-09-06/k3ocl/refs/kcl_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Cl 06Sep2000
+ClK,2026-09-06/k3ocl/refs/kcl_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Cl 06Sep2000
+ClK3O,2026-09-06/k3ocl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+IK3O,2026-09-06/k3oi/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+K4O2,2026-09-06/k3oi/refs/k2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+K4O2,2026-09-06/k3oi/refs/k2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,6,64,PAW_PBE K_pv 17Jan2003;PAW_PBE O 08Apr2002
+IK,2026-09-06/k3oi/refs/ki_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002
+IK,2026-09-06/k3oi/refs/ki_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002
+IK3O,2026-09-06/k3oi/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+BrLi3O,2026-09-06/li3obr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+Li8O4,2026-09-06/li3obr/refs/li2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+Li8O4,2026-09-06/li3obr/refs/li2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+BrLi,2026-09-06/li3obr/refs/libr_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE Br 06Sep2000
+BrLi,2026-09-06/li3obr/refs/libr_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,2,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE Br 06Sep2000
+BrLi3O,2026-09-06/li3obr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE Br 06Sep2000
+ClLi3O,2026-09-06/li3ocl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+Li8O4,2026-09-06/li3ocl/refs/li2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+Li8O4,2026-09-06/li3ocl/refs/li2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+ClLi,2026-09-06/li3ocl/refs/licl_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE Cl 06Sep2000
+ClLi,2026-09-06/li3ocl/refs/licl_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,2,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE Cl 06Sep2000
+ClLi3O,2026-09-06/li3ocl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE Cl 06Sep2000
+ILi3O,2026-09-06/li3oi/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+Li8O4,2026-09-06/li3oi/refs/li2o_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+Li8O4,2026-09-06/li3oi/refs/li2o_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,12,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002
+ILi,2026-09-06/li3oi/refs/lii_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE I 08Apr2002
+ILi,2026-09-06/li3oi/refs/lii_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,2,60,PAW_PBE Li_sv 10Sep2004;PAW_PBE I 08Apr2002
+ILi3O,2026-09-06/li3oi/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,5,20,PAW_PBE Li_sv 10Sep2004;PAW_PBE O 08Apr2002;PAW_PBE I 08Apr2002
+FNa3O,2026-09-06/na3of/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+FNa,2026-09-06/na3of/refs/naf_final,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE F 08Apr2002
+FNa,2026-09-06/na3of/refs/naf_relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,3,0,2,60,PAW_PBE Na_pv 19Sep2006;PAW_PBE F 08Apr2002
+FNa3O,2026-09-06/na3of/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE O 08Apr2002;PAW_PBE F 08Apr2002
+BrNa3S,2026-09-06/na3sbr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE Br 06Sep2000
+BrNa3S,2026-09-06/na3sbr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,5,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE Br 06Sep2000
+ClNa3S,2026-09-06/na3scl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE Cl 06Sep2000
+ClNa3S,2026-09-06/na3scl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE Cl 06Sep2000
+BrNa3Se,2026-09-06/na3sebr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE Br 06Sep2000
+BrNa3Se,2026-09-06/na3sebr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE Br 06Sep2000
+ClNa3Se,2026-09-06/na3secl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE Cl 06Sep2000
+ClNa3Se,2026-09-06/na3secl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE Cl 06Sep2000
+INa3Se,2026-09-06/na3sei/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE I 08Apr2002
+INa3Se,2026-09-06/na3sei/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Se 06Sep2000;PAW_PBE I 08Apr2002
+INa3S,2026-09-06/na3si/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE I 08Apr2002
+INa3S,2026-09-06/na3si/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE S 06Sep2000;PAW_PBE I 08Apr2002
+BrNa3Te,2026-09-06/na3tebr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE Br 06Sep2000
+BrNa3Te,2026-09-06/na3tebr/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE Br 06Sep2000
+ClNa3Te,2026-09-06/na3tecl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE Cl 06Sep2000
+ClNa3Te,2026-09-06/na3tecl/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE Cl 06Sep2000
+INa3Te,2026-09-06/na3tei/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE I 08Apr2002
+INa3Te,2026-09-06/na3tei/relax,ok,520.00000000,PE,2,3,0,1,,100,Accurate,0.05000000,8 8 8,False,4,0,5,20,PAW_PBE Na_pv 19Sep2006;PAW_PBE Te 08Apr2002;PAW_PBE I 08Apr2002
+,2026-09-07/na3obh4_uspex_verify/final_static,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/na3obh4_uspex_verify/final_static2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/na3obh4_uspex_verify/relax,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/na3obh4_uspex_verify/relax2,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_47_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_48_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_49_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_50_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_51_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_52_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_53_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_54_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_55_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_56_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_57_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-07/uspex_na3o_bh4/Calculation/Calcfold_58_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_41_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_42_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_43_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_44_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_45_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_46_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_47_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_48_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_49_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_50_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+,2026-09-08/uspex_single_block_na3o_nh2/Calculation/Calcfold_51_1,excluded_by_rule,,,,,,,,,,,,,,,,,
+Br4H4K8O4,2026-09-14/k2oh_br/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Br4H4K8O4,2026-09-14/k2oh_br/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE Br 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4K8O4,2026-09-14/k2oh_cl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+Cl4H4K8O4,2026-09-14/k2oh_cl/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE Cl 06Sep2000;PAW_PBE O 08Apr2002
+H4I4K8O4,2026-09-14/k2oh_i/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,5 5 3,False,1,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+H4I4K8O4,2026-09-14/k2oh_i/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,5 5 3,False,200,0,20,38,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE I 08Apr2002;PAW_PBE O 08Apr2002
+BrK,2026-09-14/refs/kbr/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000
+BrK,2026-09-14/refs/kbr/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Br 06Sep2000
+ClK,2026-09-14/refs/kcl/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Cl 06Sep2000
+ClK,2026-09-14/refs/kcl/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE Cl 06Sep2000
+IK,2026-09-14/refs/ki/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,8 8 8,False,1,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002
+IK,2026-09-14/refs/ki/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,8 8 8,False,4,0,2,60,PAW_PBE K_pv 17Jan2003;PAW_PBE I 08Apr2002
+H2K2O2,2026-09-14/refs/koh/final_static,ok,520.00000000,PE,-1,2,0,1,,0,Accurate,0.05000000,6 8 6,False,1,0,6,48,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002
+H2K2O2,2026-09-14/refs/koh/relax,ok,520.00000000,PE,2,3,0,1,,200,Accurate,0.05000000,6 8 6,False,48,0,6,48,PAW_PBE K_pv 17Jan2003;PAW_PBE H 15Jun2001;PAW_PBE O 08Apr2002

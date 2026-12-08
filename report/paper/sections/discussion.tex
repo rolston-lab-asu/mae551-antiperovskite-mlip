@@ -1,0 +1,63 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{What the results mean in practice.} About 200 labelled frames spread over all 56 compositions
+bring the seen force error from 49.5 to 11.8~meV/\AA{}, in line with the roughly 100 configurations per
+application used by the MACE-MP-0 authors \citep{batatia2025foundation}, and the held-out force gain is already
+within seed range at 100 frames. That budget is enough for forces only: at 200 frames plain fine-tuning
+already gets \ce{Li3OCl} wrong, the number of flipped reaction signs is at its maximum (4.3), and the AIMD
+force error does not improve below 400 frames. The seen reaction MAE is lowest at 200 frames (8.9) and rises
+to 12.6 at 3{,}632; this may come from the falling number of epochs or from the composition-dependent drift
+of Table~\ref{tab:li3ox}, and we did not separate them. Full fine-tuning was the better default than the f5
+freeze level (frozen is worse on seen forces and reactions and on AIMD forces from 50 frames on, and has the same or more
+sign flips, clearly more only from 400 frames),
+for one set of untuned hyperparameters; its one advantage, a lower held-out reaction MAE from 400 frames on (31.4 vs 36.1 at 3{,}632),
+comes about equally from a smaller \ce{Li3OX} over-shift and from \ce{Na3TeX} (2.5 and 2.3 meV/atom of the gap). This agrees with \citet{radova2025finetuning}, whose f5 setting was less accurate than f4.
+
+\paragraph{The \ce{Li3OX} lesson.} The pretrained model got the \ce{Li3OCl} and \ce{Li3OBr} signs right partly
+for the wrong reason (Table~\ref{tab:li3ox}): a reaction energy is only right if the errors on both sides
+match, so accurate references are not enough. \citet{kim2025forgetting} call worse accuracy on unseen
+compositions of the fine-tuned family ``forgetting''; our case fits that only narrowly, as a lost cancellation
+plus a composition-dependent shift, not a general loss of Li chemistry (the sign reversals are concentrated in \ce{Li3OX}, but reaction errors also rise for other families, Sec.~\ref{sec:results}), and \citet{mohandas2026steels}
+found severe forgetting on Materials Project data for the same base model, which we did not test. The
+published remedies are multihead replay \citep{batatia2025foundation} and elastic weight consolidation
+\citep{kirkpatrick2017overcoming,kim2025forgetting}. We tested the first, in three seeds: the references stay corrected, the over-shift disappears and all 12 held-out signs are right in every seed and at both budgets (Table~\ref{tab:replay}). The smaller
+held-out force gain with replay is consistent with part of what plain fine-tuning transfers to the SCN
+compounds being the same composition-dependent shift. Replay also changed the loss and step count; the single-head control lowers the wrong-sign \ce{Li3OCl} energy (3{,}632 frames: $+7.5$ against $+19.0$ meV/atom) and the \ce{Li3OX} reaction error by at most 26\%, but keeps wrong signs in 10 of 12 \ce{Li3OCl}/\ce{Li3OBr} predictions across seeds and budgets (all 6 at 3{,}632 frames). We therefore attribute the sign repair to replay rather than to the loss or step count alone; the control does not isolate which part of replay (second head, replay data or their interaction) matters.
+
+\paragraph{What the held-out gain is, and is not.} The 19\% held-out force gain is close to the $\sim$15\%
+reduction that \citet{deng2025systematic} obtained by linearly rescaling universal-potential forces, but one
+factor fitted on our pool makes every test set worse; this rules out only that one pool-fitted correction, not
+environment-dependent corrections of the softening. The held-out compositions
+share reference compounds and the structure type with the pool and are held out from fine-tuning only: MPtrj
+contains \ce{Li3OCl}, \ce{Li3OBr} and \ce{K2OHBr} by composition (a formula match, structures not compared)
+but none of the other 12, so those three may not be out of distribution for the pretrained model. The
+\ce{Li3OX} over-shift also appears for \ce{Li3OI}, which MPtrj does not contain (Table~\ref{tab:li3ox}), so the
+shift does not require a formula match in MPtrj. The pretraining sets of the other foundation models were checked only
+by an Alexandria composition match.
+
+\paragraph{A practical protocol.} The results suggest a short protocol for a new family of compounds.
+(i) Before fine-tuning, score candidate pretrained potentials on a cheap DFT test: our 42 reactions need only
+71 static calculations. Here a different foundation model (GRACE-3L) already beat fine-tuned MACE on
+held-out reactions without any training (Table~\ref{tab:fm}), although we cannot rule out that it has seen
+related structures. (ii) Report forces against a predict-zero-force baseline, because near-equilibrium
+frames have small forces and a model can improve on every force metric and still be no better than zero.
+(iii) Check reaction signs on structures outside the training pool: per-atom accuracy does not make a model
+accurate for energy differences between compounds, a point \citet{riebesell2025framework} make for formation
+energies versus decomposition enthalpies. (iv) If fine-tuning is needed, keep pretraining data in the loss
+(replay) and do not rely on one global force rescaling.
+
+\paragraph{Limitations.} All labels use one functional (PBE without dispersion), one base model, one freeze
+level and untuned hyperparameters. The held-out force set is small (298 frames from \ce{K2OHX} and the SCN
+compounds), and the SCN family was moved to it after the zero-shot evaluation, which adds large errors.
+The replay test covers one base model, one replay size (1{,}000 structures), two budgets, three seeds and the original composition split, with a different loss and step count; forgetting on the pretraining distribution was not measured and the components of replay were not ablated. The MD test is 10~ps of one composition in a 40-atom cell against
+lower-precision AIMD, so ion transport is not validated. The foundation-model comparison covers single
+checkpoints whose training data we could not fully check, and \ce{K2OHX} and the SCN compounds are
+hypothetical.
+
+\paragraph{Future directions.} (i) Run replay with the default 10{,}000 replay structures and the
+loss of Eq.~\ref{eq:loss} across the full budget range, and compare with elastic weight consolidation and the
+f4 freeze level, reporting forces against the zero-force baseline. (ii) Fine-tune GRACE on the same pool and
+run it in longer MD in larger cells, to measure Na-ion diffusion, which the 10~ps test here does not.
+(iii) Use active learning on the SCN compounds and pair the potential with a screening model for candidate
+antiperovskites, which needs many more verified synthesised positives than we had.

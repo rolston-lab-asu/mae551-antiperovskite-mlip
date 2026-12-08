@@ -1,0 +1,4 @@
+task 0: replay n200 seed0 on sg002 NVIDIA A100-SXM4-80GB
+lrwxr-x--- 1 USER grp_qhong7 48 Nov 30 14:22 /home/USER/.cache/mace/mp_traj_combinedxyz -> /scratch/USER/mace_cache/mp_traj_combinedxyz
+replay_n200_s0 31.9 min id_test   n= 1094 (F on 1053)  F_MAE=  13.7 meV/A  F_rel=0.879  E_raw=  13.4  E_centered=   8.0 meV/atom
+ood_test  n= 1493 (F on 1450)  F_MAE= 203.9 meV/A  F_rel=0.760  E_raw=  84.2  E_centered=  55.2 meV/atom

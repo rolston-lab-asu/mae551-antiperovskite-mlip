@@ -1,0 +1,94 @@
+{
+ "GRACE-2L-OMAT": {
+  "seen": {
+   "n": 30,
+   "mae": 10.525432273396008,
+   "flips": 1,
+   "flipped": [
+    "Na3OCl"
+   ]
+  },
+  "heldout": {
+   "n": 12,
+   "mae": 6.656496079194102,
+   "flips": 0,
+   "flipped": []
+  },
+  "all": {
+   "n": 42,
+   "mae": 9.420021932195464,
+   "flips": 1,
+   "flipped": [
+    "Na3OCl"
+   ]
+  }
+ },
+ "GRACE-3L-OMAT-large-ft-AM": {
+  "seen": {
+   "n": 30,
+   "mae": 2.4505131492659236,
+   "flips": 0,
+   "flipped": []
+  },
+  "heldout": {
+   "n": 12,
+   "mae": 4.7392197402793945,
+   "flips": 0,
+   "flipped": []
+  },
+  "all": {
+   "n": 42,
+   "mae": 3.1044293181269147,
+   "flips": 0,
+   "flipped": []
+  }
+ },
+ "MACE-MP-0b3": {
+  "seen": {
+   "n": 30,
+   "mae": 25.469927941643732,
+   "flips": 1,
+   "flipped": [
+    "Na3O(CN)"
+   ]
+  },
+  "heldout": {
+   "n": 12,
+   "mae": 51.760065924734285,
+   "flips": 0,
+   "flipped": []
+  },
+  "all": {
+   "n": 42,
+   "mae": 32.98139593681246,
+   "flips": 1,
+   "flipped": [
+    "Na3O(CN)"
+   ]
+  }
+ },
+ "mace-omat-0-medium": {
+  "seen": {
+   "n": 30,
+   "mae": 10.027567757338083,
+   "flips": 1,
+   "flipped": [
+    "Na3O(CN)"
+   ]
+  },
+  "heldout": {
+   "n": 12,
+   "mae": 6.788658739854661,
+   "flips": 0,
+   "flipped": []
+  },
+  "all": {
+   "n": 42,
+   "mae": 9.102165180914248,
+   "flips": 1,
+   "flipped": [
+    "Na3O(CN)"
+   ]
+  }
+ }
+}

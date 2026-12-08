@@ -1,0 +1,7 @@
+budget,convention,n_degraded_ge2seeds,n_lost_cancellation,lost_cancellation
+200,native,12,8,Na3OCl;Na3OI;Na3O(BH4);Na3O(NO2);Na3O(OH);Li3OCl;Li3OBr;Li3OI
+200,aligned,12,8,Na3OCl;Na3OI;Na3O(BH4);Na3O(NO2);Na3O(OH);Na3S(SCN);Na3O(SCN);Li3OI
+1600,native,14,5,Na3O(BH4);Na3O(NO2);Li3OCl;Li3OBr;Li3OI
+1600,aligned,14,9,Na3OCl;Na3OBr;Na3OI;Na3O(BH4);Na3O(NO2);Na3O(OH);Na3S(SCN);Na3O(SCN);Li3OI
+3632,native,14,5,Na3OCl;Na3O(BH4);Li3OCl;Li3OBr;Li3OI
+3632,aligned,14,9,Na3OCl;Na3OBr;Na3OI;Na3O(BH4);Na3O(NO2);Na3O(OH);Na3S(SCN);Na3O(SCN);Li3OI

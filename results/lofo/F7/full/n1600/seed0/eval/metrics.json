@@ -1,0 +1,557 @@
+{
+ "model": "/scratch/USER/mae551/results/lofo/F7/full/n1600/seed0/full_n1600_s0.model",
+ "FMIN": 0.001,
+ "id_test": {
+  "n_frames": 1278,
+  "n_force_frames": 1228,
+  "energy_mae_raw": 10.736309413966943,
+  "energy_mae_centered": 7.229923292767025,
+  "force_mae": 0.0094926047244176,
+  "force_rmse": 0.015372929831966425,
+  "force_rel": 0.4637020593972065,
+  "per_comp": {
+   "K2O": {
+    "n_frames": 3,
+    "n_force_frames": 3,
+    "energy_mae_raw": 3.5820639416029745,
+    "energy_mae_centered": 2.6319687170447043e-13,
+    "force_mae": 0.0003589450000000002,
+    "force_rmse": 0.0007525384657019941,
+    "force_rel": 0.243468685205422
+   },
+   "K3OBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 1.2308781326240137,
+    "energy_mae_centered": null
+   },
+   "K3OCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 3.9943287185607805,
+    "energy_mae_centered": null
+   },
+   "K3OI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 4.836944529441922,
+    "energy_mae_centered": null
+   },
+   "KBr": {
+    "n_frames": 2,
+    "n_force_frames": 0,
+    "energy_mae_raw": 9.14740030858363,
+    "energy_mae_centered": 0.0015095638778994669
+   },
+   "KCl": {
+    "n_frames": 2,
+    "n_force_frames": 0,
+    "energy_mae_raw": 2.180119299726835,
+    "energy_mae_centered": 2.0052486560118155e-05
+   },
+   "KI": {
+    "n_frames": 2,
+    "n_force_frames": 0,
+    "energy_mae_raw": 2.645548369727857,
+    "energy_mae_centered": 0.005038502930654332
+   },
+   "KOH": {
+    "n_frames": 11,
+    "n_force_frames": 11,
+    "energy_mae_raw": 3.0692069446694434,
+    "energy_mae_centered": 0.22636357421583417,
+    "force_mae": 0.0021589244949494946,
+    "force_rmse": 0.0027113889152185827,
+    "force_rel": 0.24953092703759186
+   },
+   "Li2O": {
+    "n_frames": 3,
+    "n_force_frames": 0,
+    "energy_mae_raw": 1.7650503580119745,
+    "energy_mae_centered": 2.6319687170447043e-13
+   },
+   "Li3OBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 0.012855265406841454,
+    "energy_mae_centered": null
+   },
+   "Li3OCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 0.8172596477784566,
+    "energy_mae_centered": null
+   },
+   "Li3OI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 0.524837241278675,
+    "energy_mae_centered": null
+   },
+   "LiBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 3.0382929645726975,
+    "energy_mae_centered": null
+   },
+   "LiCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 0.14472696299172583,
+    "energy_mae_centered": null
+   },
+   "LiI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 0.020062967772460638,
+    "energy_mae_centered": null
+   },
+   "Na2O": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 8.801675206578116,
+    "energy_mae_centered": null
+   },
+   "Na2O3HN": {
+    "n_frames": 102,
+    "n_force_frames": 102,
+    "energy_mae_raw": 13.364717988555912,
+    "energy_mae_centered": 8.86114141051974,
+    "force_mae": 0.012489603679971989,
+    "force_rmse": 0.017039198627467035,
+    "force_rel": 0.45254505283880825
+   },
+   "Na2O4HN": {
+    "n_frames": 120,
+    "n_force_frames": 120,
+    "energy_mae_raw": 7.457940638539987,
+    "energy_mae_centered": 8.938781318148331,
+    "force_mae": 0.011753893513020832,
+    "force_rmse": 0.015084236035857238,
+    "force_rel": 0.3477721670026598
+   },
+   "Na2OH3N": {
+    "n_frames": 156,
+    "n_force_frames": 156,
+    "energy_mae_raw": 5.7967472829366855,
+    "energy_mae_centered": 3.3792221602579504,
+    "force_mae": 0.007739469819139195,
+    "force_rmse": 0.010591855296630264,
+    "force_rel": 0.4929467294025491
+   },
+   "Na2OH5B": {
+    "n_frames": 113,
+    "n_force_frames": 113,
+    "energy_mae_raw": 6.163163503422305,
+    "energy_mae_centered": 6.00555373114242,
+    "force_mae": 0.005066302663061292,
+    "force_rmse": 0.006306698278788638,
+    "force_rel": 0.5585880419376124
+   },
+   "Na2OHBF4": {
+    "n_frames": 67,
+    "n_force_frames": 67,
+    "energy_mae_raw": 8.566616544064816,
+    "energy_mae_centered": 8.589053615394587,
+    "force_mae": 0.0075692987382531786,
+    "force_rmse": 0.011204018015943396,
+    "force_rel": 1.4383147138522459
+   },
+   "Na2OHBr": {
+    "n_frames": 46,
+    "n_force_frames": 46,
+    "energy_mae_raw": 11.17883278094071,
+    "energy_mae_centered": 11.366352239092983,
+    "force_mae": 0.003692158373188406,
+    "force_rmse": 0.005027290378377818,
+    "force_rel": 0.49384211540487905
+   },
+   "Na2OHCN": {
+    "n_frames": 123,
+    "n_force_frames": 123,
+    "energy_mae_raw": 12.919139397959365,
+    "energy_mae_centered": 9.126674245885138,
+    "force_mae": 0.013333751898148147,
+    "force_rmse": 0.018945323013273386,
+    "force_rel": 0.4891051089342069
+   },
+   "Na2OHCl": {
+    "n_frames": 47,
+    "n_force_frames": 47,
+    "energy_mae_raw": 6.558716013318267,
+    "energy_mae_centered": 6.518437672226473,
+    "force_mae": 0.0028729969361702126,
+    "force_rmse": 0.0039931412019687754,
+    "force_rel": 0.5379984377197569
+   },
+   "Na2OHI": {
+    "n_frames": 53,
+    "n_force_frames": 53,
+    "energy_mae_raw": 18.35026821919421,
+    "energy_mae_centered": 18.25728192762528,
+    "force_mae": 0.003976910317610063,
+    "force_rmse": 0.006629252599360088,
+    "force_rel": 0.5251817213443042
+   },
+   "Na2OSHCN": {
+    "n_frames": 118,
+    "n_force_frames": 118,
+    "energy_mae_raw": 20.150281284201817,
+    "energy_mae_centered": 16.579374493881563,
+    "force_mae": 0.017586054604519775,
+    "force_rmse": 0.029190784637704952,
+    "force_rel": 0.4699233618685752
+   },
+   "Na2S": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 36.56681891284682,
+    "energy_mae_centered": null
+   },
+   "Na2Se": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 3.2531359710408956,
+    "energy_mae_centered": null
+   },
+   "Na2Te": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 1.6133771575811788,
+    "energy_mae_centered": null
+   },
+   "Na3O2H": {
+    "n_frames": 21,
+    "n_force_frames": 21,
+    "energy_mae_raw": 9.181907004852736,
+    "energy_mae_centered": 0.125477975252807,
+    "force_mae": 0.003774514074074074,
+    "force_rmse": 0.0039326945574604906,
+    "force_rel": 0.3288365840209152
+   },
+   "Na3O2SN": {
+    "n_frames": 29,
+    "n_force_frames": 29,
+    "energy_mae_raw": 15.671544147180454,
+    "energy_mae_centered": 2.8654244788076864,
+    "force_mae": 0.004411780837438424,
+    "force_rmse": 0.007612976665861578,
+    "force_rel": 0.5159667125475453
+   },
+   "Na3O3N": {
+    "n_frames": 16,
+    "n_force_frames": 16,
+    "energy_mae_raw": 8.410731055220642,
+    "energy_mae_centered": 0.07162102940097942,
+    "force_mae": 0.007153078869047619,
+    "force_rmse": 0.01018816035594182,
+    "force_rel": 1.5114790023323377
+   },
+   "Na3O3SN": {
+    "n_frames": 41,
+    "n_force_frames": 41,
+    "energy_mae_raw": 16.254130779218467,
+    "energy_mae_centered": 5.203364746132948,
+    "force_mae": 0.0031957806808943093,
+    "force_rmse": 0.006237245225726569,
+    "force_rel": 0.41003148502200215
+   },
+   "Na3O4N": {
+    "n_frames": 15,
+    "n_force_frames": 15,
+    "energy_mae_raw": 4.399265047223308,
+    "energy_mae_centered": 1.2595529912440477,
+    "force_mae": 0.005229508861111111,
+    "force_rmse": 0.010231631639563287,
+    "force_rel": 1.0140527826356904
+   },
+   "Na3OBF4": {
+    "n_frames": 2,
+    "n_force_frames": 2,
+    "energy_mae_raw": 17.91599587117708,
+    "energy_mae_centered": 0.3120544444444029,
+    "force_mae": 0.0011070196296296296,
+    "force_rmse": 0.0016604799839615766,
+    "force_rel": 2.2951884165938803
+   },
+   "Na3OBr": {
+    "n_frames": 4,
+    "n_force_frames": 0,
+    "energy_mae_raw": 8.567629176533131,
+    "energy_mae_centered": 0.04674849999979358
+   },
+   "Na3OCN": {
+    "n_frames": 17,
+    "n_force_frames": 17,
+    "energy_mae_raw": 7.387758845889208,
+    "energy_mae_centered": 0.08522356644104653,
+    "force_mae": 0.009609141045751633,
+    "force_rmse": 0.013266156580243426,
+    "force_rel": 0.4324841873960642
+   },
+   "Na3OCl": {
+    "n_frames": 3,
+    "n_force_frames": 0,
+    "energy_mae_raw": 3.720090633755291,
+    "energy_mae_centered": 0.0005840000000034706
+   },
+   "Na3OF": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 14.287368849383597,
+    "energy_mae_centered": null
+   },
+   "Na3OH": {
+    "n_frames": 2,
+    "n_force_frames": 0,
+    "energy_mae_raw": 29.389287953496357,
+    "energy_mae_centered": 0.24536299999997624
+   },
+   "Na3OH2N": {
+    "n_frames": 14,
+    "n_force_frames": 14,
+    "energy_mae_raw": 3.4945637002426513,
+    "energy_mae_centered": 0.032903591906799354,
+    "force_mae": 0.006680397959183674,
+    "force_rmse": 0.010755000039320234,
+    "force_rel": 1.9725491374545627
+   },
+   "Na3OH4B": {
+    "n_frames": 2,
+    "n_force_frames": 2,
+    "energy_mae_raw": 0.5816310740299633,
+    "energy_mae_centered": 0.07967833333290114,
+    "force_mae": 0.0007462177777777778,
+    "force_rmse": 0.0011288820156456333,
+    "force_rel": 0.6293802841690784
+   },
+   "Na3OI": {
+    "n_frames": 3,
+    "n_force_frames": 0,
+    "energy_mae_raw": 9.515842330171628,
+    "energy_mae_centered": 3.155993984667778e-13
+   },
+   "Na3OSCN": {
+    "n_frames": 27,
+    "n_force_frames": 27,
+    "energy_mae_raw": 6.193180785161862,
+    "energy_mae_centered": 0.6342811439718348,
+    "force_mae": 0.020848359347442683,
+    "force_rmse": 0.022526565328408407,
+    "force_rel": 1.0619759862148033
+   },
+   "Na3S2CN": {
+    "n_frames": 30,
+    "n_force_frames": 30,
+    "energy_mae_raw": 6.64054279018808,
+    "energy_mae_centered": 1.6870244189173016,
+    "force_mae": 0.011222305079365079,
+    "force_rmse": 0.014219989772501199,
+    "force_rel": 1.4060925868351684
+   },
+   "Na3SBF4": {
+    "n_frames": 3,
+    "n_force_frames": 3,
+    "energy_mae_raw": 36.262734598106285,
+    "energy_mae_centered": 0.13831883965072458,
+    "force_mae": 0.0028351440740740745,
+    "force_rmse": 0.00425252409900735,
+    "force_rel": 1.0496518831464958
+   },
+   "Na3SBr": {
+    "n_frames": 2,
+    "n_force_frames": 0,
+    "energy_mae_raw": 13.638713677186232,
+    "energy_mae_centered": 0.3728309999999624
+   },
+   "Na3SCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 13.765477324884401,
+    "energy_mae_centered": null
+   },
+   "Na3SI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 32.4113613546416,
+    "energy_mae_centered": null
+   },
+   "Na3SeBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 5.070006487073542,
+    "energy_mae_centered": null
+   },
+   "Na3SeCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 11.842854825217941,
+    "energy_mae_centered": null
+   },
+   "Na3SeI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 6.944561882878375,
+    "energy_mae_centered": null
+   },
+   "Na3TeBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 14.683338751889607,
+    "energy_mae_centered": null
+   },
+   "Na3TeCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 24.86312450000092,
+    "energy_mae_centered": null
+   },
+   "Na3TeI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 2.869943739794678,
+    "energy_mae_centered": null
+   },
+   "NaBF4": {
+    "n_frames": 8,
+    "n_force_frames": 8,
+    "energy_mae_raw": 20.848408075491303,
+    "energy_mae_centered": 0.8117607309364363,
+    "force_mae": 0.003270848333333333,
+    "force_rmse": 0.004141964568610864,
+    "force_rel": 0.6599812814269828
+   },
+   "NaBr": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 6.537646712431844,
+    "energy_mae_centered": null
+   },
+   "NaCN": {
+    "n_frames": 7,
+    "n_force_frames": 7,
+    "energy_mae_raw": 18.39715940108531,
+    "energy_mae_centered": 0.011049207069013736,
+    "force_mae": 0.0015939750793650795,
+    "force_rmse": 0.0033533543246793995,
+    "force_rel": 0.2907345725078346
+   },
+   "NaCl": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 4.98494516197967,
+    "energy_mae_centered": null
+   },
+   "NaF": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 38.255461467570306,
+    "energy_mae_centered": null
+   },
+   "NaH": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 29.799854834660522,
+    "energy_mae_centered": null
+   },
+   "NaH2N": {
+    "n_frames": 5,
+    "n_force_frames": 5,
+    "energy_mae_raw": 15.957920547184125,
+    "energy_mae_centered": 0.03763432901806176,
+    "force_mae": 0.0014468170416666666,
+    "force_rmse": 0.001782892204105336,
+    "force_rel": 0.24314899058314174
+   },
+   "NaH4B": {
+    "n_frames": 4,
+    "n_force_frames": 4,
+    "energy_mae_raw": 13.372003666839957,
+    "energy_mae_centered": 0.1824996101205123,
+    "force_mae": 0.0018816483333333332,
+    "force_rmse": 0.0029281540068030816,
+    "force_rel": 0.6576212456265523
+   },
+   "NaI": {
+    "n_frames": 1,
+    "n_force_frames": 0,
+    "energy_mae_raw": 16.461444048057494,
+    "energy_mae_centered": null
+   },
+   "NaO2N": {
+    "n_frames": 6,
+    "n_force_frames": 6,
+    "energy_mae_raw": 3.7582276885609702,
+    "energy_mae_centered": 0.6019823052737392,
+    "force_mae": 0.005880732361111111,
+    "force_rmse": 0.007499603462696008,
+    "force_rel": 1.5614456465710709
+   },
+   "NaO3N": {
+    "n_frames": 7,
+    "n_force_frames": 7,
+    "energy_mae_raw": 20.046579382014126,
+    "energy_mae_centered": 0.5341881478917213,
+    "force_mae": 0.002497903023809524,
+    "force_rmse": 0.003997902119629357,
+    "force_rel": 0.6486930693313921
+   },
+   "NaOH": {
+    "n_frames": 5,
+    "n_force_frames": 5,
+    "energy_mae_raw": 23.322454119892555,
+    "energy_mae_centered": 0.24723509596905585,
+    "force_mae": 0.004822612222222223,
+    "force_rmse": 0.005163847519673033,
+    "force_rel": 0.8954878528756973
+   },
+   "NaSCN": {
+    "n_frames": 10,
+    "n_force_frames": 10,
+    "energy_mae_raw": 9.156382083624948,
+    "energy_mae_centered": 0.11302120450466191,
+    "force_mae": 0.003314330666666666,
+    "force_rmse": 0.004852710840544953,
+    "force_rel": 0.7478749359498414
+   }
+  }
+ },
+ "ood_test": {
+  "n_frames": 603,
+  "n_force_frames": 603,
+  "energy_mae_raw": 68.71322878781987,
+  "energy_mae_centered": 27.382029574180432,
+  "force_mae": 0.039412513632946386,
+  "force_rmse": 0.3339055735309566,
+  "force_rel": 0.1446732830847391,
+  "per_comp": {
+   "K2OHBr": {
+    "n_frames": 201,
+    "n_force_frames": 201,
+    "energy_mae_raw": 64.17222974486246,
+    "energy_mae_centered": 31.58387589377017,
+    "force_mae": 0.04168088280348259,
+    "force_rmse": 0.36430800005192027,
+    "force_rel": 0.15943715579654805
+   },
+   "K2OHCl": {
+    "n_frames": 201,
+    "n_force_frames": 201,
+    "energy_mae_raw": 56.543487522595925,
+    "energy_mae_centered": 19.242728976498935,
+    "force_mae": 0.038814780652570484,
+    "force_rmse": 0.4017406454727938,
+    "force_rel": 0.1329597224258541
+   },
+   "K2OHI": {
+    "n_frames": 201,
+    "n_force_frames": 201,
+    "energy_mae_raw": 85.42396909600124,
+    "energy_mae_centered": 31.319483852272178,
+    "force_mae": 0.03774187744278606,
+    "force_rmse": 0.2009052786224998,
+    "force_rel": 0.1573655132580922
+   }
+  }
+ }
+}

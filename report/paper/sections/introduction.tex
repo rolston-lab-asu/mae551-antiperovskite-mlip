@@ -1,0 +1,51 @@
+\section{Introduction}
+
+Lithium- and sodium-rich antiperovskites are candidate solid electrolytes for solid-state batteries
+\citep{xia2022antiperovskite}. \ce{Li3OCl} conducts \ce{Li+} at $0.85\times10^{-3}$\,S/cm at room
+temperature \citep{zhao2012superionic}, and \ce{Na3O(BH4)} conducts four orders of magnitude better than
+\ce{Na3OX}, which \citet{sun2019rotational} link to nearly free rotation of the \ce{BH4-} anion. Studying these
+materials needs molecular dynamics (MD) long enough to sample ion hops and anion rotation, and small energy
+differences to be right: with the PBE density functional, \ce{Li3OCl} lies only 22\,meV/atom above
+\ce{Li2O + LiCl} \citep{emly2013phase}. Density functional theory (DFT) gives these energies and forces but is
+expensive. Machine-learned interatomic potentials (MLIPs) fitted to DFT run several orders of magnitude
+faster \citep{behler2007generalized}, but a potential built from scratch needs a lot of DFT data:
+\citet{binfaheem2026volcano} used 28{,}637 structures for a single family, \ce{Li3OCl_{1-x}Br_{x}}.
+
+Universal, or foundation, MLIPs lower this cost. They are trained once on DFT data spanning most of the
+periodic table, mainly relaxation trajectories from the Materials Project
+\citep{chen2022universal,deng2023chgnet,batatia2025foundation}. Used as they are (zero-shot), they make
+systematic errors, such as a potential-energy surface (PES) that is too soft
+\citep{deng2025systematic,focassio2025performance}, and the MACE-MP-0 authors expect fine-tuning to be needed
+for quantitative accuracy \citep{batatia2025foundation}. Fine-tuning has worked with little data: about 100
+configurations per application for MACE-MP-0, a few tens of structures for ice polymorphs
+\citep{kaur2025dataefficient}, and 10--20\% of a dataset of several thousand structures with part of MACE-MP
+frozen \citep{radova2025finetuning}. For a family of related compounds, three questions are open in the work
+we reviewed: how many fine-tuning frames are needed before the gain levels off, whether freezing part of the
+network helps, and whether the gains carry over to compositions outside the fine-tuning set
+\citep{radova2025finetuning,kaur2025dataefficient,kim2025forgetting}. A fourth concern is what a good test score means: screening for stable compounds depends on energy differences between compounds, which force and per-atom energy errors on test frames do not measure. We ask: \emph{when MACE-MP-0b3-medium is
+fine-tuned on antiperovskite DFT data, how do its errors on seen and held-out compositions change with the
+number of frames and with freezing, does it still get decomposition energies right, and would a different
+pretrained potential have done better without fine-tuning?}
+
+We computed 6{,}725 PBE frames in 208 VASP runs covering 71 compositions: 56 \emph{seen} compositions, whose
+frames form a 3{,}632-frame pool for nested fine-tuning sets, and 15 \emph{held out} (Section~\ref{sec:methods}).
+Our main findings, with errors given as mean absolute errors (MAE):
+\begin{itemize}
+  \item \textbf{Seen compositions improve a lot, held-out ones a little.} Full fine-tuning on 3{,}632 frames
+  lowers the seen force MAE from 49.5 to 5.4\,meV/\AA; on held-out compositions it falls only from 85.1 to
+  68.8, complete by about 200 frames, and predicting zero force (30.8) beats it.
+  \item \textbf{Fine-tuning loses an error cancellation.} Every plain fine-tuned model predicts the held-out
+  \ce{Li3OCl} (from 200 frames) and \ce{Li3OBr} (from 400) to be stable against \ce{Li2O} + LiX, the opposite of
+  DFT. The pretrained model's errors on \ce{Li3OX} and on its references cancel; fine-tuning fixes the
+  references but over-shifts \ce{Li3OX}.
+  \item \textbf{Replay repairs the signs.} A second head trained on 1{,}000 pretraining structures
+  restores all 12 held-out reaction signs in all three seeds at both budgets, which a single-head control with
+  the same loss and step count does not; the held-out force gain shrinks from 19\% to 10\% (200 frames) and 16\%
+  (3{,}632 frames).
+  \item \textbf{Other pretrained potentials are a strong baseline.} Without training, GRACE-3L gets all 42
+  reaction signs right (held-out MAE 4.7 against 36 for fine-tuned MACE), while MACE-OMAT-0 and GRACE-2L are
+  accurate on reactions but no better than zero force on near-equilibrium forces.
+\end{itemize}
+Beyond the materials question, the study tests whether a graph neural network pretrained on a large dataset
+adapts to a small new one, whether freezing layers regularises, and whether a model that scores well on
+held-out frames also gets the energy differences between compounds right.

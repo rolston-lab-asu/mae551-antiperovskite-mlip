@@ -1,0 +1,28 @@
+{
+  "model": "/scratch/USER/mae551/results/lofo/F8/full/n200/seed0/full_n200_s0.model",
+  "model_sha256": "b13928eaa2e619e3dfbdd6302a18538445359da8d22f11acf7e487a8ca2c397d",
+  "dataset_sha256": "5788c7b9bc2e4e67672aea2368e0f965d6439f3cd2cd273de7fdd5b15c7f31bf",
+  "python": "3.12.15",
+  "ase": "3.29.0",
+  "torch": "2.5.1+cu124",
+  "mace": "0.3.17",
+  "device": "cuda",
+  "head": null,
+  "default_dtype": "float64",
+  "threads": 1,
+  "dispersion_added": false,
+  "geometry_policy": "Unchanged archived DFT static geometries; no MACE relaxation",
+  "metrics": {
+    "all": {
+      "count": 42,
+      "reaction_MAE_meV_per_atom": 18.254477914142296,
+      "reaction_RMSE_meV_per_atom": 24.24604525953048
+    },
+    "qc_pass": {
+      "count": 32,
+      "reaction_MAE_meV_per_atom": 14.842255484030295,
+      "reaction_RMSE_meV_per_atom": 19.433533452720365
+    }
+  },
+  "caution": "Raw total-energy offsets may differ by model reference convention. Balanced reaction energies cancel constant elemental offsets. These selected-reaction energies are not full convex-hull energies."
+}

@@ -1,0 +1,35 @@
+{
+ "n_atoms": 40,
+ "L": 9.07909839,
+ "steps": {
+  "nvt_eq": 2000,
+  "nvt_prod": 10000,
+  "nve": 5000
+ },
+ "stable": true,
+ "first_violation": null,
+ "T_target": 464.0,
+ "T_prod_mean": 463.12440441246366,
+ "dmin_overall": 1.9500421448176526,
+ "fmax_overall": 2.606569220449904,
+ "nve_drift_meV_atom_ps": 8.769152281053916e-05,
+ "nve_std_meV_atom": 0.0034763368566886454,
+ "nve_T_mean": 419.7722021511154,
+ "model": "/home/USER/.cache/mace/macemp0b3mediummodel",
+ "wall_min": 8.99598471323649,
+ "rdf_L1": {
+  "Na-O": 0.13889180865742315,
+  "Na-Cl": 0.3190803705452993,
+  "Na-Na": 0.1083471731559216
+ },
+ "rdf_first_peak_A": {
+  "Na-O": 2.2750000000000004,
+  "Na-Cl": 3.075,
+  "Na-Na": 3.225
+ },
+ "rdf_first_peak_A_aimd": {
+  "Na-O": 2.2750000000000004,
+  "Na-Cl": 3.0250000000000004,
+  "Na-Na": 3.225
+ }
+}

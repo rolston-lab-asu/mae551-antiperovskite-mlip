@@ -1,0 +1,8 @@
+{
+ "model": "C:\\Users\\USER\\Downloads\\Academics\\Coursework\\MAE551_Antiperovskite_MLIP\\results\\finetune\\frozen5\\n1600\\seed0\\frozen5_n1600_s0.model",
+ "n_frames": 1050,
+ "force_mae": 0.02369125628714286,
+ "force_rmse": 0.029982169511508974,
+ "force_rel": 0.07982831203872343,
+ "energy_mae_centered": 0.7870966633526328
+}

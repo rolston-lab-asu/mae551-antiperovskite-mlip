@@ -1,0 +1,55 @@
+strategy,budget,family,n_reactions,mae_zeroshot,mae_finetuned,D,robust_flips_ge2seeds_abs0,robust_flips_ge2seeds_abs5,robust_flips_ge2seeds_abs10
+full,200,F1 Na3OX,4,7.86,5.63,-2.23,Na3OCl,,
+full,200,F10 SCN,3,57.72,47.67,-10.05,,,
+full,200,F2 Na3SX,3,29.56,4.48,-25.08,,,
+full,200,F3 Na3SeX,3,58.34,33.15,-25.19,,,
+full,200,F4 Na3TeX,3,78.17,44.74,-33.42,,,
+full,200,F5 Li3OX,3,12.82,26.61,13.8,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+full,200,F6 K3OX,3,16.65,1.39,-15.25,,,
+full,200,F8 Na2OHX,3,36.27,12.51,-23.76,,,
+full,200,F9 molecular non-SCN,17,28.54,11.08,-17.46,Na3O(BH4),Na3O(BH4),
+full,1600,F1 Na3OX,4,7.86,19.94,12.08,,,
+full,1600,F10 SCN,3,57.72,50.81,-6.9,,,
+full,1600,F2 Na3SX,3,29.56,6.41,-23.15,,,
+full,1600,F3 Na3SeX,3,58.34,27.76,-30.58,,,
+full,1600,F4 Na3TeX,3,78.17,39.79,-38.37,,,
+full,1600,F5 Li3OX,3,12.82,35.06,22.24,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+full,1600,F6 K3OX,3,16.65,3.37,-13.28,,,
+full,1600,F8 Na2OHX,3,36.27,5.52,-30.75,,,
+full,1600,F9 molecular non-SCN,17,28.54,13.56,-14.99,Na3O(BH4);Na2OH(BH4),Na3O(BH4),
+full,3632,F1 Na3OX,4,7.86,18.48,10.62,,,
+full,3632,F10 SCN,3,57.72,49.19,-8.53,,,
+full,3632,F2 Na3SX,3,29.56,7.16,-22.4,,,
+full,3632,F3 Na3SeX,3,58.34,23.3,-35.04,,,
+full,3632,F4 Na3TeX,3,78.17,33.03,-45.13,,,
+full,3632,F5 Li3OX,3,12.82,38.82,26.0,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+full,3632,F6 K3OX,3,16.65,4.16,-12.48,,,
+full,3632,F8 Na2OHX,3,36.27,9.01,-27.25,,,
+full,3632,F9 molecular non-SCN,17,28.54,14.25,-14.3,Na3O(BH4);Na2OH(BH4),Na3O(BH4),
+frozen5,200,F1 Na3OX,4,7.86,9.15,1.29,,,
+frozen5,200,F10 SCN,3,57.72,48.21,-9.51,,,
+frozen5,200,F2 Na3SX,3,29.56,4.73,-24.83,,,
+frozen5,200,F3 Na3SeX,3,58.34,37.17,-21.17,,,
+frozen5,200,F4 Na3TeX,3,78.17,47.89,-30.28,,,
+frozen5,200,F5 Li3OX,3,12.82,18.97,6.15,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+frozen5,200,F6 K3OX,3,16.65,2.38,-14.26,,,
+frozen5,200,F8 Na2OHX,3,36.27,12.14,-24.13,,,
+frozen5,200,F9 molecular non-SCN,17,28.54,19.0,-9.54,Na3O(BH4);Na2OH(BF4),Na3O(BH4);Na2OH(BF4),Na2OH(BF4)
+frozen5,1600,F1 Na3OX,4,7.86,18.58,10.72,,,
+frozen5,1600,F10 SCN,3,57.72,51.17,-6.55,,,
+frozen5,1600,F2 Na3SX,3,29.56,8.17,-21.39,,,
+frozen5,1600,F3 Na3SeX,3,58.34,31.53,-26.81,,,
+frozen5,1600,F4 Na3TeX,3,78.17,37.7,-40.47,,,
+frozen5,1600,F5 Li3OX,3,12.82,25.72,12.9,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+frozen5,1600,F6 K3OX,3,16.65,8.98,-7.67,,,
+frozen5,1600,F8 Na2OHX,3,36.27,5.71,-30.56,,,
+frozen5,1600,F9 molecular non-SCN,17,28.54,20.24,-8.3,Na3O(BH4);Na2OH(BF4),Na3O(BH4);Na2OH(BF4),Na2OH(BF4)
+frozen5,3632,F1 Na3OX,4,7.86,19.46,11.6,,,
+frozen5,3632,F10 SCN,3,57.72,50.92,-6.8,,,
+frozen5,3632,F2 Na3SX,3,29.56,13.86,-15.7,,,
+frozen5,3632,F3 Na3SeX,3,58.34,21.74,-36.6,,,
+frozen5,3632,F4 Na3TeX,3,78.17,23.94,-54.22,,,
+frozen5,3632,F5 Li3OX,3,12.82,28.86,16.04,Li3OCl;Li3OBr,Li3OCl;Li3OBr,Li3OCl;Li3OBr
+frozen5,3632,F6 K3OX,3,16.65,10.68,-5.96,,,
+frozen5,3632,F8 Na2OHX,3,36.27,5.16,-31.1,,,
+frozen5,3632,F9 molecular non-SCN,17,28.54,21.0,-7.55,Na3O(BH4);Na2OH(BH4);Na2OH(BF4),Na3O(BH4);Na2OH(BF4),Na2OH(BF4)

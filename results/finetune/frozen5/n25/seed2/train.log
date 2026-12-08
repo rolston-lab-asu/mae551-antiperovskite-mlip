@@ -1,0 +1,1169 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+MACE v1.0 replaces --energy_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --forces_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --stress_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --loss: the 11 named schemes become loss-composition presets over the 10 loss classes of. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --compute_stress: the observable spec drives this: an observable that is declared is computed, and one that is not is not. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --default_dtype: it becomes PrecisionConfig. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --model_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --checkpoints_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --log_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 replaces --results_dir: it becomes single work-dir layout convention. See the MACE v1.0 migration guide.
+MACE v1.0 removes --save_cpu: safetensors checkpoints are device-agnostic, so there is nothing to choose. See the MACE v1.0 migration guide.
+2026-11-28 02:17:16.127 INFO: ===========VERIFYING SETTINGS===========
+2026-11-28 02:17:16.131 INFO: MACE version: 0.3.17
+2026-11-28 02:17:16.302 INFO: CUDA version: 12.4, CUDA device: 0
+2026-11-28 02:17:16.453 INFO: Using foundation model mace medium-0b3 as initial checkpoint.
+Using Materials Project MACE for MACECalculator with /home/USER/.cache/mace/macemp0b3mediummodel
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+2026-11-28 02:17:16.827 INFO: CUDA version: 12.4, CUDA device: 0
+2026-11-28 02:17:16.830 INFO: Using head default out of  ['default']
+2026-11-28 02:17:16.831 WARNING: Default dtype float32 does not match model dtype float64, converting models to float32.
+2026-11-28 02:17:16.844 INFO: ===========LOADING INPUT DATA===========
+2026-11-28 02:17:16.844 INFO: Using heads: ['Default']
+2026-11-28 02:17:16.845 INFO: Using the key specifications to parse data:
+2026-11-28 02:17:16.845 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-11-28 02:17:16.846 INFO: =============    Processing head Default     ===========
+2026-11-28 02:17:16.873 INFO: Training set 1/1 [energy: 20, stress: 20, virials: 0, dipole components: 0, head: 20, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 20, charges: 0, magmom: 0, magforces: 0]
+2026-11-28 02:17:16.874 INFO: Total Training set [energy: 20, stress: 20, virials: 0, dipole components: 0, head: 20, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 20, charges: 0, magmom: 0, magforces: 0]
+2026-11-28 02:17:16.908 INFO: Validation set 1/1 [energy: 5, stress: 5, virials: 0, dipole components: 0, head: 5, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 5, charges: 0, magmom: 0, magforces: 0]
+2026-11-28 02:17:16.909 INFO: Total Validation set [energy: 5, stress: 5, virials: 0, dipole components: 0, head: 5, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 5, charges: 0, magmom: 0, magforces: 0]
+2026-11-28 02:17:16.909 INFO: Total number of configurations: train=20, valid=5, tests=[],
+2026-11-28 02:17:16.910 INFO: Atomic Numbers used: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 89, 90, 91, 92, 93, 94]
+2026-11-28 02:17:16.913 INFO: Atomic Energies used (z: eV) for head Default: {1: -1.117340087890625, 3: -0.29754725098609924, 5: -0.2688501179218292, 6: -1.2617350816726685, 7: -3.1243879795074463, 8: -1.548387885093689, 9: -0.5188204646110535, 11: -0.22883163392543793, 16: -0.8916077017784119, 17: -0.25828272104263306, 19: -0.22697913646697998, 34: -0.7694103121757507, 35: -0.2221384346485138, 53: -0.1896457076072693}
+2026-11-28 02:17:16.914 INFO: Processing datasets for head 'Default'
+2026-11-28 02:17:16.957 INFO: Combining 1 list datasets for head 'Default'
+2026-11-28 02:17:16.962 INFO: Combining 1 list datasets for head 'Default_valid'
+2026-11-28 02:17:16.963 INFO: Combined validation datasets for Default
+2026-11-28 02:17:16.964 INFO: Head 'Default' training dataset size: 20
+2026-11-28 02:17:16.965 INFO: Computing average number of neighbors
+2026-11-28 02:17:16.981 INFO: Average number of neighbors: 61.63393020629883
+2026-11-28 02:17:16.981 INFO: During training the following quantities will be reported: energy, forces
+2026-11-28 02:17:16.982 INFO: ===========MODEL DETAILS===========
+2026-11-28 02:17:16.999 INFO: Loading FOUNDATION model
+2026-11-28 02:17:17.002 INFO: Using all elements from foundation model: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 89, 90, 91, 92, 93, 94]
+2026-11-28 02:17:17.002 INFO: Model configuration extracted from foundation model
+2026-11-28 02:17:17.003 INFO: Using weighted loss function for fine-tuning
+2026-11-28 02:17:17.003 INFO: Message passing with hidden irreps 128x0e+128x1o)
+2026-11-28 02:17:17.004 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-11-28 02:17:17.004 INFO: Radial cutoff: 6.0 A (total receptive field for each atom: 12.0 A)
+2026-11-28 02:17:17.005 INFO: Distance transform for radial basis functions: Agnesi
+2026-11-28 02:17:24.471 INFO: ===========OPTIMIZER INFORMATION===========
+2026-11-28 02:17:24.472 INFO: Using ADAM as parameter optimizer
+2026-11-28 02:17:24.472 INFO: Batch size: 4
+2026-11-28 02:17:24.473 INFO: Using Exponential Moving Average with decay: 0.99
+2026-11-28 02:17:24.473 INFO: Number of gradient updates: 3000
+2026-11-28 02:17:24.474 INFO: Learning rate: 0.0001, weight decay: 5e-07
+2026-11-28 02:17:24.474 INFO: WeightedEnergyForcesLoss(energy_weight=10.000, forces_weight=100.000)
+2026-11-28 02:17:24.475 INFO: Freezing interaction linear weights
+2026-11-28 02:17:24.475 INFO: Freezing embedding weights
+2026-11-28 02:17:24.476 INFO: === Layer's learning rates ===
+2026-11-28 02:17:24.477 INFO: Param group 0: lr = 0.0
+2026-11-28 02:17:24.477 INFO: Param group 1: lr = 0.0
+2026-11-28 02:17:24.478 INFO: Param group 2: lr = 0.0
+2026-11-28 02:17:24.478 INFO: Param group 3: lr = 0.0001
+2026-11-28 02:17:24.478 INFO: Param group 4: lr = 0.0001
+2026-11-28 02:17:24.480 INFO: Using gradient clipping with tolerance=10.000
+2026-11-28 02:17:24.480 INFO: 
+2026-11-28 02:17:24.480 INFO: ===========TRAINING===========
+2026-11-28 02:17:24.481 INFO: Started training, reporting errors on validation set
+2026-11-28 02:17:24.481 INFO: Loss metrics on validation set
+2026-11-28 02:17:25.349 INFO: Initial: head: Default, loss=0.13954046, RMSE_E_per_atom=   51.32 meV, RMSE_F=   78.74 meV / A
+2026-11-28 02:17:30.428 INFO: Epoch 0: head: Default, loss=0.13934170, RMSE_E_per_atom=   51.30 meV, RMSE_F=   78.70 meV / A
+2026-11-28 02:17:31.391 INFO: Epoch 1: head: Default, loss=0.13741569, RMSE_E_per_atom=   51.55 meV, RMSE_F=   78.11 meV / A
+2026-11-28 02:17:31.929 INFO: Epoch 2: head: Default, loss=0.13733238, RMSE_E_per_atom=   51.76 meV, RMSE_F=   78.07 meV / A
+2026-11-28 02:17:32.540 INFO: Epoch 3: head: Default, loss=0.13775285, RMSE_E_per_atom=   51.85 meV, RMSE_F=   78.19 meV / A
+2026-11-28 02:17:32.995 INFO: Epoch 4: head: Default, loss=0.13869020, RMSE_E_per_atom=   51.95 meV, RMSE_F=   78.47 meV / A
+2026-11-28 02:17:33.450 INFO: Epoch 5: head: Default, loss=0.13972212, RMSE_E_per_atom=   51.95 meV, RMSE_F=   78.77 meV / A
+2026-11-28 02:17:33.900 INFO: Epoch 6: head: Default, loss=0.14080407, RMSE_E_per_atom=   51.93 meV, RMSE_F=   79.09 meV / A
+2026-11-28 02:17:34.365 INFO: Epoch 7: head: Default, loss=0.14169475, RMSE_E_per_atom=   51.85 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:17:34.835 INFO: Epoch 8: head: Default, loss=0.14224969, RMSE_E_per_atom=   51.77 meV, RMSE_F=   79.53 meV / A
+2026-11-28 02:17:35.288 INFO: Epoch 9: head: Default, loss=0.14252429, RMSE_E_per_atom=   51.71 meV, RMSE_F=   79.62 meV / A
+2026-11-28 02:17:35.743 INFO: Epoch 10: head: Default, loss=0.14262024, RMSE_E_per_atom=   51.63 meV, RMSE_F=   79.65 meV / A
+2026-11-28 02:17:36.186 INFO: Epoch 11: head: Default, loss=0.14255840, RMSE_E_per_atom=   51.56 meV, RMSE_F=   79.64 meV / A
+2026-11-28 02:17:36.655 INFO: Epoch 12: head: Default, loss=0.14234732, RMSE_E_per_atom=   51.49 meV, RMSE_F=   79.58 meV / A
+2026-11-28 02:17:37.097 INFO: Epoch 13: head: Default, loss=0.14200065, RMSE_E_per_atom=   51.40 meV, RMSE_F=   79.49 meV / A
+2026-11-28 02:17:37.557 INFO: Epoch 14: head: Default, loss=0.14154980, RMSE_E_per_atom=   51.32 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:17:38.023 INFO: Epoch 15: head: Default, loss=0.14109404, RMSE_E_per_atom=   51.26 meV, RMSE_F=   79.23 meV / A
+2026-11-28 02:17:38.463 INFO: Epoch 16: head: Default, loss=0.14059246, RMSE_E_per_atom=   51.22 meV, RMSE_F=   79.09 meV / A
+2026-11-28 02:17:38.894 INFO: Epoch 17: head: Default, loss=0.14013913, RMSE_E_per_atom=   51.16 meV, RMSE_F=   78.95 meV / A
+2026-11-28 02:17:39.335 INFO: Epoch 18: head: Default, loss=0.13972959, RMSE_E_per_atom=   51.11 meV, RMSE_F=   78.84 meV / A
+2026-11-28 02:17:39.780 INFO: Epoch 19: head: Default, loss=0.13937090, RMSE_E_per_atom=   51.04 meV, RMSE_F=   78.74 meV / A
+2026-11-28 02:17:40.210 INFO: Epoch 20: head: Default, loss=0.13904116, RMSE_E_per_atom=   50.96 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:40.646 INFO: Epoch 21: head: Default, loss=0.13882813, RMSE_E_per_atom=   50.89 meV, RMSE_F=   78.58 meV / A
+2026-11-28 02:17:41.087 INFO: Epoch 22: head: Default, loss=0.13874544, RMSE_E_per_atom=   50.83 meV, RMSE_F=   78.56 meV / A
+2026-11-28 02:17:41.523 INFO: Epoch 23: head: Default, loss=0.13874432, RMSE_E_per_atom=   50.74 meV, RMSE_F=   78.57 meV / A
+2026-11-28 02:17:41.949 INFO: Epoch 24: head: Default, loss=0.13878204, RMSE_E_per_atom=   50.65 meV, RMSE_F=   78.59 meV / A
+2026-11-28 02:17:42.383 INFO: Epoch 25: head: Default, loss=0.13882217, RMSE_E_per_atom=   50.59 meV, RMSE_F=   78.60 meV / A
+2026-11-28 02:17:42.814 INFO: Epoch 26: head: Default, loss=0.13885601, RMSE_E_per_atom=   50.53 meV, RMSE_F=   78.62 meV / A
+2026-11-28 02:17:43.244 INFO: Epoch 27: head: Default, loss=0.13888556, RMSE_E_per_atom=   50.47 meV, RMSE_F=   78.63 meV / A
+2026-11-28 02:17:43.680 INFO: Epoch 28: head: Default, loss=0.13891752, RMSE_E_per_atom=   50.40 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:44.107 INFO: Epoch 29: head: Default, loss=0.13894440, RMSE_E_per_atom=   50.31 meV, RMSE_F=   78.66 meV / A
+2026-11-28 02:17:44.541 INFO: Epoch 30: head: Default, loss=0.13897578, RMSE_E_per_atom=   50.24 meV, RMSE_F=   78.67 meV / A
+2026-11-28 02:17:44.981 INFO: Epoch 31: head: Default, loss=0.13898830, RMSE_E_per_atom=   50.17 meV, RMSE_F=   78.68 meV / A
+2026-11-28 02:17:45.410 INFO: Epoch 32: head: Default, loss=0.13895735, RMSE_E_per_atom=   50.11 meV, RMSE_F=   78.67 meV / A
+2026-11-28 02:17:45.850 INFO: Epoch 33: head: Default, loss=0.13891210, RMSE_E_per_atom=   50.06 meV, RMSE_F=   78.66 meV / A
+2026-11-28 02:17:46.290 INFO: Epoch 34: head: Default, loss=0.13886057, RMSE_E_per_atom=   50.00 meV, RMSE_F=   78.65 meV / A
+2026-11-28 02:17:46.719 INFO: Epoch 35: head: Default, loss=0.13881518, RMSE_E_per_atom=   49.95 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:47.150 INFO: Epoch 36: head: Default, loss=0.13878646, RMSE_E_per_atom=   49.90 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:47.581 INFO: Epoch 37: head: Default, loss=0.13877000, RMSE_E_per_atom=   49.84 meV, RMSE_F=   78.63 meV / A
+2026-11-28 02:17:48.018 INFO: Epoch 38: head: Default, loss=0.13875201, RMSE_E_per_atom=   49.77 meV, RMSE_F=   78.63 meV / A
+2026-11-28 02:17:48.461 INFO: Epoch 39: head: Default, loss=0.13873667, RMSE_E_per_atom=   49.70 meV, RMSE_F=   78.63 meV / A
+2026-11-28 02:17:48.897 INFO: Epoch 40: head: Default, loss=0.13872911, RMSE_E_per_atom=   49.63 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:49.327 INFO: Epoch 41: head: Default, loss=0.13874370, RMSE_E_per_atom=   49.57 meV, RMSE_F=   78.64 meV / A
+2026-11-28 02:17:49.760 INFO: Epoch 42: head: Default, loss=0.13877386, RMSE_E_per_atom=   49.52 meV, RMSE_F=   78.66 meV / A
+2026-11-28 02:17:50.188 INFO: Epoch 43: head: Default, loss=0.13880870, RMSE_E_per_atom=   49.48 meV, RMSE_F=   78.67 meV / A
+2026-11-28 02:17:50.637 INFO: Epoch 44: head: Default, loss=0.13884465, RMSE_E_per_atom=   49.42 meV, RMSE_F=   78.68 meV / A
+2026-11-28 02:17:51.080 INFO: Epoch 45: head: Default, loss=0.13886881, RMSE_E_per_atom=   49.37 meV, RMSE_F=   78.69 meV / A
+2026-11-28 02:17:51.524 INFO: Epoch 46: head: Default, loss=0.13888462, RMSE_E_per_atom=   49.32 meV, RMSE_F=   78.70 meV / A
+2026-11-28 02:17:51.955 INFO: Epoch 47: head: Default, loss=0.13890071, RMSE_E_per_atom=   49.27 meV, RMSE_F=   78.71 meV / A
+2026-11-28 02:17:52.392 INFO: Epoch 48: head: Default, loss=0.13891830, RMSE_E_per_atom=   49.22 meV, RMSE_F=   78.72 meV / A
+2026-11-28 02:17:52.829 INFO: Epoch 49: head: Default, loss=0.13893162, RMSE_E_per_atom=   49.16 meV, RMSE_F=   78.72 meV / A
+2026-11-28 02:17:53.267 INFO: Epoch 50: head: Default, loss=0.13894811, RMSE_E_per_atom=   49.12 meV, RMSE_F=   78.73 meV / A
+2026-11-28 02:17:53.699 INFO: Epoch 51: head: Default, loss=0.13896933, RMSE_E_per_atom=   49.07 meV, RMSE_F=   78.74 meV / A
+2026-11-28 02:17:54.138 INFO: Epoch 52: head: Default, loss=0.13898672, RMSE_E_per_atom=   49.02 meV, RMSE_F=   78.75 meV / A
+2026-11-28 02:17:54.577 INFO: Epoch 53: head: Default, loss=0.13900885, RMSE_E_per_atom=   48.98 meV, RMSE_F=   78.76 meV / A
+2026-11-28 02:17:55.008 INFO: Epoch 54: head: Default, loss=0.13903292, RMSE_E_per_atom=   48.94 meV, RMSE_F=   78.77 meV / A
+2026-11-28 02:17:55.444 INFO: Epoch 55: head: Default, loss=0.13906154, RMSE_E_per_atom=   48.90 meV, RMSE_F=   78.78 meV / A
+2026-11-28 02:17:55.878 INFO: Epoch 56: head: Default, loss=0.13909231, RMSE_E_per_atom=   48.85 meV, RMSE_F=   78.79 meV / A
+2026-11-28 02:17:56.317 INFO: Epoch 57: head: Default, loss=0.13911982, RMSE_E_per_atom=   48.81 meV, RMSE_F=   78.80 meV / A
+2026-11-28 02:17:56.758 INFO: Epoch 58: head: Default, loss=0.13914779, RMSE_E_per_atom=   48.77 meV, RMSE_F=   78.81 meV / A
+2026-11-28 02:17:57.200 INFO: Epoch 59: head: Default, loss=0.13917223, RMSE_E_per_atom=   48.73 meV, RMSE_F=   78.82 meV / A
+2026-11-28 02:17:57.631 INFO: Epoch 60: head: Default, loss=0.13919660, RMSE_E_per_atom=   48.68 meV, RMSE_F=   78.83 meV / A
+2026-11-28 02:17:58.061 INFO: Epoch 61: head: Default, loss=0.13922414, RMSE_E_per_atom=   48.64 meV, RMSE_F=   78.84 meV / A
+2026-11-28 02:17:58.506 INFO: Epoch 62: head: Default, loss=0.13925298, RMSE_E_per_atom=   48.60 meV, RMSE_F=   78.85 meV / A
+2026-11-28 02:17:58.943 INFO: Epoch 63: head: Default, loss=0.13928290, RMSE_E_per_atom=   48.57 meV, RMSE_F=   78.86 meV / A
+2026-11-28 02:17:59.370 INFO: Epoch 64: head: Default, loss=0.13930902, RMSE_E_per_atom=   48.54 meV, RMSE_F=   78.87 meV / A
+2026-11-28 02:17:59.808 INFO: Epoch 65: head: Default, loss=0.13933131, RMSE_E_per_atom=   48.50 meV, RMSE_F=   78.88 meV / A
+2026-11-28 02:18:00.242 INFO: Epoch 66: head: Default, loss=0.13934743, RMSE_E_per_atom=   48.46 meV, RMSE_F=   78.89 meV / A
+2026-11-28 02:18:00.673 INFO: Epoch 67: head: Default, loss=0.13936366, RMSE_E_per_atom=   48.42 meV, RMSE_F=   78.90 meV / A
+2026-11-28 02:18:01.104 INFO: Epoch 68: head: Default, loss=0.13937759, RMSE_E_per_atom=   48.38 meV, RMSE_F=   78.90 meV / A
+2026-11-28 02:18:01.533 INFO: Epoch 69: head: Default, loss=0.13938825, RMSE_E_per_atom=   48.34 meV, RMSE_F=   78.91 meV / A
+2026-11-28 02:18:01.973 INFO: Epoch 70: head: Default, loss=0.13939947, RMSE_E_per_atom=   48.31 meV, RMSE_F=   78.91 meV / A
+2026-11-28 02:18:02.409 INFO: Epoch 71: head: Default, loss=0.13941266, RMSE_E_per_atom=   48.28 meV, RMSE_F=   78.92 meV / A
+2026-11-28 02:18:02.859 INFO: Epoch 72: head: Default, loss=0.13942847, RMSE_E_per_atom=   48.25 meV, RMSE_F=   78.92 meV / A
+2026-11-28 02:18:03.290 INFO: Epoch 73: head: Default, loss=0.13944447, RMSE_E_per_atom=   48.22 meV, RMSE_F=   78.93 meV / A
+2026-11-28 02:18:03.719 INFO: Epoch 74: head: Default, loss=0.13946128, RMSE_E_per_atom=   48.20 meV, RMSE_F=   78.94 meV / A
+2026-11-28 02:18:04.148 INFO: Epoch 75: head: Default, loss=0.13947691, RMSE_E_per_atom=   48.17 meV, RMSE_F=   78.94 meV / A
+2026-11-28 02:18:04.584 INFO: Epoch 76: head: Default, loss=0.13949402, RMSE_E_per_atom=   48.14 meV, RMSE_F=   78.95 meV / A
+2026-11-28 02:18:05.026 INFO: Epoch 77: head: Default, loss=0.13951306, RMSE_E_per_atom=   48.12 meV, RMSE_F=   78.96 meV / A
+2026-11-28 02:18:05.465 INFO: Epoch 78: head: Default, loss=0.13953164, RMSE_E_per_atom=   48.09 meV, RMSE_F=   78.96 meV / A
+2026-11-28 02:18:05.906 INFO: Epoch 79: head: Default, loss=0.13954690, RMSE_E_per_atom=   48.07 meV, RMSE_F=   78.97 meV / A
+2026-11-28 02:18:06.344 INFO: Epoch 80: head: Default, loss=0.13956338, RMSE_E_per_atom=   48.04 meV, RMSE_F=   78.98 meV / A
+2026-11-28 02:18:06.774 INFO: Epoch 81: head: Default, loss=0.13957971, RMSE_E_per_atom=   48.02 meV, RMSE_F=   78.98 meV / A
+2026-11-28 02:18:07.211 INFO: Epoch 82: head: Default, loss=0.13959947, RMSE_E_per_atom=   47.99 meV, RMSE_F=   78.99 meV / A
+2026-11-28 02:18:07.655 INFO: Epoch 83: head: Default, loss=0.13962257, RMSE_E_per_atom=   47.97 meV, RMSE_F=   79.00 meV / A
+2026-11-28 02:18:08.096 INFO: Epoch 84: head: Default, loss=0.13964865, RMSE_E_per_atom=   47.95 meV, RMSE_F=   79.01 meV / A
+2026-11-28 02:18:08.529 INFO: Epoch 85: head: Default, loss=0.13967693, RMSE_E_per_atom=   47.93 meV, RMSE_F=   79.02 meV / A
+2026-11-28 02:18:08.954 INFO: Epoch 86: head: Default, loss=0.13970432, RMSE_E_per_atom=   47.91 meV, RMSE_F=   79.03 meV / A
+2026-11-28 02:18:09.390 INFO: Epoch 87: head: Default, loss=0.13972908, RMSE_E_per_atom=   47.89 meV, RMSE_F=   79.03 meV / A
+2026-11-28 02:18:09.824 INFO: Epoch 88: head: Default, loss=0.13975151, RMSE_E_per_atom=   47.86 meV, RMSE_F=   79.04 meV / A
+2026-11-28 02:18:10.264 INFO: Epoch 89: head: Default, loss=0.13977364, RMSE_E_per_atom=   47.84 meV, RMSE_F=   79.05 meV / A
+2026-11-28 02:18:10.702 INFO: Epoch 90: head: Default, loss=0.13979402, RMSE_E_per_atom=   47.82 meV, RMSE_F=   79.06 meV / A
+2026-11-28 02:18:11.141 INFO: Epoch 91: head: Default, loss=0.13981384, RMSE_E_per_atom=   47.80 meV, RMSE_F=   79.06 meV / A
+2026-11-28 02:18:11.585 INFO: Epoch 92: head: Default, loss=0.13983461, RMSE_E_per_atom=   47.78 meV, RMSE_F=   79.07 meV / A
+2026-11-28 02:18:12.027 INFO: Epoch 93: head: Default, loss=0.13985503, RMSE_E_per_atom=   47.76 meV, RMSE_F=   79.08 meV / A
+2026-11-28 02:18:12.449 INFO: Epoch 94: head: Default, loss=0.13987471, RMSE_E_per_atom=   47.75 meV, RMSE_F=   79.09 meV / A
+2026-11-28 02:18:12.875 INFO: Epoch 95: head: Default, loss=0.13989308, RMSE_E_per_atom=   47.73 meV, RMSE_F=   79.09 meV / A
+2026-11-28 02:18:13.314 INFO: Epoch 96: head: Default, loss=0.13991161, RMSE_E_per_atom=   47.72 meV, RMSE_F=   79.10 meV / A
+2026-11-28 02:18:13.755 INFO: Epoch 97: head: Default, loss=0.13992977, RMSE_E_per_atom=   47.70 meV, RMSE_F=   79.10 meV / A
+2026-11-28 02:18:14.184 INFO: Epoch 98: head: Default, loss=0.13994782, RMSE_E_per_atom=   47.69 meV, RMSE_F=   79.11 meV / A
+2026-11-28 02:18:14.648 INFO: Epoch 99: head: Default, loss=0.13996598, RMSE_E_per_atom=   47.67 meV, RMSE_F=   79.12 meV / A
+2026-11-28 02:18:15.117 INFO: Epoch 100: head: Default, loss=0.13998216, RMSE_E_per_atom=   47.66 meV, RMSE_F=   79.12 meV / A
+2026-11-28 02:18:15.590 INFO: Epoch 101: head: Default, loss=0.13999639, RMSE_E_per_atom=   47.65 meV, RMSE_F=   79.13 meV / A
+2026-11-28 02:18:16.070 INFO: Epoch 102: head: Default, loss=0.14001091, RMSE_E_per_atom=   47.64 meV, RMSE_F=   79.13 meV / A
+2026-11-28 02:18:16.552 INFO: Epoch 103: head: Default, loss=0.14002544, RMSE_E_per_atom=   47.62 meV, RMSE_F=   79.14 meV / A
+2026-11-28 02:18:17.025 INFO: Epoch 104: head: Default, loss=0.14003667, RMSE_E_per_atom=   47.61 meV, RMSE_F=   79.14 meV / A
+2026-11-28 02:18:17.501 INFO: Epoch 105: head: Default, loss=0.14004664, RMSE_E_per_atom=   47.60 meV, RMSE_F=   79.14 meV / A
+2026-11-28 02:18:17.978 INFO: Epoch 106: head: Default, loss=0.14005697, RMSE_E_per_atom=   47.58 meV, RMSE_F=   79.15 meV / A
+2026-11-28 02:18:18.445 INFO: Epoch 107: head: Default, loss=0.14006671, RMSE_E_per_atom=   47.57 meV, RMSE_F=   79.15 meV / A
+2026-11-28 02:18:18.931 INFO: Epoch 108: head: Default, loss=0.14007716, RMSE_E_per_atom=   47.56 meV, RMSE_F=   79.16 meV / A
+2026-11-28 02:18:19.417 INFO: Epoch 109: head: Default, loss=0.14008728, RMSE_E_per_atom=   47.55 meV, RMSE_F=   79.16 meV / A
+2026-11-28 02:18:19.881 INFO: Epoch 110: head: Default, loss=0.14009680, RMSE_E_per_atom=   47.54 meV, RMSE_F=   79.16 meV / A
+2026-11-28 02:18:20.352 INFO: Epoch 111: head: Default, loss=0.14010490, RMSE_E_per_atom=   47.52 meV, RMSE_F=   79.17 meV / A
+2026-11-28 02:18:20.816 INFO: Epoch 112: head: Default, loss=0.14011279, RMSE_E_per_atom=   47.51 meV, RMSE_F=   79.17 meV / A
+2026-11-28 02:18:21.297 INFO: Epoch 113: head: Default, loss=0.14012194, RMSE_E_per_atom=   47.50 meV, RMSE_F=   79.17 meV / A
+2026-11-28 02:18:21.762 INFO: Epoch 114: head: Default, loss=0.14013155, RMSE_E_per_atom=   47.49 meV, RMSE_F=   79.18 meV / A
+2026-11-28 02:18:22.231 INFO: Epoch 115: head: Default, loss=0.14014083, RMSE_E_per_atom=   47.48 meV, RMSE_F=   79.18 meV / A
+2026-11-28 02:18:22.688 INFO: Epoch 116: head: Default, loss=0.14014977, RMSE_E_per_atom=   47.47 meV, RMSE_F=   79.18 meV / A
+2026-11-28 02:18:23.148 INFO: Epoch 117: head: Default, loss=0.14015973, RMSE_E_per_atom=   47.47 meV, RMSE_F=   79.18 meV / A
+2026-11-28 02:18:23.622 INFO: Epoch 118: head: Default, loss=0.14016929, RMSE_E_per_atom=   47.46 meV, RMSE_F=   79.19 meV / A
+2026-11-28 02:18:24.087 INFO: Epoch 119: head: Default, loss=0.14017861, RMSE_E_per_atom=   47.45 meV, RMSE_F=   79.19 meV / A
+2026-11-28 02:18:24.569 INFO: Epoch 120: head: Default, loss=0.14018773, RMSE_E_per_atom=   47.44 meV, RMSE_F=   79.19 meV / A
+2026-11-28 02:18:25.022 INFO: Epoch 121: head: Default, loss=0.14019540, RMSE_E_per_atom=   47.43 meV, RMSE_F=   79.20 meV / A
+2026-11-28 02:18:25.500 INFO: Epoch 122: head: Default, loss=0.14020336, RMSE_E_per_atom=   47.42 meV, RMSE_F=   79.20 meV / A
+2026-11-28 02:18:25.501 INFO: Stopping optimization after 120 epochs without improvement
+2026-11-28 02:18:25.975 INFO: Epoch 123: head: Default, loss=0.14021154, RMSE_E_per_atom=   47.42 meV, RMSE_F=   79.20 meV / A
+2026-11-28 02:18:25.976 INFO: Stopping optimization after 121 epochs without improvement
+2026-11-28 02:18:26.448 INFO: Epoch 124: head: Default, loss=0.14022002, RMSE_E_per_atom=   47.41 meV, RMSE_F=   79.21 meV / A
+2026-11-28 02:18:26.449 INFO: Stopping optimization after 122 epochs without improvement
+2026-11-28 02:18:26.920 INFO: Epoch 125: head: Default, loss=0.14022802, RMSE_E_per_atom=   47.40 meV, RMSE_F=   79.21 meV / A
+2026-11-28 02:18:26.920 INFO: Stopping optimization after 123 epochs without improvement
+2026-11-28 02:18:27.384 INFO: Epoch 126: head: Default, loss=0.14023480, RMSE_E_per_atom=   47.39 meV, RMSE_F=   79.21 meV / A
+2026-11-28 02:18:27.385 INFO: Stopping optimization after 124 epochs without improvement
+2026-11-28 02:18:27.824 INFO: Epoch 127: head: Default, loss=0.14024200, RMSE_E_per_atom=   47.39 meV, RMSE_F=   79.21 meV / A
+2026-11-28 02:18:27.825 INFO: Stopping optimization after 125 epochs without improvement
+2026-11-28 02:18:28.271 INFO: Epoch 128: head: Default, loss=0.14024873, RMSE_E_per_atom=   47.38 meV, RMSE_F=   79.22 meV / A
+2026-11-28 02:18:28.272 INFO: Stopping optimization after 126 epochs without improvement
+2026-11-28 02:18:28.725 INFO: Epoch 129: head: Default, loss=0.14025453, RMSE_E_per_atom=   47.37 meV, RMSE_F=   79.22 meV / A
+2026-11-28 02:18:28.726 INFO: Stopping optimization after 127 epochs without improvement
+2026-11-28 02:18:29.168 INFO: Epoch 130: head: Default, loss=0.14026128, RMSE_E_per_atom=   47.36 meV, RMSE_F=   79.22 meV / A
+2026-11-28 02:18:29.169 INFO: Stopping optimization after 128 epochs without improvement
+2026-11-28 02:18:29.600 INFO: Epoch 131: head: Default, loss=0.14026892, RMSE_E_per_atom=   47.36 meV, RMSE_F=   79.22 meV / A
+2026-11-28 02:18:29.601 INFO: Stopping optimization after 129 epochs without improvement
+2026-11-28 02:18:30.035 INFO: Epoch 132: head: Default, loss=0.14027622, RMSE_E_per_atom=   47.35 meV, RMSE_F=   79.23 meV / A
+2026-11-28 02:18:30.036 INFO: Stopping optimization after 130 epochs without improvement
+2026-11-28 02:18:30.477 INFO: Epoch 133: head: Default, loss=0.14028360, RMSE_E_per_atom=   47.35 meV, RMSE_F=   79.23 meV / A
+2026-11-28 02:18:30.477 INFO: Stopping optimization after 131 epochs without improvement
+2026-11-28 02:18:30.909 INFO: Epoch 134: head: Default, loss=0.14029199, RMSE_E_per_atom=   47.34 meV, RMSE_F=   79.23 meV / A
+2026-11-28 02:18:30.909 INFO: Stopping optimization after 132 epochs without improvement
+2026-11-28 02:18:31.346 INFO: Epoch 135: head: Default, loss=0.14030044, RMSE_E_per_atom=   47.33 meV, RMSE_F=   79.23 meV / A
+2026-11-28 02:18:31.347 INFO: Stopping optimization after 133 epochs without improvement
+2026-11-28 02:18:31.796 INFO: Epoch 136: head: Default, loss=0.14030951, RMSE_E_per_atom=   47.33 meV, RMSE_F=   79.24 meV / A
+2026-11-28 02:18:31.796 INFO: Stopping optimization after 134 epochs without improvement
+2026-11-28 02:18:32.222 INFO: Epoch 137: head: Default, loss=0.14031841, RMSE_E_per_atom=   47.32 meV, RMSE_F=   79.24 meV / A
+2026-11-28 02:18:32.223 INFO: Stopping optimization after 135 epochs without improvement
+2026-11-28 02:18:32.668 INFO: Epoch 138: head: Default, loss=0.14032577, RMSE_E_per_atom=   47.32 meV, RMSE_F=   79.24 meV / A
+2026-11-28 02:18:32.669 INFO: Stopping optimization after 136 epochs without improvement
+2026-11-28 02:18:33.104 INFO: Epoch 139: head: Default, loss=0.14033416, RMSE_E_per_atom=   47.31 meV, RMSE_F=   79.25 meV / A
+2026-11-28 02:18:33.105 INFO: Stopping optimization after 137 epochs without improvement
+2026-11-28 02:18:33.540 INFO: Epoch 140: head: Default, loss=0.14034304, RMSE_E_per_atom=   47.31 meV, RMSE_F=   79.25 meV / A
+2026-11-28 02:18:33.540 INFO: Stopping optimization after 138 epochs without improvement
+2026-11-28 02:18:33.973 INFO: Epoch 141: head: Default, loss=0.14035183, RMSE_E_per_atom=   47.30 meV, RMSE_F=   79.25 meV / A
+2026-11-28 02:18:33.973 INFO: Stopping optimization after 139 epochs without improvement
+2026-11-28 02:18:34.410 INFO: Epoch 142: head: Default, loss=0.14035997, RMSE_E_per_atom=   47.30 meV, RMSE_F=   79.25 meV / A
+2026-11-28 02:18:34.411 INFO: Stopping optimization after 140 epochs without improvement
+2026-11-28 02:18:34.841 INFO: Epoch 143: head: Default, loss=0.14036781, RMSE_E_per_atom=   47.29 meV, RMSE_F=   79.26 meV / A
+2026-11-28 02:18:34.842 INFO: Stopping optimization after 141 epochs without improvement
+2026-11-28 02:18:35.274 INFO: Epoch 144: head: Default, loss=0.14037536, RMSE_E_per_atom=   47.29 meV, RMSE_F=   79.26 meV / A
+2026-11-28 02:18:35.275 INFO: Stopping optimization after 142 epochs without improvement
+2026-11-28 02:18:35.717 INFO: Epoch 145: head: Default, loss=0.14038280, RMSE_E_per_atom=   47.28 meV, RMSE_F=   79.26 meV / A
+2026-11-28 02:18:35.717 INFO: Stopping optimization after 143 epochs without improvement
+2026-11-28 02:18:36.146 INFO: Epoch 146: head: Default, loss=0.14039016, RMSE_E_per_atom=   47.28 meV, RMSE_F=   79.26 meV / A
+2026-11-28 02:18:36.146 INFO: Stopping optimization after 144 epochs without improvement
+2026-11-28 02:18:36.589 INFO: Epoch 147: head: Default, loss=0.14039777, RMSE_E_per_atom=   47.28 meV, RMSE_F=   79.27 meV / A
+2026-11-28 02:18:36.590 INFO: Stopping optimization after 145 epochs without improvement
+2026-11-28 02:18:37.026 INFO: Epoch 148: head: Default, loss=0.14040487, RMSE_E_per_atom=   47.27 meV, RMSE_F=   79.27 meV / A
+2026-11-28 02:18:37.027 INFO: Stopping optimization after 146 epochs without improvement
+2026-11-28 02:18:37.459 INFO: Epoch 149: head: Default, loss=0.14041090, RMSE_E_per_atom=   47.27 meV, RMSE_F=   79.27 meV / A
+2026-11-28 02:18:37.460 INFO: Stopping optimization after 147 epochs without improvement
+2026-11-28 02:18:37.891 INFO: Epoch 150: head: Default, loss=0.14041719, RMSE_E_per_atom=   47.26 meV, RMSE_F=   79.27 meV / A
+2026-11-28 02:18:37.892 INFO: Stopping optimization after 148 epochs without improvement
+2026-11-28 02:18:38.333 INFO: Epoch 151: head: Default, loss=0.14042337, RMSE_E_per_atom=   47.26 meV, RMSE_F=   79.27 meV / A
+2026-11-28 02:18:38.334 INFO: Stopping optimization after 149 epochs without improvement
+2026-11-28 02:18:38.763 INFO: Epoch 152: head: Default, loss=0.14042927, RMSE_E_per_atom=   47.26 meV, RMSE_F=   79.28 meV / A
+2026-11-28 02:18:38.764 INFO: Stopping optimization after 150 epochs without improvement
+2026-11-28 02:18:39.202 INFO: Epoch 153: head: Default, loss=0.14043429, RMSE_E_per_atom=   47.25 meV, RMSE_F=   79.28 meV / A
+2026-11-28 02:18:39.202 INFO: Stopping optimization after 151 epochs without improvement
+2026-11-28 02:18:39.639 INFO: Epoch 154: head: Default, loss=0.14043909, RMSE_E_per_atom=   47.25 meV, RMSE_F=   79.28 meV / A
+2026-11-28 02:18:39.640 INFO: Stopping optimization after 152 epochs without improvement
+2026-11-28 02:18:40.082 INFO: Epoch 155: head: Default, loss=0.14044432, RMSE_E_per_atom=   47.24 meV, RMSE_F=   79.28 meV / A
+2026-11-28 02:18:40.083 INFO: Stopping optimization after 153 epochs without improvement
+2026-11-28 02:18:40.523 INFO: Epoch 156: head: Default, loss=0.14044932, RMSE_E_per_atom=   47.24 meV, RMSE_F=   79.28 meV / A
+2026-11-28 02:18:40.524 INFO: Stopping optimization after 154 epochs without improvement
+2026-11-28 02:18:40.974 INFO: Epoch 157: head: Default, loss=0.14045472, RMSE_E_per_atom=   47.23 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:40.975 INFO: Stopping optimization after 155 epochs without improvement
+2026-11-28 02:18:41.402 INFO: Epoch 158: head: Default, loss=0.14045975, RMSE_E_per_atom=   47.23 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:41.403 INFO: Stopping optimization after 156 epochs without improvement
+2026-11-28 02:18:41.826 INFO: Epoch 159: head: Default, loss=0.14046526, RMSE_E_per_atom=   47.23 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:41.827 INFO: Stopping optimization after 157 epochs without improvement
+2026-11-28 02:18:42.257 INFO: Epoch 160: head: Default, loss=0.14047024, RMSE_E_per_atom=   47.23 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:42.257 INFO: Stopping optimization after 158 epochs without improvement
+2026-11-28 02:18:42.692 INFO: Epoch 161: head: Default, loss=0.14047532, RMSE_E_per_atom=   47.22 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:42.693 INFO: Stopping optimization after 159 epochs without improvement
+2026-11-28 02:18:43.131 INFO: Epoch 162: head: Default, loss=0.14048067, RMSE_E_per_atom=   47.22 meV, RMSE_F=   79.29 meV / A
+2026-11-28 02:18:43.132 INFO: Stopping optimization after 160 epochs without improvement
+2026-11-28 02:18:43.580 INFO: Epoch 163: head: Default, loss=0.14048573, RMSE_E_per_atom=   47.22 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:43.580 INFO: Stopping optimization after 161 epochs without improvement
+2026-11-28 02:18:44.007 INFO: Epoch 164: head: Default, loss=0.14049017, RMSE_E_per_atom=   47.22 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:44.008 INFO: Stopping optimization after 162 epochs without improvement
+2026-11-28 02:18:44.447 INFO: Epoch 165: head: Default, loss=0.14049450, RMSE_E_per_atom=   47.21 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:44.448 INFO: Stopping optimization after 163 epochs without improvement
+2026-11-28 02:18:44.886 INFO: Epoch 166: head: Default, loss=0.14049798, RMSE_E_per_atom=   47.21 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:44.887 INFO: Stopping optimization after 164 epochs without improvement
+2026-11-28 02:18:45.321 INFO: Epoch 167: head: Default, loss=0.14050213, RMSE_E_per_atom=   47.21 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:45.321 INFO: Stopping optimization after 165 epochs without improvement
+2026-11-28 02:18:45.750 INFO: Epoch 168: head: Default, loss=0.14050679, RMSE_E_per_atom=   47.20 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:45.750 INFO: Stopping optimization after 166 epochs without improvement
+2026-11-28 02:18:46.195 INFO: Epoch 169: head: Default, loss=0.14051166, RMSE_E_per_atom=   47.20 meV, RMSE_F=   79.30 meV / A
+2026-11-28 02:18:46.196 INFO: Stopping optimization after 167 epochs without improvement
+2026-11-28 02:18:46.633 INFO: Epoch 170: head: Default, loss=0.14051543, RMSE_E_per_atom=   47.20 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:46.634 INFO: Stopping optimization after 168 epochs without improvement
+2026-11-28 02:18:47.077 INFO: Epoch 171: head: Default, loss=0.14051980, RMSE_E_per_atom=   47.20 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:47.078 INFO: Stopping optimization after 169 epochs without improvement
+2026-11-28 02:18:47.515 INFO: Epoch 172: head: Default, loss=0.14052412, RMSE_E_per_atom=   47.19 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:47.516 INFO: Stopping optimization after 170 epochs without improvement
+2026-11-28 02:18:47.963 INFO: Epoch 173: head: Default, loss=0.14052841, RMSE_E_per_atom=   47.19 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:47.964 INFO: Stopping optimization after 171 epochs without improvement
+2026-11-28 02:18:48.397 INFO: Epoch 174: head: Default, loss=0.14053293, RMSE_E_per_atom=   47.19 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:48.398 INFO: Stopping optimization after 172 epochs without improvement
+2026-11-28 02:18:48.822 INFO: Epoch 175: head: Default, loss=0.14053735, RMSE_E_per_atom=   47.19 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:48.823 INFO: Stopping optimization after 173 epochs without improvement
+2026-11-28 02:18:49.267 INFO: Epoch 176: head: Default, loss=0.14054115, RMSE_E_per_atom=   47.18 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:49.268 INFO: Stopping optimization after 174 epochs without improvement
+2026-11-28 02:18:49.702 INFO: Epoch 177: head: Default, loss=0.14054495, RMSE_E_per_atom=   47.18 meV, RMSE_F=   79.31 meV / A
+2026-11-28 02:18:49.702 INFO: Stopping optimization after 175 epochs without improvement
+2026-11-28 02:18:50.139 INFO: Epoch 178: head: Default, loss=0.14054878, RMSE_E_per_atom=   47.18 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:50.140 INFO: Stopping optimization after 176 epochs without improvement
+2026-11-28 02:18:50.615 INFO: Epoch 179: head: Default, loss=0.14055282, RMSE_E_per_atom=   47.18 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:50.616 INFO: Stopping optimization after 177 epochs without improvement
+2026-11-28 02:18:51.049 INFO: Epoch 180: head: Default, loss=0.14055713, RMSE_E_per_atom=   47.18 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:51.050 INFO: Stopping optimization after 178 epochs without improvement
+2026-11-28 02:18:51.478 INFO: Epoch 181: head: Default, loss=0.14056109, RMSE_E_per_atom=   47.17 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:51.479 INFO: Stopping optimization after 179 epochs without improvement
+2026-11-28 02:18:51.907 INFO: Epoch 182: head: Default, loss=0.14056498, RMSE_E_per_atom=   47.17 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:51.908 INFO: Stopping optimization after 180 epochs without improvement
+2026-11-28 02:18:52.343 INFO: Epoch 183: head: Default, loss=0.14056848, RMSE_E_per_atom=   47.17 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:52.344 INFO: Stopping optimization after 181 epochs without improvement
+2026-11-28 02:18:52.772 INFO: Epoch 184: head: Default, loss=0.14057231, RMSE_E_per_atom=   47.17 meV, RMSE_F=   79.32 meV / A
+2026-11-28 02:18:52.773 INFO: Stopping optimization after 182 epochs without improvement
+2026-11-28 02:18:53.213 INFO: Epoch 185: head: Default, loss=0.14057586, RMSE_E_per_atom=   47.17 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:53.214 INFO: Stopping optimization after 183 epochs without improvement
+2026-11-28 02:18:53.649 INFO: Epoch 186: head: Default, loss=0.14057912, RMSE_E_per_atom=   47.16 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:53.649 INFO: Stopping optimization after 184 epochs without improvement
+2026-11-28 02:18:54.091 INFO: Epoch 187: head: Default, loss=0.14058213, RMSE_E_per_atom=   47.16 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:54.092 INFO: Stopping optimization after 185 epochs without improvement
+2026-11-28 02:18:54.528 INFO: Epoch 188: head: Default, loss=0.14058466, RMSE_E_per_atom=   47.16 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:54.529 INFO: Stopping optimization after 186 epochs without improvement
+2026-11-28 02:18:54.977 INFO: Epoch 189: head: Default, loss=0.14058781, RMSE_E_per_atom=   47.16 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:54.978 INFO: Stopping optimization after 187 epochs without improvement
+2026-11-28 02:18:55.418 INFO: Epoch 190: head: Default, loss=0.14059095, RMSE_E_per_atom=   47.16 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:55.419 INFO: Stopping optimization after 188 epochs without improvement
+2026-11-28 02:18:55.851 INFO: Epoch 191: head: Default, loss=0.14059357, RMSE_E_per_atom=   47.15 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:55.852 INFO: Stopping optimization after 189 epochs without improvement
+2026-11-28 02:18:56.274 INFO: Epoch 192: head: Default, loss=0.14059637, RMSE_E_per_atom=   47.15 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:56.275 INFO: Stopping optimization after 190 epochs without improvement
+2026-11-28 02:18:56.712 INFO: Epoch 193: head: Default, loss=0.14059950, RMSE_E_per_atom=   47.15 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:56.713 INFO: Stopping optimization after 191 epochs without improvement
+2026-11-28 02:18:57.149 INFO: Epoch 194: head: Default, loss=0.14060223, RMSE_E_per_atom=   47.15 meV, RMSE_F=   79.33 meV / A
+2026-11-28 02:18:57.150 INFO: Stopping optimization after 192 epochs without improvement
+2026-11-28 02:18:57.601 INFO: Epoch 195: head: Default, loss=0.14060524, RMSE_E_per_atom=   47.15 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:57.601 INFO: Stopping optimization after 193 epochs without improvement
+2026-11-28 02:18:58.040 INFO: Epoch 196: head: Default, loss=0.14060783, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:58.040 INFO: Stopping optimization after 194 epochs without improvement
+2026-11-28 02:18:58.475 INFO: Epoch 197: head: Default, loss=0.14061049, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:58.476 INFO: Stopping optimization after 195 epochs without improvement
+2026-11-28 02:18:58.905 INFO: Epoch 198: head: Default, loss=0.14061283, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:58.906 INFO: Stopping optimization after 196 epochs without improvement
+2026-11-28 02:18:59.335 INFO: Epoch 199: head: Default, loss=0.14061540, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:59.336 INFO: Stopping optimization after 197 epochs without improvement
+2026-11-28 02:18:59.784 INFO: Epoch 200: head: Default, loss=0.14061783, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:18:59.785 INFO: Stopping optimization after 198 epochs without improvement
+2026-11-28 02:19:00.218 INFO: Epoch 201: head: Default, loss=0.14062041, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:00.219 INFO: Stopping optimization after 199 epochs without improvement
+2026-11-28 02:19:00.666 INFO: Epoch 202: head: Default, loss=0.14062318, RMSE_E_per_atom=   47.14 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:00.667 INFO: Stopping optimization after 200 epochs without improvement
+2026-11-28 02:19:01.095 INFO: Epoch 203: head: Default, loss=0.14062573, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:01.096 INFO: Stopping optimization after 201 epochs without improvement
+2026-11-28 02:19:01.525 INFO: Epoch 204: head: Default, loss=0.14062831, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:01.526 INFO: Stopping optimization after 202 epochs without improvement
+2026-11-28 02:19:01.961 INFO: Epoch 205: head: Default, loss=0.14063095, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:01.962 INFO: Stopping optimization after 203 epochs without improvement
+2026-11-28 02:19:02.391 INFO: Epoch 206: head: Default, loss=0.14063320, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.34 meV / A
+2026-11-28 02:19:02.392 INFO: Stopping optimization after 204 epochs without improvement
+2026-11-28 02:19:02.812 INFO: Epoch 207: head: Default, loss=0.14063504, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:02.813 INFO: Stopping optimization after 205 epochs without improvement
+2026-11-28 02:19:03.244 INFO: Epoch 208: head: Default, loss=0.14063719, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:03.244 INFO: Stopping optimization after 206 epochs without improvement
+2026-11-28 02:19:03.679 INFO: Epoch 209: head: Default, loss=0.14063890, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:03.680 INFO: Stopping optimization after 207 epochs without improvement
+2026-11-28 02:19:04.102 INFO: Epoch 210: head: Default, loss=0.14064103, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:04.103 INFO: Stopping optimization after 208 epochs without improvement
+2026-11-28 02:19:04.535 INFO: Epoch 211: head: Default, loss=0.14064369, RMSE_E_per_atom=   47.13 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:04.536 INFO: Stopping optimization after 209 epochs without improvement
+2026-11-28 02:19:04.979 INFO: Epoch 212: head: Default, loss=0.14064562, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:04.980 INFO: Stopping optimization after 210 epochs without improvement
+2026-11-28 02:19:05.403 INFO: Epoch 213: head: Default, loss=0.14064786, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:05.404 INFO: Stopping optimization after 211 epochs without improvement
+2026-11-28 02:19:05.836 INFO: Epoch 214: head: Default, loss=0.14064988, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:05.837 INFO: Stopping optimization after 212 epochs without improvement
+2026-11-28 02:19:06.276 INFO: Epoch 215: head: Default, loss=0.14065245, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:06.278 INFO: Stopping optimization after 213 epochs without improvement
+2026-11-28 02:19:06.708 INFO: Epoch 216: head: Default, loss=0.14065468, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:06.709 INFO: Stopping optimization after 214 epochs without improvement
+2026-11-28 02:19:07.145 INFO: Epoch 217: head: Default, loss=0.14065599, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:07.146 INFO: Stopping optimization after 215 epochs without improvement
+2026-11-28 02:19:07.587 INFO: Epoch 218: head: Default, loss=0.14065818, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:07.588 INFO: Stopping optimization after 216 epochs without improvement
+2026-11-28 02:19:08.026 INFO: Epoch 219: head: Default, loss=0.14066017, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:08.026 INFO: Stopping optimization after 217 epochs without improvement
+2026-11-28 02:19:08.452 INFO: Epoch 220: head: Default, loss=0.14066266, RMSE_E_per_atom=   47.12 meV, RMSE_F=   79.35 meV / A
+2026-11-28 02:19:08.452 INFO: Stopping optimization after 218 epochs without improvement
+2026-11-28 02:19:08.886 INFO: Epoch 221: head: Default, loss=0.14066473, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:08.886 INFO: Stopping optimization after 219 epochs without improvement
+2026-11-28 02:19:09.328 INFO: Epoch 222: head: Default, loss=0.14066713, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:09.328 INFO: Stopping optimization after 220 epochs without improvement
+2026-11-28 02:19:09.758 INFO: Epoch 223: head: Default, loss=0.14066933, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:09.759 INFO: Stopping optimization after 221 epochs without improvement
+2026-11-28 02:19:10.206 INFO: Epoch 224: head: Default, loss=0.14067177, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:10.207 INFO: Stopping optimization after 222 epochs without improvement
+2026-11-28 02:19:10.647 INFO: Epoch 225: head: Default, loss=0.14067341, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:10.648 INFO: Stopping optimization after 223 epochs without improvement
+2026-11-28 02:19:11.078 INFO: Epoch 226: head: Default, loss=0.14067537, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:11.079 INFO: Stopping optimization after 224 epochs without improvement
+2026-11-28 02:19:11.513 INFO: Epoch 227: head: Default, loss=0.14067711, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:11.514 INFO: Stopping optimization after 225 epochs without improvement
+2026-11-28 02:19:11.958 INFO: Epoch 228: head: Default, loss=0.14067948, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:11.959 INFO: Stopping optimization after 226 epochs without improvement
+2026-11-28 02:19:12.401 INFO: Epoch 229: head: Default, loss=0.14068122, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:12.402 INFO: Stopping optimization after 227 epochs without improvement
+2026-11-28 02:19:12.861 INFO: Epoch 230: head: Default, loss=0.14068328, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:12.862 INFO: Stopping optimization after 228 epochs without improvement
+2026-11-28 02:19:13.306 INFO: Epoch 231: head: Default, loss=0.14068523, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:13.306 INFO: Stopping optimization after 229 epochs without improvement
+2026-11-28 02:19:13.737 INFO: Epoch 232: head: Default, loss=0.14068690, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:13.738 INFO: Stopping optimization after 230 epochs without improvement
+2026-11-28 02:19:14.167 INFO: Epoch 233: head: Default, loss=0.14068887, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:14.168 INFO: Stopping optimization after 231 epochs without improvement
+2026-11-28 02:19:14.601 INFO: Epoch 234: head: Default, loss=0.14069034, RMSE_E_per_atom=   47.11 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:14.602 INFO: Stopping optimization after 232 epochs without improvement
+2026-11-28 02:19:15.028 INFO: Epoch 235: head: Default, loss=0.14069177, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:15.029 INFO: Stopping optimization after 233 epochs without improvement
+2026-11-28 02:19:15.460 INFO: Epoch 236: head: Default, loss=0.14069334, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:15.461 INFO: Stopping optimization after 234 epochs without improvement
+2026-11-28 02:19:15.897 INFO: Epoch 237: head: Default, loss=0.14069460, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.36 meV / A
+2026-11-28 02:19:15.898 INFO: Stopping optimization after 235 epochs without improvement
+2026-11-28 02:19:16.334 INFO: Epoch 238: head: Default, loss=0.14069666, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:16.335 INFO: Stopping optimization after 236 epochs without improvement
+2026-11-28 02:19:16.768 INFO: Epoch 239: head: Default, loss=0.14069787, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:16.769 INFO: Stopping optimization after 237 epochs without improvement
+2026-11-28 02:19:17.203 INFO: Epoch 240: head: Default, loss=0.14069957, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:17.204 INFO: Stopping optimization after 238 epochs without improvement
+2026-11-28 02:19:17.632 INFO: Epoch 241: head: Default, loss=0.14070037, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:17.633 INFO: Stopping optimization after 239 epochs without improvement
+2026-11-28 02:19:18.071 INFO: Epoch 242: head: Default, loss=0.14070152, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:18.072 INFO: Stopping optimization after 240 epochs without improvement
+2026-11-28 02:19:18.506 INFO: Epoch 243: head: Default, loss=0.14070244, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:18.507 INFO: Stopping optimization after 241 epochs without improvement
+2026-11-28 02:19:18.947 INFO: Epoch 244: head: Default, loss=0.14070359, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:18.947 INFO: Stopping optimization after 242 epochs without improvement
+2026-11-28 02:19:19.377 INFO: Epoch 245: head: Default, loss=0.14070521, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:19.377 INFO: Stopping optimization after 243 epochs without improvement
+2026-11-28 02:19:19.818 INFO: Epoch 246: head: Default, loss=0.14070649, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:19.819 INFO: Stopping optimization after 244 epochs without improvement
+2026-11-28 02:19:20.250 INFO: Epoch 247: head: Default, loss=0.14070794, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:20.251 INFO: Stopping optimization after 245 epochs without improvement
+2026-11-28 02:19:20.684 INFO: Epoch 248: head: Default, loss=0.14070927, RMSE_E_per_atom=   47.10 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:20.685 INFO: Stopping optimization after 246 epochs without improvement
+2026-11-28 02:19:21.119 INFO: Epoch 249: head: Default, loss=0.14071012, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:21.120 INFO: Stopping optimization after 247 epochs without improvement
+2026-11-28 02:19:21.547 INFO: Epoch 250: head: Default, loss=0.14071104, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:21.548 INFO: Stopping optimization after 248 epochs without improvement
+2026-11-28 02:19:21.976 INFO: Epoch 251: head: Default, loss=0.14071195, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:21.977 INFO: Stopping optimization after 249 epochs without improvement
+2026-11-28 02:19:22.411 INFO: Epoch 252: head: Default, loss=0.14071348, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:22.412 INFO: Stopping optimization after 250 epochs without improvement
+2026-11-28 02:19:22.862 INFO: Epoch 253: head: Default, loss=0.14071457, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:22.863 INFO: Stopping optimization after 251 epochs without improvement
+2026-11-28 02:19:23.300 INFO: Epoch 254: head: Default, loss=0.14071530, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:23.301 INFO: Stopping optimization after 252 epochs without improvement
+2026-11-28 02:19:23.739 INFO: Epoch 255: head: Default, loss=0.14071611, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:23.740 INFO: Stopping optimization after 253 epochs without improvement
+2026-11-28 02:19:24.183 INFO: Epoch 256: head: Default, loss=0.14071722, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:24.184 INFO: Stopping optimization after 254 epochs without improvement
+2026-11-28 02:19:24.626 INFO: Epoch 257: head: Default, loss=0.14071807, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:24.627 INFO: Stopping optimization after 255 epochs without improvement
+2026-11-28 02:19:25.055 INFO: Epoch 258: head: Default, loss=0.14071938, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:25.055 INFO: Stopping optimization after 256 epochs without improvement
+2026-11-28 02:19:25.492 INFO: Epoch 259: head: Default, loss=0.14072081, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:25.493 INFO: Stopping optimization after 257 epochs without improvement
+2026-11-28 02:19:25.926 INFO: Epoch 260: head: Default, loss=0.14072183, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:25.927 INFO: Stopping optimization after 258 epochs without improvement
+2026-11-28 02:19:26.360 INFO: Epoch 261: head: Default, loss=0.14072289, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:26.360 INFO: Stopping optimization after 259 epochs without improvement
+2026-11-28 02:19:26.794 INFO: Epoch 262: head: Default, loss=0.14072409, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.37 meV / A
+2026-11-28 02:19:26.795 INFO: Stopping optimization after 260 epochs without improvement
+2026-11-28 02:19:27.241 INFO: Epoch 263: head: Default, loss=0.14072531, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:27.242 INFO: Stopping optimization after 261 epochs without improvement
+2026-11-28 02:19:27.689 INFO: Epoch 264: head: Default, loss=0.14072599, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:27.690 INFO: Stopping optimization after 262 epochs without improvement
+2026-11-28 02:19:28.114 INFO: Epoch 265: head: Default, loss=0.14072728, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:28.115 INFO: Stopping optimization after 263 epochs without improvement
+2026-11-28 02:19:28.549 INFO: Epoch 266: head: Default, loss=0.14072828, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:28.550 INFO: Stopping optimization after 264 epochs without improvement
+2026-11-28 02:19:28.983 INFO: Epoch 267: head: Default, loss=0.14072964, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:28.984 INFO: Stopping optimization after 265 epochs without improvement
+2026-11-28 02:19:29.405 INFO: Epoch 268: head: Default, loss=0.14073057, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:29.406 INFO: Stopping optimization after 266 epochs without improvement
+2026-11-28 02:19:29.839 INFO: Epoch 269: head: Default, loss=0.14073183, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:29.840 INFO: Stopping optimization after 267 epochs without improvement
+2026-11-28 02:19:30.276 INFO: Epoch 270: head: Default, loss=0.14073259, RMSE_E_per_atom=   47.09 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:30.277 INFO: Stopping optimization after 268 epochs without improvement
+2026-11-28 02:19:30.702 INFO: Epoch 271: head: Default, loss=0.14073345, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:30.703 INFO: Stopping optimization after 269 epochs without improvement
+2026-11-28 02:19:31.128 INFO: Epoch 272: head: Default, loss=0.14073393, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:31.129 INFO: Stopping optimization after 270 epochs without improvement
+2026-11-28 02:19:31.557 INFO: Epoch 273: head: Default, loss=0.14073476, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:31.558 INFO: Stopping optimization after 271 epochs without improvement
+2026-11-28 02:19:31.989 INFO: Epoch 274: head: Default, loss=0.14073524, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:31.990 INFO: Stopping optimization after 272 epochs without improvement
+2026-11-28 02:19:32.445 INFO: Epoch 275: head: Default, loss=0.14073539, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:32.446 INFO: Stopping optimization after 273 epochs without improvement
+2026-11-28 02:19:32.882 INFO: Epoch 276: head: Default, loss=0.14073642, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:32.883 INFO: Stopping optimization after 274 epochs without improvement
+2026-11-28 02:19:33.313 INFO: Epoch 277: head: Default, loss=0.14073700, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:33.314 INFO: Stopping optimization after 275 epochs without improvement
+2026-11-28 02:19:33.737 INFO: Epoch 278: head: Default, loss=0.14073750, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:33.738 INFO: Stopping optimization after 276 epochs without improvement
+2026-11-28 02:19:34.170 INFO: Epoch 279: head: Default, loss=0.14073823, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:34.170 INFO: Stopping optimization after 277 epochs without improvement
+2026-11-28 02:19:34.602 INFO: Epoch 280: head: Default, loss=0.14073862, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:34.602 INFO: Stopping optimization after 278 epochs without improvement
+2026-11-28 02:19:35.034 INFO: Epoch 281: head: Default, loss=0.14073950, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:35.035 INFO: Stopping optimization after 279 epochs without improvement
+2026-11-28 02:19:35.459 INFO: Epoch 282: head: Default, loss=0.14074013, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:35.460 INFO: Stopping optimization after 280 epochs without improvement
+2026-11-28 02:19:35.903 INFO: Epoch 283: head: Default, loss=0.14074084, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:35.904 INFO: Stopping optimization after 281 epochs without improvement
+2026-11-28 02:19:36.340 INFO: Epoch 284: head: Default, loss=0.14074120, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:36.341 INFO: Stopping optimization after 282 epochs without improvement
+2026-11-28 02:19:36.774 INFO: Epoch 285: head: Default, loss=0.14074174, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:36.775 INFO: Stopping optimization after 283 epochs without improvement
+2026-11-28 02:19:37.206 INFO: Epoch 286: head: Default, loss=0.14074221, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:37.207 INFO: Stopping optimization after 284 epochs without improvement
+2026-11-28 02:19:37.644 INFO: Epoch 287: head: Default, loss=0.14074239, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:37.645 INFO: Stopping optimization after 285 epochs without improvement
+2026-11-28 02:19:38.084 INFO: Epoch 288: head: Default, loss=0.14074257, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:38.085 INFO: Stopping optimization after 286 epochs without improvement
+2026-11-28 02:19:38.513 INFO: Epoch 289: head: Default, loss=0.14074330, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:38.514 INFO: Stopping optimization after 287 epochs without improvement
+2026-11-28 02:19:38.952 INFO: Epoch 290: head: Default, loss=0.14074388, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:38.953 INFO: Stopping optimization after 288 epochs without improvement
+2026-11-28 02:19:39.382 INFO: Epoch 291: head: Default, loss=0.14074425, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:39.382 INFO: Stopping optimization after 289 epochs without improvement
+2026-11-28 02:19:39.819 INFO: Epoch 292: head: Default, loss=0.14074460, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:39.820 INFO: Stopping optimization after 290 epochs without improvement
+2026-11-28 02:19:40.261 INFO: Epoch 293: head: Default, loss=0.14074489, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:40.262 INFO: Stopping optimization after 291 epochs without improvement
+2026-11-28 02:19:40.704 INFO: Epoch 294: head: Default, loss=0.14074560, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:40.704 INFO: Stopping optimization after 292 epochs without improvement
+2026-11-28 02:19:41.130 INFO: Epoch 295: head: Default, loss=0.14074647, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:41.131 INFO: Stopping optimization after 293 epochs without improvement
+2026-11-28 02:19:41.566 INFO: Epoch 296: head: Default, loss=0.14074698, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:41.567 INFO: Stopping optimization after 294 epochs without improvement
+2026-11-28 02:19:41.993 INFO: Epoch 297: head: Default, loss=0.14074749, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:41.994 INFO: Stopping optimization after 295 epochs without improvement
+2026-11-28 02:19:42.426 INFO: Epoch 298: head: Default, loss=0.14074807, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:42.426 INFO: Stopping optimization after 296 epochs without improvement
+2026-11-28 02:19:42.873 INFO: Epoch 299: head: Default, loss=0.14074880, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:42.874 INFO: Stopping optimization after 297 epochs without improvement
+2026-11-28 02:19:43.310 INFO: Epoch 300: head: Default, loss=0.14074932, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:43.311 INFO: Stopping optimization after 298 epochs without improvement
+2026-11-28 02:19:43.745 INFO: Epoch 301: head: Default, loss=0.14075054, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:43.745 INFO: Stopping optimization after 299 epochs without improvement
+2026-11-28 02:19:44.186 INFO: Epoch 302: head: Default, loss=0.14075102, RMSE_E_per_atom=   47.08 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:44.187 INFO: Stopping optimization after 300 epochs without improvement
+2026-11-28 02:19:44.617 INFO: Epoch 303: head: Default, loss=0.14075145, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:44.618 INFO: Stopping optimization after 301 epochs without improvement
+2026-11-28 02:19:45.058 INFO: Epoch 304: head: Default, loss=0.14075224, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:45.059 INFO: Stopping optimization after 302 epochs without improvement
+2026-11-28 02:19:45.505 INFO: Epoch 305: head: Default, loss=0.14075316, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:45.506 INFO: Stopping optimization after 303 epochs without improvement
+2026-11-28 02:19:45.946 INFO: Epoch 306: head: Default, loss=0.14075375, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.38 meV / A
+2026-11-28 02:19:45.947 INFO: Stopping optimization after 304 epochs without improvement
+2026-11-28 02:19:46.379 INFO: Epoch 307: head: Default, loss=0.14075427, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:46.380 INFO: Stopping optimization after 305 epochs without improvement
+2026-11-28 02:19:46.812 INFO: Epoch 308: head: Default, loss=0.14075485, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:46.812 INFO: Stopping optimization after 306 epochs without improvement
+2026-11-28 02:19:47.247 INFO: Epoch 309: head: Default, loss=0.14075568, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:47.248 INFO: Stopping optimization after 307 epochs without improvement
+2026-11-28 02:19:47.702 INFO: Epoch 310: head: Default, loss=0.14075613, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:47.703 INFO: Stopping optimization after 308 epochs without improvement
+2026-11-28 02:19:48.147 INFO: Epoch 311: head: Default, loss=0.14075644, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:48.148 INFO: Stopping optimization after 309 epochs without improvement
+2026-11-28 02:19:48.581 INFO: Epoch 312: head: Default, loss=0.14075683, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:48.582 INFO: Stopping optimization after 310 epochs without improvement
+2026-11-28 02:19:49.025 INFO: Epoch 313: head: Default, loss=0.14075755, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:49.025 INFO: Stopping optimization after 311 epochs without improvement
+2026-11-28 02:19:49.460 INFO: Epoch 314: head: Default, loss=0.14075795, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:49.461 INFO: Stopping optimization after 312 epochs without improvement
+2026-11-28 02:19:49.908 INFO: Epoch 315: head: Default, loss=0.14075837, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:49.908 INFO: Stopping optimization after 313 epochs without improvement
+2026-11-28 02:19:50.341 INFO: Epoch 316: head: Default, loss=0.14075921, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:50.342 INFO: Stopping optimization after 314 epochs without improvement
+2026-11-28 02:19:50.785 INFO: Epoch 317: head: Default, loss=0.14075968, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:50.786 INFO: Stopping optimization after 315 epochs without improvement
+2026-11-28 02:19:51.212 INFO: Epoch 318: head: Default, loss=0.14075950, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:51.213 INFO: Stopping optimization after 316 epochs without improvement
+2026-11-28 02:19:51.656 INFO: Epoch 319: head: Default, loss=0.14076033, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:51.657 INFO: Stopping optimization after 317 epochs without improvement
+2026-11-28 02:19:52.085 INFO: Epoch 320: head: Default, loss=0.14076032, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:52.086 INFO: Stopping optimization after 318 epochs without improvement
+2026-11-28 02:19:52.525 INFO: Epoch 321: head: Default, loss=0.14076056, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:52.526 INFO: Stopping optimization after 319 epochs without improvement
+2026-11-28 02:19:52.960 INFO: Epoch 322: head: Default, loss=0.14076099, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:52.961 INFO: Stopping optimization after 320 epochs without improvement
+2026-11-28 02:19:53.396 INFO: Epoch 323: head: Default, loss=0.14076157, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:53.397 INFO: Stopping optimization after 321 epochs without improvement
+2026-11-28 02:19:53.863 INFO: Epoch 324: head: Default, loss=0.14076191, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:53.864 INFO: Stopping optimization after 322 epochs without improvement
+2026-11-28 02:19:54.299 INFO: Epoch 325: head: Default, loss=0.14076218, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:54.300 INFO: Stopping optimization after 323 epochs without improvement
+2026-11-28 02:19:54.735 INFO: Epoch 326: head: Default, loss=0.14076260, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:54.736 INFO: Stopping optimization after 324 epochs without improvement
+2026-11-28 02:19:55.182 INFO: Epoch 327: head: Default, loss=0.14076276, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:55.183 INFO: Stopping optimization after 325 epochs without improvement
+2026-11-28 02:19:55.617 INFO: Epoch 328: head: Default, loss=0.14076348, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:55.618 INFO: Stopping optimization after 326 epochs without improvement
+2026-11-28 02:19:56.049 INFO: Epoch 329: head: Default, loss=0.14076379, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:56.050 INFO: Stopping optimization after 327 epochs without improvement
+2026-11-28 02:19:56.489 INFO: Epoch 330: head: Default, loss=0.14076355, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:56.490 INFO: Stopping optimization after 328 epochs without improvement
+2026-11-28 02:19:56.917 INFO: Epoch 331: head: Default, loss=0.14076407, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:56.918 INFO: Stopping optimization after 329 epochs without improvement
+2026-11-28 02:19:57.351 INFO: Epoch 332: head: Default, loss=0.14076456, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:57.352 INFO: Stopping optimization after 330 epochs without improvement
+2026-11-28 02:19:57.779 INFO: Epoch 333: head: Default, loss=0.14076452, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:57.780 INFO: Stopping optimization after 331 epochs without improvement
+2026-11-28 02:19:58.220 INFO: Epoch 334: head: Default, loss=0.14076506, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:58.221 INFO: Stopping optimization after 332 epochs without improvement
+2026-11-28 02:19:58.662 INFO: Epoch 335: head: Default, loss=0.14076534, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:58.662 INFO: Stopping optimization after 333 epochs without improvement
+2026-11-28 02:19:59.090 INFO: Epoch 336: head: Default, loss=0.14076611, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:59.090 INFO: Stopping optimization after 334 epochs without improvement
+2026-11-28 02:19:59.519 INFO: Epoch 337: head: Default, loss=0.14076647, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:59.520 INFO: Stopping optimization after 335 epochs without improvement
+2026-11-28 02:19:59.948 INFO: Epoch 338: head: Default, loss=0.14076637, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:19:59.948 INFO: Stopping optimization after 336 epochs without improvement
+2026-11-28 02:20:00.387 INFO: Epoch 339: head: Default, loss=0.14076659, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:00.388 INFO: Stopping optimization after 337 epochs without improvement
+2026-11-28 02:20:00.829 INFO: Epoch 340: head: Default, loss=0.14076678, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:00.830 INFO: Stopping optimization after 338 epochs without improvement
+2026-11-28 02:20:01.263 INFO: Epoch 341: head: Default, loss=0.14076689, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:01.264 INFO: Stopping optimization after 339 epochs without improvement
+2026-11-28 02:20:01.704 INFO: Epoch 342: head: Default, loss=0.14076717, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:01.705 INFO: Stopping optimization after 340 epochs without improvement
+2026-11-28 02:20:02.154 INFO: Epoch 343: head: Default, loss=0.14076734, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:02.154 INFO: Stopping optimization after 341 epochs without improvement
+2026-11-28 02:20:02.587 INFO: Epoch 344: head: Default, loss=0.14076769, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:02.588 INFO: Stopping optimization after 342 epochs without improvement
+2026-11-28 02:20:03.025 INFO: Epoch 345: head: Default, loss=0.14076768, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:03.025 INFO: Stopping optimization after 343 epochs without improvement
+2026-11-28 02:20:03.449 INFO: Epoch 346: head: Default, loss=0.14076811, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:03.450 INFO: Stopping optimization after 344 epochs without improvement
+2026-11-28 02:20:03.881 INFO: Epoch 347: head: Default, loss=0.14076787, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:03.882 INFO: Stopping optimization after 345 epochs without improvement
+2026-11-28 02:20:04.314 INFO: Epoch 348: head: Default, loss=0.14076808, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:04.315 INFO: Stopping optimization after 346 epochs without improvement
+2026-11-28 02:20:04.759 INFO: Epoch 349: head: Default, loss=0.14076832, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:04.760 INFO: Stopping optimization after 347 epochs without improvement
+2026-11-28 02:20:05.185 INFO: Epoch 350: head: Default, loss=0.14076887, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:05.186 INFO: Stopping optimization after 348 epochs without improvement
+2026-11-28 02:20:05.614 INFO: Epoch 351: head: Default, loss=0.14076935, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:05.615 INFO: Stopping optimization after 349 epochs without improvement
+2026-11-28 02:20:06.043 INFO: Epoch 352: head: Default, loss=0.14076957, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:06.044 INFO: Stopping optimization after 350 epochs without improvement
+2026-11-28 02:20:06.484 INFO: Epoch 353: head: Default, loss=0.14077005, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:06.485 INFO: Stopping optimization after 351 epochs without improvement
+2026-11-28 02:20:06.924 INFO: Epoch 354: head: Default, loss=0.14077057, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:06.925 INFO: Stopping optimization after 352 epochs without improvement
+2026-11-28 02:20:07.359 INFO: Epoch 355: head: Default, loss=0.14077081, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:07.359 INFO: Stopping optimization after 353 epochs without improvement
+2026-11-28 02:20:07.796 INFO: Epoch 356: head: Default, loss=0.14077081, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:07.797 INFO: Stopping optimization after 354 epochs without improvement
+2026-11-28 02:20:08.228 INFO: Epoch 357: head: Default, loss=0.14077063, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:08.229 INFO: Stopping optimization after 355 epochs without improvement
+2026-11-28 02:20:08.659 INFO: Epoch 358: head: Default, loss=0.14077130, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:08.660 INFO: Stopping optimization after 356 epochs without improvement
+2026-11-28 02:20:09.097 INFO: Epoch 359: head: Default, loss=0.14077139, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:09.098 INFO: Stopping optimization after 357 epochs without improvement
+2026-11-28 02:20:09.541 INFO: Epoch 360: head: Default, loss=0.14077133, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:09.542 INFO: Stopping optimization after 358 epochs without improvement
+2026-11-28 02:20:09.966 INFO: Epoch 361: head: Default, loss=0.14077111, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:09.967 INFO: Stopping optimization after 359 epochs without improvement
+2026-11-28 02:20:10.402 INFO: Epoch 362: head: Default, loss=0.14077130, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:10.403 INFO: Stopping optimization after 360 epochs without improvement
+2026-11-28 02:20:10.839 INFO: Epoch 363: head: Default, loss=0.14077158, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:10.840 INFO: Stopping optimization after 361 epochs without improvement
+2026-11-28 02:20:11.275 INFO: Epoch 364: head: Default, loss=0.14077154, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:11.275 INFO: Stopping optimization after 362 epochs without improvement
+2026-11-28 02:20:11.709 INFO: Epoch 365: head: Default, loss=0.14077152, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:11.709 INFO: Stopping optimization after 363 epochs without improvement
+2026-11-28 02:20:12.159 INFO: Epoch 366: head: Default, loss=0.14077149, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:12.159 INFO: Stopping optimization after 364 epochs without improvement
+2026-11-28 02:20:12.594 INFO: Epoch 367: head: Default, loss=0.14077163, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:12.594 INFO: Stopping optimization after 365 epochs without improvement
+2026-11-28 02:20:13.018 INFO: Epoch 368: head: Default, loss=0.14077154, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:13.019 INFO: Stopping optimization after 366 epochs without improvement
+2026-11-28 02:20:13.451 INFO: Epoch 369: head: Default, loss=0.14077206, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:13.452 INFO: Stopping optimization after 367 epochs without improvement
+2026-11-28 02:20:13.890 INFO: Epoch 370: head: Default, loss=0.14077199, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:13.891 INFO: Stopping optimization after 368 epochs without improvement
+2026-11-28 02:20:14.336 INFO: Epoch 371: head: Default, loss=0.14077215, RMSE_E_per_atom=   47.07 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:14.336 INFO: Stopping optimization after 369 epochs without improvement
+2026-11-28 02:20:14.765 INFO: Epoch 372: head: Default, loss=0.14077254, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:14.766 INFO: Stopping optimization after 370 epochs without improvement
+2026-11-28 02:20:15.190 INFO: Epoch 373: head: Default, loss=0.14077246, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:15.190 INFO: Stopping optimization after 371 epochs without improvement
+2026-11-28 02:20:15.627 INFO: Epoch 374: head: Default, loss=0.14077255, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:15.628 INFO: Stopping optimization after 372 epochs without improvement
+2026-11-28 02:20:16.064 INFO: Epoch 375: head: Default, loss=0.14077289, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:16.064 INFO: Stopping optimization after 373 epochs without improvement
+2026-11-28 02:20:16.510 INFO: Epoch 376: head: Default, loss=0.14077273, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:16.510 INFO: Stopping optimization after 374 epochs without improvement
+2026-11-28 02:20:16.942 INFO: Epoch 377: head: Default, loss=0.14077303, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:16.942 INFO: Stopping optimization after 375 epochs without improvement
+2026-11-28 02:20:17.379 INFO: Epoch 378: head: Default, loss=0.14077316, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:17.380 INFO: Stopping optimization after 376 epochs without improvement
+2026-11-28 02:20:17.823 INFO: Epoch 379: head: Default, loss=0.14077315, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:17.824 INFO: Stopping optimization after 377 epochs without improvement
+2026-11-28 02:20:18.273 INFO: Epoch 380: head: Default, loss=0.14077303, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:18.276 INFO: Stopping optimization after 378 epochs without improvement
+2026-11-28 02:20:18.717 INFO: Epoch 381: head: Default, loss=0.14077321, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:18.719 INFO: Stopping optimization after 379 epochs without improvement
+2026-11-28 02:20:19.167 INFO: Epoch 382: head: Default, loss=0.14077356, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:19.168 INFO: Stopping optimization after 380 epochs without improvement
+2026-11-28 02:20:19.599 INFO: Epoch 383: head: Default, loss=0.14077322, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:19.600 INFO: Stopping optimization after 381 epochs without improvement
+2026-11-28 02:20:20.046 INFO: Epoch 384: head: Default, loss=0.14077318, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:20.047 INFO: Stopping optimization after 382 epochs without improvement
+2026-11-28 02:20:20.491 INFO: Epoch 385: head: Default, loss=0.14077312, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:20.492 INFO: Stopping optimization after 383 epochs without improvement
+2026-11-28 02:20:20.931 INFO: Epoch 386: head: Default, loss=0.14077349, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:20.932 INFO: Stopping optimization after 384 epochs without improvement
+2026-11-28 02:20:21.362 INFO: Epoch 387: head: Default, loss=0.14077336, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:21.362 INFO: Stopping optimization after 385 epochs without improvement
+2026-11-28 02:20:21.793 INFO: Epoch 388: head: Default, loss=0.14077348, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:21.794 INFO: Stopping optimization after 386 epochs without improvement
+2026-11-28 02:20:22.228 INFO: Epoch 389: head: Default, loss=0.14077340, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:22.229 INFO: Stopping optimization after 387 epochs without improvement
+2026-11-28 02:20:22.663 INFO: Epoch 390: head: Default, loss=0.14077345, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:22.664 INFO: Stopping optimization after 388 epochs without improvement
+2026-11-28 02:20:23.098 INFO: Epoch 391: head: Default, loss=0.14077379, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:23.099 INFO: Stopping optimization after 389 epochs without improvement
+2026-11-28 02:20:23.522 INFO: Epoch 392: head: Default, loss=0.14077364, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:23.522 INFO: Stopping optimization after 390 epochs without improvement
+2026-11-28 02:20:23.960 INFO: Epoch 393: head: Default, loss=0.14077388, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:23.961 INFO: Stopping optimization after 391 epochs without improvement
+2026-11-28 02:20:24.384 INFO: Epoch 394: head: Default, loss=0.14077419, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:24.385 INFO: Stopping optimization after 392 epochs without improvement
+2026-11-28 02:20:24.840 INFO: Epoch 395: head: Default, loss=0.14077418, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:24.840 INFO: Stopping optimization after 393 epochs without improvement
+2026-11-28 02:20:25.274 INFO: Epoch 396: head: Default, loss=0.14077479, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:25.275 INFO: Stopping optimization after 394 epochs without improvement
+2026-11-28 02:20:25.713 INFO: Epoch 397: head: Default, loss=0.14077458, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:25.714 INFO: Stopping optimization after 395 epochs without improvement
+2026-11-28 02:20:26.154 INFO: Epoch 398: head: Default, loss=0.14077491, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:26.155 INFO: Stopping optimization after 396 epochs without improvement
+2026-11-28 02:20:26.588 INFO: Epoch 399: head: Default, loss=0.14077505, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:26.589 INFO: Stopping optimization after 397 epochs without improvement
+2026-11-28 02:20:27.018 INFO: Epoch 400: head: Default, loss=0.14077507, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:27.018 INFO: Stopping optimization after 398 epochs without improvement
+2026-11-28 02:20:27.449 INFO: Epoch 401: head: Default, loss=0.14077494, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:27.449 INFO: Stopping optimization after 399 epochs without improvement
+2026-11-28 02:20:27.881 INFO: Epoch 402: head: Default, loss=0.14077535, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:27.882 INFO: Stopping optimization after 400 epochs without improvement
+2026-11-28 02:20:28.307 INFO: Epoch 403: head: Default, loss=0.14077526, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:28.308 INFO: Stopping optimization after 401 epochs without improvement
+2026-11-28 02:20:28.736 INFO: Epoch 404: head: Default, loss=0.14077568, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:28.737 INFO: Stopping optimization after 402 epochs without improvement
+2026-11-28 02:20:29.177 INFO: Epoch 405: head: Default, loss=0.14077538, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:29.178 INFO: Stopping optimization after 403 epochs without improvement
+2026-11-28 02:20:29.609 INFO: Epoch 406: head: Default, loss=0.14077565, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:29.609 INFO: Stopping optimization after 404 epochs without improvement
+2026-11-28 02:20:30.043 INFO: Epoch 407: head: Default, loss=0.14077586, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:30.044 INFO: Stopping optimization after 405 epochs without improvement
+2026-11-28 02:20:30.479 INFO: Epoch 408: head: Default, loss=0.14077613, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:30.480 INFO: Stopping optimization after 406 epochs without improvement
+2026-11-28 02:20:30.913 INFO: Epoch 409: head: Default, loss=0.14077619, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:30.913 INFO: Stopping optimization after 407 epochs without improvement
+2026-11-28 02:20:31.351 INFO: Epoch 410: head: Default, loss=0.14077643, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:31.352 INFO: Stopping optimization after 408 epochs without improvement
+2026-11-28 02:20:31.789 INFO: Epoch 411: head: Default, loss=0.14077669, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:31.790 INFO: Stopping optimization after 409 epochs without improvement
+2026-11-28 02:20:32.213 INFO: Epoch 412: head: Default, loss=0.14077687, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:32.214 INFO: Stopping optimization after 410 epochs without improvement
+2026-11-28 02:20:32.647 INFO: Epoch 413: head: Default, loss=0.14077722, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:32.648 INFO: Stopping optimization after 411 epochs without improvement
+2026-11-28 02:20:33.080 INFO: Epoch 414: head: Default, loss=0.14077738, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:33.081 INFO: Stopping optimization after 412 epochs without improvement
+2026-11-28 02:20:33.510 INFO: Epoch 415: head: Default, loss=0.14077744, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:33.511 INFO: Stopping optimization after 413 epochs without improvement
+2026-11-28 02:20:33.939 INFO: Epoch 416: head: Default, loss=0.14077751, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:33.940 INFO: Stopping optimization after 414 epochs without improvement
+2026-11-28 02:20:34.369 INFO: Epoch 417: head: Default, loss=0.14077775, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:34.370 INFO: Stopping optimization after 415 epochs without improvement
+2026-11-28 02:20:34.805 INFO: Epoch 418: head: Default, loss=0.14077823, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:34.806 INFO: Stopping optimization after 416 epochs without improvement
+2026-11-28 02:20:35.247 INFO: Epoch 419: head: Default, loss=0.14077844, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:35.248 INFO: Stopping optimization after 417 epochs without improvement
+2026-11-28 02:20:35.668 INFO: Epoch 420: head: Default, loss=0.14077853, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:35.669 INFO: Stopping optimization after 418 epochs without improvement
+2026-11-28 02:20:36.110 INFO: Epoch 421: head: Default, loss=0.14077887, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:36.111 INFO: Stopping optimization after 419 epochs without improvement
+2026-11-28 02:20:36.542 INFO: Epoch 422: head: Default, loss=0.14077877, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:36.543 INFO: Stopping optimization after 420 epochs without improvement
+2026-11-28 02:20:36.968 INFO: Epoch 423: head: Default, loss=0.14077908, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:36.970 INFO: Stopping optimization after 421 epochs without improvement
+2026-11-28 02:20:37.415 INFO: Epoch 424: head: Default, loss=0.14077915, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:37.416 INFO: Stopping optimization after 422 epochs without improvement
+2026-11-28 02:20:37.847 INFO: Epoch 425: head: Default, loss=0.14077944, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:37.848 INFO: Stopping optimization after 423 epochs without improvement
+2026-11-28 02:20:38.277 INFO: Epoch 426: head: Default, loss=0.14077954, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:38.278 INFO: Stopping optimization after 424 epochs without improvement
+2026-11-28 02:20:38.714 INFO: Epoch 427: head: Default, loss=0.14077957, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:38.715 INFO: Stopping optimization after 425 epochs without improvement
+2026-11-28 02:20:39.141 INFO: Epoch 428: head: Default, loss=0.14078002, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:39.142 INFO: Stopping optimization after 426 epochs without improvement
+2026-11-28 02:20:39.585 INFO: Epoch 429: head: Default, loss=0.14078000, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:39.586 INFO: Stopping optimization after 427 epochs without improvement
+2026-11-28 02:20:40.022 INFO: Epoch 430: head: Default, loss=0.14078030, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:40.023 INFO: Stopping optimization after 428 epochs without improvement
+2026-11-28 02:20:40.456 INFO: Epoch 431: head: Default, loss=0.14078048, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:40.457 INFO: Stopping optimization after 429 epochs without improvement
+2026-11-28 02:20:40.885 INFO: Epoch 432: head: Default, loss=0.14078064, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:40.886 INFO: Stopping optimization after 430 epochs without improvement
+2026-11-28 02:20:41.320 INFO: Epoch 433: head: Default, loss=0.14078078, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:41.321 INFO: Stopping optimization after 431 epochs without improvement
+2026-11-28 02:20:41.753 INFO: Epoch 434: head: Default, loss=0.14078097, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:41.754 INFO: Stopping optimization after 432 epochs without improvement
+2026-11-28 02:20:42.175 INFO: Epoch 435: head: Default, loss=0.14078103, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:42.176 INFO: Stopping optimization after 433 epochs without improvement
+2026-11-28 02:20:42.610 INFO: Epoch 436: head: Default, loss=0.14078152, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:42.611 INFO: Stopping optimization after 434 epochs without improvement
+2026-11-28 02:20:43.061 INFO: Epoch 437: head: Default, loss=0.14078169, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:43.062 INFO: Stopping optimization after 435 epochs without improvement
+2026-11-28 02:20:43.491 INFO: Epoch 438: head: Default, loss=0.14078194, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.39 meV / A
+2026-11-28 02:20:43.491 INFO: Stopping optimization after 436 epochs without improvement
+2026-11-28 02:20:43.911 INFO: Epoch 439: head: Default, loss=0.14078233, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:43.912 INFO: Stopping optimization after 437 epochs without improvement
+2026-11-28 02:20:44.346 INFO: Epoch 440: head: Default, loss=0.14078254, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:44.347 INFO: Stopping optimization after 438 epochs without improvement
+2026-11-28 02:20:44.786 INFO: Epoch 441: head: Default, loss=0.14078259, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:44.786 INFO: Stopping optimization after 439 epochs without improvement
+2026-11-28 02:20:45.217 INFO: Epoch 442: head: Default, loss=0.14078251, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:45.217 INFO: Stopping optimization after 440 epochs without improvement
+2026-11-28 02:20:45.653 INFO: Epoch 443: head: Default, loss=0.14078255, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:45.654 INFO: Stopping optimization after 441 epochs without improvement
+2026-11-28 02:20:46.093 INFO: Epoch 444: head: Default, loss=0.14078268, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:46.094 INFO: Stopping optimization after 442 epochs without improvement
+2026-11-28 02:20:46.539 INFO: Epoch 445: head: Default, loss=0.14078295, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:46.540 INFO: Stopping optimization after 443 epochs without improvement
+2026-11-28 02:20:46.981 INFO: Epoch 446: head: Default, loss=0.14078319, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:46.982 INFO: Stopping optimization after 444 epochs without improvement
+2026-11-28 02:20:47.413 INFO: Epoch 447: head: Default, loss=0.14078334, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:47.413 INFO: Stopping optimization after 445 epochs without improvement
+2026-11-28 02:20:47.847 INFO: Epoch 448: head: Default, loss=0.14078350, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:47.848 INFO: Stopping optimization after 446 epochs without improvement
+2026-11-28 02:20:48.272 INFO: Epoch 449: head: Default, loss=0.14078355, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:48.272 INFO: Stopping optimization after 447 epochs without improvement
+2026-11-28 02:20:48.703 INFO: Epoch 450: head: Default, loss=0.14078334, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:48.704 INFO: Stopping optimization after 448 epochs without improvement
+2026-11-28 02:20:49.136 INFO: Epoch 451: head: Default, loss=0.14078367, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:49.137 INFO: Stopping optimization after 449 epochs without improvement
+2026-11-28 02:20:49.570 INFO: Epoch 452: head: Default, loss=0.14078373, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:49.571 INFO: Stopping optimization after 450 epochs without improvement
+2026-11-28 02:20:50.014 INFO: Epoch 453: head: Default, loss=0.14078392, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:50.014 INFO: Stopping optimization after 451 epochs without improvement
+2026-11-28 02:20:50.452 INFO: Epoch 454: head: Default, loss=0.14078429, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:50.453 INFO: Stopping optimization after 452 epochs without improvement
+2026-11-28 02:20:50.899 INFO: Epoch 455: head: Default, loss=0.14078435, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:50.899 INFO: Stopping optimization after 453 epochs without improvement
+2026-11-28 02:20:51.337 INFO: Epoch 456: head: Default, loss=0.14078434, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:51.338 INFO: Stopping optimization after 454 epochs without improvement
+2026-11-28 02:20:51.776 INFO: Epoch 457: head: Default, loss=0.14078465, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:51.777 INFO: Stopping optimization after 455 epochs without improvement
+2026-11-28 02:20:52.207 INFO: Epoch 458: head: Default, loss=0.14078499, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:52.207 INFO: Stopping optimization after 456 epochs without improvement
+2026-11-28 02:20:52.628 INFO: Epoch 459: head: Default, loss=0.14078471, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:52.629 INFO: Stopping optimization after 457 epochs without improvement
+2026-11-28 02:20:53.049 INFO: Epoch 460: head: Default, loss=0.14078511, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:53.050 INFO: Stopping optimization after 458 epochs without improvement
+2026-11-28 02:20:53.474 INFO: Epoch 461: head: Default, loss=0.14078540, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:53.475 INFO: Stopping optimization after 459 epochs without improvement
+2026-11-28 02:20:53.908 INFO: Epoch 462: head: Default, loss=0.14078529, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:53.909 INFO: Stopping optimization after 460 epochs without improvement
+2026-11-28 02:20:54.352 INFO: Epoch 463: head: Default, loss=0.14078552, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:54.353 INFO: Stopping optimization after 461 epochs without improvement
+2026-11-28 02:20:54.777 INFO: Epoch 464: head: Default, loss=0.14078557, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:54.778 INFO: Stopping optimization after 462 epochs without improvement
+2026-11-28 02:20:55.220 INFO: Epoch 465: head: Default, loss=0.14078581, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:55.221 INFO: Stopping optimization after 463 epochs without improvement
+2026-11-28 02:20:55.665 INFO: Epoch 466: head: Default, loss=0.14078598, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:55.666 INFO: Stopping optimization after 464 epochs without improvement
+2026-11-28 02:20:56.099 INFO: Epoch 467: head: Default, loss=0.14078602, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:56.100 INFO: Stopping optimization after 465 epochs without improvement
+2026-11-28 02:20:56.527 INFO: Epoch 468: head: Default, loss=0.14078620, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:56.528 INFO: Stopping optimization after 466 epochs without improvement
+2026-11-28 02:20:56.952 INFO: Epoch 469: head: Default, loss=0.14078611, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:56.953 INFO: Stopping optimization after 467 epochs without improvement
+2026-11-28 02:20:57.388 INFO: Epoch 470: head: Default, loss=0.14078610, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:57.389 INFO: Stopping optimization after 468 epochs without improvement
+2026-11-28 02:20:57.827 INFO: Epoch 471: head: Default, loss=0.14078651, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:57.827 INFO: Stopping optimization after 469 epochs without improvement
+2026-11-28 02:20:58.272 INFO: Epoch 472: head: Default, loss=0.14078659, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:58.273 INFO: Stopping optimization after 470 epochs without improvement
+2026-11-28 02:20:58.708 INFO: Epoch 473: head: Default, loss=0.14078668, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:58.709 INFO: Stopping optimization after 471 epochs without improvement
+2026-11-28 02:20:59.144 INFO: Epoch 474: head: Default, loss=0.14078686, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:59.145 INFO: Stopping optimization after 472 epochs without improvement
+2026-11-28 02:20:59.574 INFO: Epoch 475: head: Default, loss=0.14078723, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:20:59.575 INFO: Stopping optimization after 473 epochs without improvement
+2026-11-28 02:21:00.010 INFO: Epoch 476: head: Default, loss=0.14078717, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:00.011 INFO: Stopping optimization after 474 epochs without improvement
+2026-11-28 02:21:00.447 INFO: Epoch 477: head: Default, loss=0.14078747, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:00.448 INFO: Stopping optimization after 475 epochs without improvement
+2026-11-28 02:21:00.902 INFO: Epoch 478: head: Default, loss=0.14078751, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:00.903 INFO: Stopping optimization after 476 epochs without improvement
+2026-11-28 02:21:01.333 INFO: Epoch 479: head: Default, loss=0.14078745, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:01.334 INFO: Stopping optimization after 477 epochs without improvement
+2026-11-28 02:21:01.776 INFO: Epoch 480: head: Default, loss=0.14078778, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:01.777 INFO: Stopping optimization after 478 epochs without improvement
+2026-11-28 02:21:02.215 INFO: Epoch 481: head: Default, loss=0.14078781, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:02.215 INFO: Stopping optimization after 479 epochs without improvement
+2026-11-28 02:21:02.662 INFO: Epoch 482: head: Default, loss=0.14078802, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:02.662 INFO: Stopping optimization after 480 epochs without improvement
+2026-11-28 02:21:03.104 INFO: Epoch 483: head: Default, loss=0.14078803, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:03.105 INFO: Stopping optimization after 481 epochs without improvement
+2026-11-28 02:21:03.543 INFO: Epoch 484: head: Default, loss=0.14078827, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:03.544 INFO: Stopping optimization after 482 epochs without improvement
+2026-11-28 02:21:03.977 INFO: Epoch 485: head: Default, loss=0.14078847, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:03.978 INFO: Stopping optimization after 483 epochs without improvement
+2026-11-28 02:21:04.407 INFO: Epoch 486: head: Default, loss=0.14078844, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:04.408 INFO: Stopping optimization after 484 epochs without improvement
+2026-11-28 02:21:04.843 INFO: Epoch 487: head: Default, loss=0.14078872, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:04.844 INFO: Stopping optimization after 485 epochs without improvement
+2026-11-28 02:21:05.279 INFO: Epoch 488: head: Default, loss=0.14078903, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:05.280 INFO: Stopping optimization after 486 epochs without improvement
+2026-11-28 02:21:05.722 INFO: Epoch 489: head: Default, loss=0.14078900, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:05.723 INFO: Stopping optimization after 487 epochs without improvement
+2026-11-28 02:21:06.159 INFO: Epoch 490: head: Default, loss=0.14078908, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:06.160 INFO: Stopping optimization after 488 epochs without improvement
+2026-11-28 02:21:06.609 INFO: Epoch 491: head: Default, loss=0.14078923, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:06.610 INFO: Stopping optimization after 489 epochs without improvement
+2026-11-28 02:21:07.043 INFO: Epoch 492: head: Default, loss=0.14078940, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:07.044 INFO: Stopping optimization after 490 epochs without improvement
+2026-11-28 02:21:07.473 INFO: Epoch 493: head: Default, loss=0.14078978, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:07.474 INFO: Stopping optimization after 491 epochs without improvement
+2026-11-28 02:21:07.907 INFO: Epoch 494: head: Default, loss=0.14078972, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:07.908 INFO: Stopping optimization after 492 epochs without improvement
+2026-11-28 02:21:08.349 INFO: Epoch 495: head: Default, loss=0.14079013, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:08.350 INFO: Stopping optimization after 493 epochs without improvement
+2026-11-28 02:21:08.786 INFO: Epoch 496: head: Default, loss=0.14079008, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:08.786 INFO: Stopping optimization after 494 epochs without improvement
+2026-11-28 02:21:09.236 INFO: Epoch 497: head: Default, loss=0.14079012, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:09.237 INFO: Stopping optimization after 495 epochs without improvement
+2026-11-28 02:21:09.667 INFO: Epoch 498: head: Default, loss=0.14079040, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:09.668 INFO: Stopping optimization after 496 epochs without improvement
+2026-11-28 02:21:10.108 INFO: Epoch 499: head: Default, loss=0.14079013, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:10.109 INFO: Stopping optimization after 497 epochs without improvement
+2026-11-28 02:21:10.546 INFO: Epoch 500: head: Default, loss=0.14079021, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:10.547 INFO: Stopping optimization after 498 epochs without improvement
+2026-11-28 02:21:10.991 INFO: Epoch 501: head: Default, loss=0.14079031, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:10.992 INFO: Stopping optimization after 499 epochs without improvement
+2026-11-28 02:21:11.435 INFO: Epoch 502: head: Default, loss=0.14079021, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:11.436 INFO: Stopping optimization after 500 epochs without improvement
+2026-11-28 02:21:11.880 INFO: Epoch 503: head: Default, loss=0.14079040, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:11.881 INFO: Stopping optimization after 501 epochs without improvement
+2026-11-28 02:21:12.310 INFO: Epoch 504: head: Default, loss=0.14079049, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:12.311 INFO: Stopping optimization after 502 epochs without improvement
+2026-11-28 02:21:12.744 INFO: Epoch 505: head: Default, loss=0.14079076, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:12.745 INFO: Stopping optimization after 503 epochs without improvement
+2026-11-28 02:21:13.186 INFO: Epoch 506: head: Default, loss=0.14079097, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:13.187 INFO: Stopping optimization after 504 epochs without improvement
+2026-11-28 02:21:13.623 INFO: Epoch 507: head: Default, loss=0.14079110, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:13.624 INFO: Stopping optimization after 505 epochs without improvement
+2026-11-28 02:21:14.066 INFO: Epoch 508: head: Default, loss=0.14079133, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:14.067 INFO: Stopping optimization after 506 epochs without improvement
+2026-11-28 02:21:14.515 INFO: Epoch 509: head: Default, loss=0.14079151, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:14.516 INFO: Stopping optimization after 507 epochs without improvement
+2026-11-28 02:21:14.950 INFO: Epoch 510: head: Default, loss=0.14079180, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:14.951 INFO: Stopping optimization after 508 epochs without improvement
+2026-11-28 02:21:15.387 INFO: Epoch 511: head: Default, loss=0.14079157, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:15.388 INFO: Stopping optimization after 509 epochs without improvement
+2026-11-28 02:21:15.827 INFO: Epoch 512: head: Default, loss=0.14079182, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:15.828 INFO: Stopping optimization after 510 epochs without improvement
+2026-11-28 02:21:16.256 INFO: Epoch 513: head: Default, loss=0.14079180, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:16.257 INFO: Stopping optimization after 511 epochs without improvement
+2026-11-28 02:21:16.693 INFO: Epoch 514: head: Default, loss=0.14079185, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:16.694 INFO: Stopping optimization after 512 epochs without improvement
+2026-11-28 02:21:17.127 INFO: Epoch 515: head: Default, loss=0.14079191, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:17.128 INFO: Stopping optimization after 513 epochs without improvement
+2026-11-28 02:21:17.577 INFO: Epoch 516: head: Default, loss=0.14079200, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:17.578 INFO: Stopping optimization after 514 epochs without improvement
+2026-11-28 02:21:18.019 INFO: Epoch 517: head: Default, loss=0.14079228, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:18.019 INFO: Stopping optimization after 515 epochs without improvement
+2026-11-28 02:21:18.453 INFO: Epoch 518: head: Default, loss=0.14079219, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:18.454 INFO: Stopping optimization after 516 epochs without improvement
+2026-11-28 02:21:18.887 INFO: Epoch 519: head: Default, loss=0.14079250, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:18.888 INFO: Stopping optimization after 517 epochs without improvement
+2026-11-28 02:21:19.336 INFO: Epoch 520: head: Default, loss=0.14079222, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:19.337 INFO: Stopping optimization after 518 epochs without improvement
+2026-11-28 02:21:19.762 INFO: Epoch 521: head: Default, loss=0.14079249, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:19.763 INFO: Stopping optimization after 519 epochs without improvement
+2026-11-28 02:21:20.192 INFO: Epoch 522: head: Default, loss=0.14079240, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:20.193 INFO: Stopping optimization after 520 epochs without improvement
+2026-11-28 02:21:20.641 INFO: Epoch 523: head: Default, loss=0.14079243, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:20.642 INFO: Stopping optimization after 521 epochs without improvement
+2026-11-28 02:21:21.077 INFO: Epoch 524: head: Default, loss=0.14079255, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:21.077 INFO: Stopping optimization after 522 epochs without improvement
+2026-11-28 02:21:21.514 INFO: Epoch 525: head: Default, loss=0.14079273, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:21.515 INFO: Stopping optimization after 523 epochs without improvement
+2026-11-28 02:21:21.948 INFO: Epoch 526: head: Default, loss=0.14079264, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:21.949 INFO: Stopping optimization after 524 epochs without improvement
+2026-11-28 02:21:22.385 INFO: Epoch 527: head: Default, loss=0.14079294, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:22.386 INFO: Stopping optimization after 525 epochs without improvement
+2026-11-28 02:21:22.818 INFO: Epoch 528: head: Default, loss=0.14079309, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:22.819 INFO: Stopping optimization after 526 epochs without improvement
+2026-11-28 02:21:23.255 INFO: Epoch 529: head: Default, loss=0.14079325, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:23.256 INFO: Stopping optimization after 527 epochs without improvement
+2026-11-28 02:21:23.691 INFO: Epoch 530: head: Default, loss=0.14079323, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:23.692 INFO: Stopping optimization after 528 epochs without improvement
+2026-11-28 02:21:24.129 INFO: Epoch 531: head: Default, loss=0.14079314, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:24.130 INFO: Stopping optimization after 529 epochs without improvement
+2026-11-28 02:21:24.575 INFO: Epoch 532: head: Default, loss=0.14079355, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:24.576 INFO: Stopping optimization after 530 epochs without improvement
+2026-11-28 02:21:25.006 INFO: Epoch 533: head: Default, loss=0.14079355, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:25.007 INFO: Stopping optimization after 531 epochs without improvement
+2026-11-28 02:21:25.447 INFO: Epoch 534: head: Default, loss=0.14079359, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:25.448 INFO: Stopping optimization after 532 epochs without improvement
+2026-11-28 02:21:25.880 INFO: Epoch 535: head: Default, loss=0.14079364, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:25.881 INFO: Stopping optimization after 533 epochs without improvement
+2026-11-28 02:21:26.322 INFO: Epoch 536: head: Default, loss=0.14079376, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:26.323 INFO: Stopping optimization after 534 epochs without improvement
+2026-11-28 02:21:26.765 INFO: Epoch 537: head: Default, loss=0.14079401, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:26.766 INFO: Stopping optimization after 535 epochs without improvement
+2026-11-28 02:21:27.194 INFO: Epoch 538: head: Default, loss=0.14079392, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:27.195 INFO: Stopping optimization after 536 epochs without improvement
+2026-11-28 02:21:27.637 INFO: Epoch 539: head: Default, loss=0.14079402, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:27.637 INFO: Stopping optimization after 537 epochs without improvement
+2026-11-28 02:21:28.064 INFO: Epoch 540: head: Default, loss=0.14079396, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:28.065 INFO: Stopping optimization after 538 epochs without improvement
+2026-11-28 02:21:28.500 INFO: Epoch 541: head: Default, loss=0.14079413, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:28.501 INFO: Stopping optimization after 539 epochs without improvement
+2026-11-28 02:21:28.940 INFO: Epoch 542: head: Default, loss=0.14079399, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:28.941 INFO: Stopping optimization after 540 epochs without improvement
+2026-11-28 02:21:29.383 INFO: Epoch 543: head: Default, loss=0.14079408, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:29.384 INFO: Stopping optimization after 541 epochs without improvement
+2026-11-28 02:21:29.817 INFO: Epoch 544: head: Default, loss=0.14079405, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:29.817 INFO: Stopping optimization after 542 epochs without improvement
+2026-11-28 02:21:30.255 INFO: Epoch 545: head: Default, loss=0.14079431, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:30.256 INFO: Stopping optimization after 543 epochs without improvement
+2026-11-28 02:21:30.700 INFO: Epoch 546: head: Default, loss=0.14079437, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:30.701 INFO: Stopping optimization after 544 epochs without improvement
+2026-11-28 02:21:31.132 INFO: Epoch 547: head: Default, loss=0.14079441, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:31.134 INFO: Stopping optimization after 545 epochs without improvement
+2026-11-28 02:21:31.572 INFO: Epoch 548: head: Default, loss=0.14079441, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:31.573 INFO: Stopping optimization after 546 epochs without improvement
+2026-11-28 02:21:32.001 INFO: Epoch 549: head: Default, loss=0.14079458, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:32.002 INFO: Stopping optimization after 547 epochs without improvement
+2026-11-28 02:21:32.451 INFO: Epoch 550: head: Default, loss=0.14079455, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:32.451 INFO: Stopping optimization after 548 epochs without improvement
+2026-11-28 02:21:32.891 INFO: Epoch 551: head: Default, loss=0.14079484, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:32.891 INFO: Stopping optimization after 549 epochs without improvement
+2026-11-28 02:21:33.318 INFO: Epoch 552: head: Default, loss=0.14079474, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:33.319 INFO: Stopping optimization after 550 epochs without improvement
+2026-11-28 02:21:33.760 INFO: Epoch 553: head: Default, loss=0.14079489, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:33.761 INFO: Stopping optimization after 551 epochs without improvement
+2026-11-28 02:21:34.214 INFO: Epoch 554: head: Default, loss=0.14079493, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:34.215 INFO: Stopping optimization after 552 epochs without improvement
+2026-11-28 02:21:34.663 INFO: Epoch 555: head: Default, loss=0.14079513, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:34.663 INFO: Stopping optimization after 553 epochs without improvement
+2026-11-28 02:21:35.120 INFO: Epoch 556: head: Default, loss=0.14079508, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:35.121 INFO: Stopping optimization after 554 epochs without improvement
+2026-11-28 02:21:35.572 INFO: Epoch 557: head: Default, loss=0.14079505, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:35.573 INFO: Stopping optimization after 555 epochs without improvement
+2026-11-28 02:21:36.012 INFO: Epoch 558: head: Default, loss=0.14079532, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:36.013 INFO: Stopping optimization after 556 epochs without improvement
+2026-11-28 02:21:36.456 INFO: Epoch 559: head: Default, loss=0.14079569, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:36.457 INFO: Stopping optimization after 557 epochs without improvement
+2026-11-28 02:21:36.897 INFO: Epoch 560: head: Default, loss=0.14079528, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:36.898 INFO: Stopping optimization after 558 epochs without improvement
+2026-11-28 02:21:37.344 INFO: Epoch 561: head: Default, loss=0.14079548, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:37.345 INFO: Stopping optimization after 559 epochs without improvement
+2026-11-28 02:21:37.799 INFO: Epoch 562: head: Default, loss=0.14079574, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:37.800 INFO: Stopping optimization after 560 epochs without improvement
+2026-11-28 02:21:38.249 INFO: Epoch 563: head: Default, loss=0.14079574, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:38.250 INFO: Stopping optimization after 561 epochs without improvement
+2026-11-28 02:21:38.688 INFO: Epoch 564: head: Default, loss=0.14079586, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:38.688 INFO: Stopping optimization after 562 epochs without improvement
+2026-11-28 02:21:39.141 INFO: Epoch 565: head: Default, loss=0.14079586, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:39.142 INFO: Stopping optimization after 563 epochs without improvement
+2026-11-28 02:21:39.586 INFO: Epoch 566: head: Default, loss=0.14079593, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:39.587 INFO: Stopping optimization after 564 epochs without improvement
+2026-11-28 02:21:40.008 INFO: Epoch 567: head: Default, loss=0.14079602, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:40.009 INFO: Stopping optimization after 565 epochs without improvement
+2026-11-28 02:21:40.445 INFO: Epoch 568: head: Default, loss=0.14079598, RMSE_E_per_atom=   47.06 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:40.446 INFO: Stopping optimization after 566 epochs without improvement
+2026-11-28 02:21:40.876 INFO: Epoch 569: head: Default, loss=0.14079590, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:40.877 INFO: Stopping optimization after 567 epochs without improvement
+2026-11-28 02:21:41.317 INFO: Epoch 570: head: Default, loss=0.14079601, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:41.318 INFO: Stopping optimization after 568 epochs without improvement
+2026-11-28 02:21:41.745 INFO: Epoch 571: head: Default, loss=0.14079601, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:41.746 INFO: Stopping optimization after 569 epochs without improvement
+2026-11-28 02:21:42.181 INFO: Epoch 572: head: Default, loss=0.14079599, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:42.182 INFO: Stopping optimization after 570 epochs without improvement
+2026-11-28 02:21:42.608 INFO: Epoch 573: head: Default, loss=0.14079612, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:42.609 INFO: Stopping optimization after 571 epochs without improvement
+2026-11-28 02:21:43.050 INFO: Epoch 574: head: Default, loss=0.14079598, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:43.051 INFO: Stopping optimization after 572 epochs without improvement
+2026-11-28 02:21:43.476 INFO: Epoch 575: head: Default, loss=0.14079612, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:43.476 INFO: Stopping optimization after 573 epochs without improvement
+2026-11-28 02:21:43.905 INFO: Epoch 576: head: Default, loss=0.14079644, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:43.906 INFO: Stopping optimization after 574 epochs without improvement
+2026-11-28 02:21:44.342 INFO: Epoch 577: head: Default, loss=0.14079626, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:44.342 INFO: Stopping optimization after 575 epochs without improvement
+2026-11-28 02:21:44.773 INFO: Epoch 578: head: Default, loss=0.14079651, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:44.774 INFO: Stopping optimization after 576 epochs without improvement
+2026-11-28 02:21:45.212 INFO: Epoch 579: head: Default, loss=0.14079651, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:45.212 INFO: Stopping optimization after 577 epochs without improvement
+2026-11-28 02:21:45.636 INFO: Epoch 580: head: Default, loss=0.14079636, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:45.637 INFO: Stopping optimization after 578 epochs without improvement
+2026-11-28 02:21:46.070 INFO: Epoch 581: head: Default, loss=0.14079651, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:46.071 INFO: Stopping optimization after 579 epochs without improvement
+2026-11-28 02:21:46.510 INFO: Epoch 582: head: Default, loss=0.14079669, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:46.511 INFO: Stopping optimization after 580 epochs without improvement
+2026-11-28 02:21:46.941 INFO: Epoch 583: head: Default, loss=0.14079674, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:46.942 INFO: Stopping optimization after 581 epochs without improvement
+2026-11-28 02:21:47.370 INFO: Epoch 584: head: Default, loss=0.14079653, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:47.371 INFO: Stopping optimization after 582 epochs without improvement
+2026-11-28 02:21:47.799 INFO: Epoch 585: head: Default, loss=0.14079660, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:47.800 INFO: Stopping optimization after 583 epochs without improvement
+2026-11-28 02:21:48.247 INFO: Epoch 586: head: Default, loss=0.14079675, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:48.247 INFO: Stopping optimization after 584 epochs without improvement
+2026-11-28 02:21:48.677 INFO: Epoch 587: head: Default, loss=0.14079663, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:48.678 INFO: Stopping optimization after 585 epochs without improvement
+2026-11-28 02:21:49.138 INFO: Epoch 588: head: Default, loss=0.14079686, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:49.139 INFO: Stopping optimization after 586 epochs without improvement
+2026-11-28 02:21:49.585 INFO: Epoch 589: head: Default, loss=0.14079684, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:49.586 INFO: Stopping optimization after 587 epochs without improvement
+2026-11-28 02:21:50.030 INFO: Epoch 590: head: Default, loss=0.14079694, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:50.031 INFO: Stopping optimization after 588 epochs without improvement
+2026-11-28 02:21:50.478 INFO: Epoch 591: head: Default, loss=0.14079687, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:50.480 INFO: Stopping optimization after 589 epochs without improvement
+2026-11-28 02:21:50.928 INFO: Epoch 592: head: Default, loss=0.14079696, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:50.929 INFO: Stopping optimization after 590 epochs without improvement
+2026-11-28 02:21:51.365 INFO: Epoch 593: head: Default, loss=0.14079706, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:51.365 INFO: Stopping optimization after 591 epochs without improvement
+2026-11-28 02:21:51.808 INFO: Epoch 594: head: Default, loss=0.14079708, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:51.809 INFO: Stopping optimization after 592 epochs without improvement
+2026-11-28 02:21:52.250 INFO: Epoch 595: head: Default, loss=0.14079690, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:52.250 INFO: Stopping optimization after 593 epochs without improvement
+2026-11-28 02:21:52.686 INFO: Epoch 596: head: Default, loss=0.14079718, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:52.687 INFO: Stopping optimization after 594 epochs without improvement
+2026-11-28 02:21:53.154 INFO: Epoch 597: head: Default, loss=0.14079696, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:53.155 INFO: Stopping optimization after 595 epochs without improvement
+2026-11-28 02:21:53.596 INFO: Epoch 598: head: Default, loss=0.14079712, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:53.596 INFO: Stopping optimization after 596 epochs without improvement
+2026-11-28 02:21:54.061 INFO: Epoch 599: head: Default, loss=0.14079726, RMSE_E_per_atom=   47.05 meV, RMSE_F=   79.40 meV / A
+2026-11-28 02:21:54.062 INFO: Stopping optimization after 597 epochs without improvement
+2026-11-28 02:21:54.063 INFO: Training complete
+2026-11-28 02:21:54.063 INFO: 
+2026-11-28 02:21:54.064 INFO: ===========RESULTS===========
+2026-11-28 02:21:54.065 INFO: Loading checkpoint: /scratch/USER/mae551/results/finetune/frozen5/n25/seed2/checkpoints/frozen5_n25_s2_run-2_epoch-2.pt
+2026-11-28 02:21:54.146 INFO: Loaded Stage one model from epoch 2 for evaluation
+2026-11-28 02:21:54.146 INFO: Saving model to /scratch/USER/mae551/results/finetune/frozen5/n25/seed2/checkpoints/frozen5_n25_s2_run-2.model
+2026-11-28 02:21:54.438 WARNING: MACE v1.0 removes the _compiled.model / _stagetwo_compiled.model side artifacts: a deliberate, recorded removal: v1 checkpoints are neutral-format only and deployment artifacts come solely from the v1 export command. See the MACE v1.0 migration guide.
+2026-11-28 02:21:54.438 INFO: Compiling model, saving metadata to /scratch/USER/mae551/results/finetune/frozen5/n25/seed2/frozen5_n25_s2_compiled.model
+2026-11-28 02:21:55.223 INFO: Computing metrics for training, validation, and test sets
+2026-11-28 02:21:55.224 INFO: Skipping evaluation for heads: ['pt_head']
+2026-11-28 02:21:55.225 INFO: Evaluating train_Default ...
+2026-11-28 02:21:55.462 INFO: Evaluating valid_Default ...
+2026-11-28 02:21:55.606 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |           39.7      |         42.2     |        106.77     |
+| valid_Default |           51.8      |         78.1     |         14.14     |
++---------------+---------------------+------------------+-------------------+
+2026-11-28 02:21:58.620 INFO: Done

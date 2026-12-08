@@ -1,0 +1,103 @@
+eval on sg002 NVIDIA A100-SXM4-80GB
+zeroshot done
+frozen5_n100_s0 done
+frozen5_n100_s1 done
+frozen5_n100_s2 done
+frozen5_n1600_s0 done
+frozen5_n1600_s1 done
+frozen5_n1600_s2 done
+frozen5_n200_s0 done
+frozen5_n200_s1 done
+frozen5_n200_s2 done
+frozen5_n25_s0 done
+frozen5_n25_s1 done
+frozen5_n25_s2 done
+frozen5_n3632_s0 done
+frozen5_n3632_s1 done
+frozen5_n3632_s2 done
+frozen5_n400_s0 done
+frozen5_n400_s1 done
+frozen5_n400_s2 done
+frozen5_n50_s0 done
+frozen5_n50_s1 done
+frozen5_n50_s2 done
+frozen5_n800_s0 done
+frozen5_n800_s1 done
+frozen5_n800_s2 done
+full_n100_s0 done
+full_n100_s1 done
+full_n100_s2 done
+full_n1600_s0 done
+full_n1600_s1 done
+full_n1600_s2 done
+full_n200_s0 done
+full_n200_s1 done
+full_n200_s2 done
+full_n25_s0 done
+full_n25_s1 done
+full_n25_s2 done
+full_n3632_s0 done
+full_n3632_s1 done
+full_n3632_s2 done
+full_n400_s0 done
+full_n400_s1 done
+full_n400_s2 done
+full_n50_s0 done
+full_n50_s1 done
+full_n50_s2 done
+full_n800_s0 done
+full_n800_s1 done
+full_n800_s2 done
+replay_n200_s0 done
+replay_n3632_s0 done
+zeroshot F MAE 26.0 meV/A  rel 0.086  Ecen 0.93 meV/atom
+frozen5_n100_s0 F MAE 25.6 meV/A  rel 0.089  Ecen 0.58 meV/atom
+frozen5_n100_s1 F MAE 29.8 meV/A  rel 0.104  Ecen 0.71 meV/atom
+frozen5_n100_s2 F MAE 26.1 meV/A  rel 0.087  Ecen 0.89 meV/atom
+frozen5_n1600_s0 F MAE 23.7 meV/A  rel 0.080  Ecen 0.79 meV/atom
+frozen5_n1600_s1 F MAE 23.7 meV/A  rel 0.079  Ecen 0.85 meV/atom
+frozen5_n1600_s2 F MAE 24.0 meV/A  rel 0.081  Ecen 0.87 meV/atom
+frozen5_n200_s0 F MAE 26.5 meV/A  rel 0.092  Ecen 0.64 meV/atom
+frozen5_n200_s1 F MAE 27.3 meV/A  rel 0.095  Ecen 0.69 meV/atom
+frozen5_n200_s2 F MAE 26.6 meV/A  rel 0.092  Ecen 0.72 meV/atom
+frozen5_n25_s0 F MAE 26.1 meV/A  rel 0.086  Ecen 0.93 meV/atom
+frozen5_n25_s1 F MAE 27.1 meV/A  rel 0.093  Ecen 0.75 meV/atom
+frozen5_n25_s2 F MAE 26.2 meV/A  rel 0.086  Ecen 0.95 meV/atom
+frozen5_n3632_s0 F MAE 24.2 meV/A  rel 0.082  Ecen 0.79 meV/atom
+frozen5_n3632_s1 F MAE 24.7 meV/A  rel 0.084  Ecen 0.79 meV/atom
+frozen5_n3632_s2 F MAE 24.7 meV/A  rel 0.084  Ecen 0.80 meV/atom
+frozen5_n400_s0 F MAE 24.5 meV/A  rel 0.084  Ecen 0.64 meV/atom
+frozen5_n400_s1 F MAE 24.6 meV/A  rel 0.083  Ecen 0.81 meV/atom
+frozen5_n400_s2 F MAE 24.8 meV/A  rel 0.084  Ecen 0.80 meV/atom
+frozen5_n50_s0 F MAE 25.8 meV/A  rel 0.086  Ecen 0.87 meV/atom
+frozen5_n50_s1 F MAE 31.9 meV/A  rel 0.110  Ecen 0.98 meV/atom
+frozen5_n50_s2 F MAE 24.9 meV/A  rel 0.083  Ecen 0.88 meV/atom
+frozen5_n800_s0 F MAE 24.1 meV/A  rel 0.081  Ecen 0.77 meV/atom
+frozen5_n800_s1 F MAE 24.6 meV/A  rel 0.083  Ecen 0.81 meV/atom
+frozen5_n800_s2 F MAE 24.2 meV/A  rel 0.081  Ecen 0.80 meV/atom
+full_n100_s0 F MAE 26.2 meV/A  rel 0.090  Ecen 0.58 meV/atom
+full_n100_s1 F MAE 29.3 meV/A  rel 0.102  Ecen 0.63 meV/atom
+full_n100_s2 F MAE 24.0 meV/A  rel 0.081  Ecen 0.66 meV/atom
+full_n1600_s0 F MAE 20.3 meV/A  rel 0.069  Ecen 0.48 meV/atom
+full_n1600_s1 F MAE 20.9 meV/A  rel 0.071  Ecen 0.54 meV/atom
+full_n1600_s2 F MAE 20.6 meV/A  rel 0.070  Ecen 0.56 meV/atom
+full_n200_s0 F MAE 27.4 meV/A  rel 0.095  Ecen 0.58 meV/atom
+full_n200_s1 F MAE 26.0 meV/A  rel 0.090  Ecen 0.58 meV/atom
+full_n200_s2 F MAE 24.7 meV/A  rel 0.085  Ecen 0.55 meV/atom
+full_n25_s0 F MAE 25.7 meV/A  rel 0.085  Ecen 0.87 meV/atom
+full_n25_s1 F MAE 26.7 meV/A  rel 0.091  Ecen 0.76 meV/atom
+full_n25_s2 F MAE 26.5 meV/A  rel 0.088  Ecen 1.01 meV/atom
+full_n3632_s0 F MAE 19.8 meV/A  rel 0.068  Ecen 0.46 meV/atom
+full_n3632_s1 F MAE 19.8 meV/A  rel 0.068  Ecen 0.49 meV/atom
+full_n3632_s2 F MAE 20.3 meV/A  rel 0.070  Ecen 0.50 meV/atom
+full_n400_s0 F MAE 23.6 meV/A  rel 0.081  Ecen 0.51 meV/atom
+full_n400_s1 F MAE 22.2 meV/A  rel 0.076  Ecen 0.55 meV/atom
+full_n400_s2 F MAE 22.8 meV/A  rel 0.078  Ecen 0.56 meV/atom
+full_n50_s0 F MAE 25.1 meV/A  rel 0.083  Ecen 0.82 meV/atom
+full_n50_s1 F MAE 31.1 meV/A  rel 0.108  Ecen 0.78 meV/atom
+full_n50_s2 F MAE 25.0 meV/A  rel 0.083  Ecen 0.91 meV/atom
+full_n800_s0 F MAE 21.9 meV/A  rel 0.075  Ecen 0.52 meV/atom
+full_n800_s1 F MAE 21.6 meV/A  rel 0.074  Ecen 0.52 meV/atom
+full_n800_s2 F MAE 21.6 meV/A  rel 0.074  Ecen 0.52 meV/atom
+replay_n200_s0 F MAE 28.4 meV/A  rel 0.097  Ecen 0.63 meV/atom
+replay_n3632_s0 F MAE 20.1 meV/A  rel 0.068  Ecen 0.61 meV/atom

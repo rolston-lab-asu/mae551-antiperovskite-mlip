@@ -1,0 +1,34 @@
+{
+ "n_atoms": 40,
+ "L": 9.07909839,
+ "steps": {
+  "nvt_eq": 2000,
+  "nvt_prod": 10000,
+  "nve": 5000
+ },
+ "stable": true,
+ "first_violation": null,
+ "T_prod_mean": 772.7120788409138,
+ "dmin_overall": 1.8863437548439959,
+ "fmax_overall": 3.8739737052922134,
+ "nve_drift_meV_atom_ps": 0.00010714384471333177,
+ "nve_std_meV_atom": 0.005827090931254134,
+ "nve_T_mean": 715.4248953875256,
+ "model": "/scratch/USER/mae551/results/finetune/full/n3632/seed1/full_n3632_s1.model",
+ "wall_min": 11.347771012783051,
+ "rdf_L1": {
+  "Na-O": 0.762502393025534,
+  "Na-Cl": 0.5192108418005116,
+  "Na-Na": 0.5518572117026913
+ },
+ "rdf_first_peak_A": {
+  "Na-O": 2.2750000000000004,
+  "Na-Cl": 2.9250000000000003,
+  "Na-Na": 3.225
+ },
+ "rdf_first_peak_A_aimd": {
+  "Na-O": 2.2750000000000004,
+  "Na-Cl": 3.0250000000000004,
+  "Na-Na": 3.225
+ }
+}

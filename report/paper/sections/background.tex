@@ -1,0 +1,48 @@
+\section{Background and related work}
+
+\paragraph{Equivariant MLIPs and MACE.}
+Neural-network and Gaussian-process MLIPs write the total energy as a sum of local atomic energies, each
+predicted from the atom's neighbourhood within a cutoff \citep{behler2007generalized,bartok2010gaussian}. Equivariant message-passing
+networks such as NequIP carry directional features between atoms and learn from fewer data than invariant
+models \citep{batzner2022nequip}. MACE adds high-body-order messages (Section~\ref{sec:methods}); it was
+first benchmarked on small organic molecules \citep{batatia2022mace} and later on a Materials Project
+dataset \citep{kovacs2023evaluation}.
+
+\paragraph{Universal potentials and their systematic errors.}
+MACE-MP-0 \citep{batatia2025foundation} is trained on MPtrj, about 1.58 million structures from Materials
+Project relaxations \citep{deng2023chgnet}. Such models are usually ranked on broad stability
+benchmarks \citep{riebesell2025framework}; newer ones such as GRACE and MACE-OMAT-0 add the OMat24 dataset of rattled and
+high-temperature AIMD structures \citep{lysogorskiy2025grace,barrosoluque2024omat24}. Their zero-shot errors are partly systematic.
+\citet{deng2025systematic} found that M3GNet, CHGNet and an earlier MACE-MP-0 release underpredict forces
+for more than 90\% of 1{,}000 tested compounds, a PES softening they attribute to near-equilibrium training
+data. Surface energies are also mostly underestimated \citep{focassio2025performance}, and softening has
+been reported for Li solid electrolytes \citep{kim2025forgetting}. For our base model, MACE-MP-0b3-medium,
+\citet{mohandas2026steels} found underpredicted energies and an energy offset on an Fe dataset.
+
+\paragraph{Fine-tuning strategies.}
+Full fine-tuning continues training all weights \citep{kaur2025dataefficient}; layer freezing trains
+fewer, to avoid overfitting a small dataset \citep{smith2019approaching}. \citet{radova2025finetuning} defined freeze levels for MACE-MP; our frozen setting matches their f5
+(products and readouts trainable). On H$_2$/Cu their
+accuracy peaked at f4, with full training similar and f5 lower. In \citet{kim2025forgetting}, freezing all but
+the output block of SevenNet-0 learned the target poorly. Naive fine-tuning risks catastrophic forgetting
+\citep{kirkpatrick2017overcoming,batatia2025foundation}; the MACE-MP-0 authors recommend multihead replay,
+which keeps pretraining data in the loss with a separate readout head
+\citep{batatia2025foundation,liu2025finetuning}. \citet{mohandas2026steels} fine-tuned our base model on
+10{,}400 pure-Fe structures and measured forgetting as error on an MPtrj subset: freezing the first four
+layers did not reduce it, and replay reduced it only partly. We evaluate replay only on our own test sets
+and do not evaluate on MPtrj, so we cannot speak to forgetting in that sense.
+
+\paragraph{Compositional out-of-distribution evaluation.}
+Random splits overstate performance on clustered materials data; leave-one-cluster-out cross-validation
+(LOCO CV) instead holds out k-means clusters \citep{meredig2018can,omee2024structure}. Many heuristic leave-one-group-out tests are
+still interpolation in representation space, and extra data help little outside it \citep{li2025probing}. Our single, hand-chosen held-out set is in the spirit of LOCO CV, not an
+instance of it. Because the reference compounds stay in training, it is out-of-distribution by composition; we have
+not shown that it lies outside the model's representation.
+
+\paragraph{Machine learning for antiperovskites.}
+The closest prior work is \citet{binfaheem2026volcano}, who trained a MACE potential (no pretrained model is mentioned) on
+their own 28{,}637 DFT structures of \ce{Li3OCl_{1-x}Br_{x}}, tested it on a random split (root-mean-square error, RMSE, 1.43\,meV/atom and
+28.48\,meV/\AA{}), and left the reference phases (Li, LiCl, LiBr, \ce{Li2O}) outside the training set. \citet{guan2024datadriven} fitted a moment tensor potential to 3{,}000 frames of
+\ce{Na3ClSO4}. We instead fine-tune a foundation model across Li, Na and K compounds with halide,
+chalcogenide and cluster anions, test on held-out compositions, and evaluate decomposition reaction
+energies.

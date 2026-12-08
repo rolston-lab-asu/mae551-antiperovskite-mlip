@@ -1,0 +1,529 @@
+{
+ "budgets": [
+  200,
+  1600
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "folds": {
+  "F1": {
+   "pool": 4661,
+   "seen_test": 1390,
+   "heldout": 25,
+   "heldout_matched": 11,
+   "gap_dropped": 649,
+   "heldout_force_frames_all": 0,
+   "matched_force_frames": 0,
+   "n_reactions_in_family": 4,
+   "regression_got": [
+    4661,
+    0,
+    4
+   ],
+   "regression_expected": [
+    4661,
+    0,
+    4
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 67,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  },
+  "F5": {
+   "pool": 4665,
+   "seen_test": 1398,
+   "heldout": 13,
+   "heldout_matched": 3,
+   "gap_dropped": 649,
+   "heldout_force_frames_all": 0,
+   "matched_force_frames": 0,
+   "n_reactions_in_family": 3,
+   "regression_got": [
+    4665,
+    0,
+    3
+   ],
+   "regression_expected": [
+    4665,
+    0,
+    3
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  },
+  "F7": {
+   "pool": 4255,
+   "seen_test": 1278,
+   "heldout": 603,
+   "heldout_matched": 123,
+   "gap_dropped": 589,
+   "heldout_force_frames_all": 603,
+   "matched_force_frames": 123,
+   "n_reactions_in_family": 0,
+   "regression_got": [
+    4255,
+    123,
+    0
+   ],
+   "regression_expected": [
+    4255,
+    123,
+    0
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  },
+  "F8": {
+   "pool": 4183,
+   "seen_test": 1255,
+   "heldout": 711,
+   "heldout_matched": 146,
+   "gap_dropped": 576,
+   "heldout_force_frames_all": 711,
+   "matched_force_frames": 146,
+   "n_reactions_in_family": 3,
+   "regression_got": [
+    4183,
+    146,
+    3
+   ],
+   "regression_expected": [
+    4183,
+    146,
+    3
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  },
+  "F9": {
+   "pool": 1833,
+   "seen_test": 558,
+   "heldout": 4094,
+   "heldout_matched": 843,
+   "gap_dropped": 240,
+   "heldout_force_frames_all": 4086,
+   "matched_force_frames": 841,
+   "n_reactions_in_family": 17,
+   "regression_got": [
+    1833,
+    841,
+    17
+   ],
+   "regression_expected": [
+    1833,
+    841,
+    17
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 54,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  },
+  "F10": {
+   "pool": 4086,
+   "seen_test": 1226,
+   "heldout": 847,
+   "heldout_matched": 175,
+   "gap_dropped": 566,
+   "heldout_force_frames_all": 847,
+   "matched_force_frames": 175,
+   "n_reactions_in_family": 3,
+   "regression_got": [
+    4086,
+    175,
+    3
+   ],
+   "regression_expected": [
+    4086,
+    175,
+    3
+   ],
+   "subsets": {
+    "seed0_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed0_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed1_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n200": {
+     "train": 180,
+     "valid": 20,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    },
+    "seed2_n1600": {
+     "train": 1440,
+     "valid": 160,
+     "n_compositions": 68,
+     "refs_in_train": 26,
+     "refs_in_pool": 26
+    }
+   },
+   "checks": {
+    "c2_family_absent_from_train_valid": true,
+    "c3_other_heldout_enter_pool": true,
+    "c4_reaction_statics_not_in_pool": true,
+    "c5_no_aimd": true,
+    "c12_no_duplicate_ids": true,
+    "c8_budgets_available": true,
+    "regression_vs_audit": true,
+    "seed0_n200_disjoint_and_from_pool": true,
+    "seed0_n200_nested": true,
+    "seed0_n1600_disjoint_and_from_pool": true,
+    "seed0_n1600_nested": true,
+    "seed1_n200_disjoint_and_from_pool": true,
+    "seed1_n200_nested": true,
+    "seed1_n1600_disjoint_and_from_pool": true,
+    "seed1_n1600_nested": true,
+    "seed2_n200_disjoint_and_from_pool": true,
+    "seed2_n200_nested": true,
+    "seed2_n1600_disjoint_and_from_pool": true,
+    "seed2_n1600_nested": true
+   }
+  }
+ },
+ "sha256_all_xyz": "a37649cd5f7a8b4f655e0487575b3323105ff47c5ced29b863565cbc394add4e",
+ "global_checks": {
+  "c1_six_predetermined_families": true,
+  "c6_all_71_accounted": true,
+  "c7_family_ref_mappings_exclusive": true
+ }
+}

@@ -1,0 +1,16 @@
+\begin{abstract}
+Foundation interatomic potentials can be fine-tuned with little data, but per-frame test errors may not show
+whether a fine-tuned model still gets stability right. We fine-tune MACE-MP-0b3-medium on 25 to 3{,}632 DFT
+frames of antiperovskite solid electrolytes (all weights, or only the product and readout blocks; three
+seeds) and test on 56 seen and 15 held-out compositions. Seen-composition force errors fall from 49.5 to
+5.4~meV/\AA. Yet every plain fine-tuned model predicts \ce{Li3OCl} (from 200 frames) and \ce{Li3OBr} (from 400)
+stable against decomposition into \ce{Li2O} + LiX, the opposite of DFT: fine-tuning removes an error
+cancellation that the pretrained model relied on. Multihead replay of 1{,}000 pretraining structures
+restores all 12 held-out reaction signs in all three seeds at both budgets (0 of 36 wrong at each, against 5 and 6
+for plain fine-tuning); a single-head control with the same loss and step count does not (4 and 6). On held-out compositions the force error falls only from 85.1 to 68.8~meV/\AA{}, worse than predicting
+zero force (30.8). Without any fine-tuning, GRACE-3L gets all 42 reaction signs right (held-out MAE 4.7
+against 36 for fine-tuned MACE), while MACE-OMAT-0 and GRACE-2L are good on reactions but no better than zero
+force on held-out forces. Pretrained potentials should be scored on a small DFT reaction test before
+fine-tuning, and reaction signs and a zero-force baseline checked before any potential is used for stability
+screening.
+\end{abstract}

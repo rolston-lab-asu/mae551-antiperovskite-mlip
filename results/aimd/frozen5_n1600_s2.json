@@ -1,0 +1,8 @@
+{
+ "model": "/scratch/USER/mae551/results/finetune/frozen5/n1600/seed2/frozen5_n1600_s2.model",
+ "n_frames": 1050,
+ "force_mae": 0.02402758219047619,
+ "force_rmse": 0.030258490380393847,
+ "force_rel": 0.0805640235934088,
+ "energy_mae_centered": 0.8669533684845337
+}

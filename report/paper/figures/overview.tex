@@ -1,0 +1,41 @@
+% Study overview (Fig. 1). Needs \usepackage{tikz} with libraries positioning, arrows.meta, fit; mhchem.
+% Numbers come from data/split_def/summary.json and memory/DECISIONS.md.
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=4pt]}, node distance=3mm and 4mm,
+  box/.style={draw=black!60, rounded corners=2pt, align=center, inner sep=3pt, fill=white},
+  seen/.style={box, draw=seenc, fill=seenc!8},
+  held/.style={box, draw=heldc, fill=heldc!8},
+  head/.style={font=\scriptsize\bfseries, align=center},
+  arr/.style={->, draw=black!60, line width=0.6pt}]
+
+% 1. data
+\node[box, text width=2.15cm] (dft) {\textbf{DFT data}\\[1pt] 208 VASP runs, PBE,\\ 520\,eV, one setting\\ \textbf{6{,}725 frames}\\ (relaxations + statics)};
+
+% 2. split
+\node[seen, text width=3.0cm, right=6mm of dft, yshift=6.5mm] (seen) {\textbf{56 seen compositions}\\[1pt]
+  \begin{tikzpicture}[x=2.6cm/100, y=1mm]
+    \fill[seenc!45] (0,0) rectangle (70,2.4); \fill[black!12] (70,0) rectangle (80,2.4); \fill[seenc] (80,0) rectangle (100,2.4);
+    \node[font=\tiny, above] at (35,2.2) {first 70\%: pool}; \node[font=\tiny, above] at (90,2.2) {last 20\%: test};
+  \end{tikzpicture}\\
+  each relaxation split in time;\\ middle 10\% dropped as a gap};
+\node[held, text width=3.0cm, below=2.5mm of seen] (held) {\textbf{15 held-out compositions}\\[1pt]
+  \ce{Li3OX}, \ce{K2OHX}, \ce{Na3SeX}, \ce{Na3TeX},\\ \ce{Na3O(SCN)}, \ce{Na3S(SCN)}, \ce{Na2OH(SCN)}};
+
+% 3. budgets + model
+\node[box, text width=2.25cm, right=6mm of seen, yshift=-6.5mm] (ft) {\textbf{Fine-tune MACE-MP-0b3}\\[1pt]
+  pool subsets: 25 $\to$ 3{,}632\\ frames (8 nested sizes)\\ $\times$ 3 seeds\\[2pt]
+  \textbf{full}: all weights\\ \textbf{frozen}: embedding +\\ interactions fixed};
+
+% 4. evaluation
+\node[box, text width=2.35cm, right=5mm of ft] (eval) {\textbf{Evaluate} vs.\ zero-shot\\[2pt]
+  \textcolor{seenc}{seen} / \textcolor{heldc}{held-out} test\\ frames: $F$, $E$ MAE\\[2pt]
+  42 decomposition\\ reaction energies\\[2pt]
+  \ce{Na3OCl} AIMD ($\approx$460\,K)\\ forces (1{,}050 frames)};
+
+\draw[arr] (dft.east) -- ++(3mm,0) |- (seen.west);
+\draw[arr] (dft.east) -- ++(3mm,0) |- (held.west);
+\draw[arr] (seen.east) -- node[above, font=\tiny, sloped] {pool} (ft.west |- seen.east);
+\draw[arr] (ft.east) -- (eval.west);
+\draw[arr, draw=heldc, dashed] (held.south) -- ++(0,-2.5mm) -| node[pos=0.25, below, font=\tiny, text=heldc] {never in training; last-20\% frames + statics scored} (eval.south);
+\draw[arr, draw=seenc, dashed] (seen.north) -- ++(0,3mm) -| node[pos=0.25, above, font=\tiny, text=seenc] {last-20\% frames + statics: test} (eval.north);
+\end{tikzpicture}

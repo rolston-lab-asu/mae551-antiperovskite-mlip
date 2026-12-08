@@ -1,0 +1,8 @@
+{
+ "model": "C:\\Users\\USER\\Downloads\\Academics\\Coursework\\MAE551_Antiperovskite_MLIP\\results\\finetune\\full\\n100\\seed0\\full_n100_s0.model",
+ "n_frames": 1050,
+ "force_mae": 0.02618446567079365,
+ "force_rmse": 0.033809651210141484,
+ "force_rel": 0.0900190823645217,
+ "energy_mae_centered": 0.5751363466131447
+}

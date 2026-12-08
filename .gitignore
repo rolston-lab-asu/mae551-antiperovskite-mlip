@@ -1,0 +1,28 @@
+.venv/
+data/frames.jsonl
+data/splits/
+results/**/checkpoints/
+*.model
+__pycache__/
+results/**/finetune/**/logs/
+results/**/finetune/**/results/
+results/**/grid_*.log
+results/**/_interrupted/
+
+# copyrighted paper PDFs: keep out of GitHub
+report/literature/pdfs/
+
+# agent working files and simulated reviews: keep out of the instructor-facing repo
+memory/
+report/reviews/
+results/INVALID_2769409_noreplay/
+NOTES.md
+report/RUBRIC.md
+
+# regenerable Sol prediction files (scripts/predict_foundation_frames.py, force_rescale.py)
+results/foundation_frames/*/
+results/force_rescale/*.xyz
+
+# DFT-containing local analysis outputs (never commit)
+results/figures/report/*_LOCAL.csv
+results/zeroshot_pool/

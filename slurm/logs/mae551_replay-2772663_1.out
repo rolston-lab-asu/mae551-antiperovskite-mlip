@@ -1,0 +1,4 @@
+task 1: replay n3632 seed0 on sg024 NVIDIA A100-SXM4-80GB
+lrwxr-x--- 1 USER grp_qhong7 48 Nov 30 14:22 /home/USER/.cache/mace/mp_traj_combinedxyz -> /scratch/USER/mace_cache/mp_traj_combinedxyz
+replay_n3632_s0 22.3 min id_test   n= 1094 (F on 1053)  F_MAE=   4.6 meV/A  F_rel=0.283  E_raw=   5.9  E_centered=   5.2 meV/atom
+ood_test  n= 1493 (F on 1450)  F_MAE= 200.0 meV/A  F_rel=0.776  E_raw=  72.8  E_centered=  48.3 meV/atom

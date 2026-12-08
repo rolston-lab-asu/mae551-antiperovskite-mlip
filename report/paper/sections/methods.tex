@@ -1,0 +1,216 @@
+\section{Methods}
+\label{sec:methods}
+
+\begin{figure}[t]
+  \centering
+  \input{figures/overview}
+  \caption{Study design. DFT frames are split by composition into 56 seen and 15 held-out compositions.
+  In each seen relaxation the first 70\% of frames form the fine-tuning pool, the next 10\% are dropped, and
+  the last 20\% (plus static calculations) are test frames. Nested subsets of the pool (25--3{,}632 frames,
+  3 seeds) fine-tune MACE-MP-0b3-medium with all weights trainable (full) or with the embedding and
+  interaction blocks frozen (frozen). Held-out compositions are scored on the same last-20\% frames
+  (298 frames with forces). The 42 decomposition reactions are 30 seen and 12 held-out.}
+  \label{fig:overview}
+\end{figure}
+
+\subsection{The MACE architecture}
+MACE \cite{batatia2022mace} is an equivariant message-passing neural network. It writes the total energy as a
+sum of site energies and obtains forces as the negative energy gradient, so the two are always
+consistent \cite{behler2007generalized,batzner2022nequip}:
+\begin{equation}
+  E = \sum_{i=1}^{N} E_i, \qquad \mathbf F_i = -\frac{\partial E}{\partial \mathbf r_i}.
+  \label{eq:energy}
+\end{equation}
+Each layer passes information only between atoms closer than a cutoff $r_{\max}$ (neighbours
+$\mathcal N(i)$), so with $T$ layers $E_i$ depends on atoms up to $T r_{\max}$ away. Atom $i$ carries
+features $h^{(t)}_{i,kLM}$ in layer $t$ ($k$ a channel, $(L,M)$ how the feature rotates; $L=0$ is a
+scalar, $L=1$ a vector); in layer one they are a learned embedding of the element. Each layer does three
+things. It builds a two-body description of the neighbourhood (Eq.~8 of Ref.~\cite{batatia2022mace}):
+\begin{equation}
+  A^{(t)}_{i,kl_3m_3} = \sum_{l_1m_1,l_2m_2} C^{l_3m_3}_{l_1m_1,l_2m_2}\sum_{j\in\mathcal N(i)}
+  R^{(t)}_{kl_1l_2l_3}(r_{ji})\,Y^{m_1}_{l_1}(\hat{\mathbf r}_{ji})\sum_{\tilde k} W^{(t)}_{k\tilde k l_2}\,
+  h^{(t)}_{j,\tilde k l_2 m_2}.
+  \label{eq:abasis}
+\end{equation}
+For each neighbour $j$ a learned radial function $R$ of the distance multiplies a spherical harmonic $Y$ of
+the bond direction and the neighbour's channel-mixed features; Clebsch--Gordan coefficients $C$ couple them
+so the result rotates correctly, and the sum over $j$ makes it independent of neighbour order. Second, it
+forms many-body information as a symmetrised product of $\nu$ copies of $A$ on the same atom (Eq.~10 of
+Ref.~\cite{batatia2022mace}):
+\begin{equation}
+  B^{(t)}_{i,\eta_\nu kLM} = \sum_{\mathbf{lm}} \mathcal C^{LM}_{\eta_\nu,\mathbf{lm}}
+  \prod_{\xi=1}^{\nu}\sum_{\tilde k} w^{(t)}_{k\tilde k l_\xi} A^{(t)}_{i,\tilde k l_\xi m_\xi}.
+  \label{eq:bbasis}
+\end{equation}
+Because each factor already sums over neighbours, the product couples up to $\nu$ neighbours with the
+central atom ($(\nu+1)$-body correlations) at a cost comparable to the two-body sum; this is the atomic
+cluster expansion \cite{drautz2019atomic} placed inside a message-passing layer. Third, it updates the
+features: the message is a linear combination of $B$ with weights that depend on the receiving atom's
+element, and the new features are linear in the message plus a residual term (Eqs.~11--12 of
+Ref.~\cite{batatia2022mace}). Only invariant ($L=0$) channels are read out, linearly in every layer except
+the last, which uses a small MLP, and the site energy sums the $T$ layer contributions
+(Eq.~13 of Ref.~\cite{batatia2022mace}):
+\begin{equation}
+  E_i = \sum_{t=1}^{T} E^{(t)}_i, \qquad
+  E^{(t)}_i =
+  \begin{cases}
+    \sum_{\tilde k} W^{(t)}_{\mathrm{readout},\tilde k}\, h^{(t)}_{i,\tilde k00}, & t<T,\\
+    \mathrm{MLP}^{(T)}_{\mathrm{readout}}\bigl(\{h^{(T)}_{i,k00}\}_k\bigr), & t=T.
+  \end{cases}
+  \label{eq:readout}
+\end{equation}
+The model file we use adds three terms without trainable parameters: a short-range pair repulsion, a
+constant scale on the per-atom interaction energy, and a per-element isolated-atom energy $E_0(z_i)$.
+Equivariance builds rotational symmetry into the model, and equivariant potentials improve faster with
+training-set size than invariant ones \cite{batzner2022nequip,frey2023neural}; these are from-scratch results,
+so they motivate the choice but do not predict how fine-tuning behaves.
+
+\subsection{Foundation model and fine-tuning strategies}
+We fine-tune MACE-MP-0b3-medium \cite{batatia2025foundation}, pretrained on MPtrj, about 1.58 million
+Materials Project relaxation structures \cite{deng2023chgnet} computed with VASP at the PBE and PBE+U level
+\cite{batatia2025foundation,neumann2024orb}. Read from the model file (mace-torch 0.3.17), it has
+9{,}063{,}204 parameters, $T=2$ layers, $r_{\max}=6.0$~\AA, correlation order $\nu=3$ (four-body
+messages), 128 scalar and 128 vector channels and 89 elements. \emph{Full} fine-tuning trains all
+parameters; the unmodified model is the \emph{zero-shot} baseline. In \emph{frozen} fine-tuning
+(\texttt{--freeze 5}) the node embedding and the interaction blocks, which build $A$, are frozen, and the
+product blocks (which form $B$, the message and the update) and readouts train: 1{,}350{,}032 parameters,
+14.9\% of the model. This is the f5 setting of Radova et al.\ \cite{radova2025finetuning}. The idea is that
+the two-body description of local environments learned from MPtrj already transfers, so only the
+many-body combination and the energy readout need to adapt, and that fewer trainable parameters overfit
+less on small subsets \cite{smith2019approaching}. We test only this freeze level. In the main grid both
+strategies are plain single-head fine-tuning without the replay that the MACE-MP authors recommend; replay
+is tested separately (end of this section).
+
+\subsection{Training objective}
+Fine-tuning minimises a weighted sum of a per-atom energy error, averaged over the $B$ structures in a
+batch, and a force error, averaged over all atoms and Cartesian components in the batch:
+\begin{equation}
+  \mathcal{L} = \frac{\lambda_E}{B}\sum_{b=1}^{B}\left(\frac{\hat E_b - E_b}{N_b}\right)^{2}
+  + \frac{\lambda_F}{3\sum_b N_b}\sum_{b=1}^{B}\sum_{i=1}^{N_b}\left\lVert \hat{\mathbf F}_{bi}-\mathbf F_{bi}\right\rVert^{2},
+  \label{eq:loss}
+\end{equation}
+with $\lambda_E = 10$ and $\lambda_F = 100$ (the \texttt{weighted} loss of mace-torch 0.3.17). Hats mark
+predictions and $N_b$ is the atom count of structure $b$. Dividing the energy error by $N_b$ stops large
+cells from dominating; because $\hat{\mathbf F} = -\partial\hat E/\partial\mathbf r$, the force term also
+trains the energy through its slope. Forces get the larger weight because a frame has one energy but $3N_b$
+force labels \cite{batzner2022nequip}. The weights are one untuned choice shared by both strategies, and
+there is no stress term.
+
+\subsection{Data and splits}
+We computed all labels with VASP \cite{kresse1996efficient}, PAW pseudopotentials
+\cite{blochl1994projector,kresse1999ultrasoft} and the PBE functional \cite{perdew1996generalized}
+(520~eV cutoff, \texttt{PREC=Accurate}, 0.05~eV Gaussian smearing, no spin polarisation, no dispersion
+correction, relaxations to a force target of 0.01~eV/\AA{} with a cap of 200 ionic steps, VASP 6.4.3; the
+\ce{K2OHCl} and \ce{K2OHBr} relaxations stopped at about 0.23 and 0.30~eV/\AA; per-run settings are in
+\texttt{data/runs.csv}). Labels are the force-consistent free energy. Raising the cutoff to 700~eV and the
+mesh to $12^3$ changed the \ce{Na3OCl -> Na2O + NaCl} reaction energy ($+2.1$~meV/atom) by less than
+0.1~meV/atom. The dataset holds every ionic step of the 208 relaxation and static runs in which every SCF
+step converged: 6{,}725 frames across 71 compositions.
+
+The split is made first by composition (Fig.~\ref{fig:overview}). Fifteen compositions are held
+out: \ce{Li3OX}, \ce{K2OHX}, \ce{Na3SeX} and \ce{Na3TeX} (X = Cl, Br, I), testing a new A-site cation
+family, a hydroxide framework on a new A site and heavier chalcogens, plus \ce{Na3O(SCN)},
+\ce{Na3S(SCN)} and \ce{Na2OH(SCN)}. Reference compounds such as \ce{Li2O}, \ce{LiCl}, \ce{KOH} and
+\ce{NaSCN} stay in the pool, so the test is of unseen compositions, not unseen elements. The SCN family was
+moved to the held-out set after the zero-shot evaluation and before any fine-tuning, as the molecular anion
+with the worst zero-shot forces, so the held-out set is enriched in a hard case. It is one hand-chosen split
+in the spirit of leave-one-cluster-out validation \cite{meredig2018can}.
+
+The 56 seen compositions are split in time within each relaxation: the first 70\% of frames go to the pool,
+the next 10\% are discarded, and the last 20\% go to the test set with every static calculation, because a
+random frame split would put near-identical consecutive frames in training and test \cite{unke2021machine}
+(we did not check leakage across runs). The 32 runs of 2--4 frames go wholly to the pool. This gives 3{,}632
+pool frames, 1{,}094 seen test frames (1{,}053 with forces), 1{,}493 held-out frames and 506 gap frames.
+Fine-tuning sets of 25 to 3{,}632 frames (25, 50, 100, 200, 400, 800, 1{,}600, 3{,}632) are nested. For each
+seed we shuffle the compositions and draw frames round-robin, one per composition per pass
+\cite{kaur2025dataefficient}, so the 25- and 50-frame sets include 25 and 50 compositions and larger sets
+all 56. Within each set 10\% of the frames (5 for the two smallest) are held back for validation, which
+selects the saved checkpoint. Three seeds, eight budgets and two strategies give 48 runs; at 3{,}632 frames
+the seeds differ only in the validation split and training randomness.
+
+Held-out compositions are scored on \emph{matched frames}, selected by the same time rule (statics kept;
+last 20\% of runs with at least 5 frames; shorter runs dropped): 307 of 1{,}493 frames, 298 with nonzero
+forces. Without matching, one far-from-equilibrium relaxation (a \ce{Na2OH(SCN)} run whose
+energy falls by 127~eV) accounts for 64\% of the zero-shot all-frames held-out force error. We adopted the
+matched rule after the first all-frames evaluation (210.8~meV/\AA{} zero-shot, 194.0 after full
+fine-tuning).
+
+\subsection{Training details and evaluation}
+Training uses Adam (AMSGrad), learning rate $10^{-4}$ (the rate used for multihead fine-tuning in
+Ref.~\cite{batatia2025foundation}), batch size 4, an exponential moving average of the weights (decay 0.99)
+and a reduce-on-plateau schedule (patience 20 epochs). The epoch limit is
+$E = \max\bigl(10, \min(1000, \lceil 3000/s\rceil)\bigr)$ with $s=\lceil n_{\mathrm{train}}/4\rceil$ steps per
+epoch, so runs take 2{,}750--3{,}060 optimiser steps up to 800 frames, 3{,}600 at 1{,}600 and 8{,}170 at 3{,}632; we did not test whether small
+budgets are under-trained (600 epochs at 25 frames, 10 at 1{,}600 and 3{,}632). Early stopping does not end
+single-GPU training in mace-torch 0.3.17, so every run trains to its epoch limit and the saved model is the
+averaged weights at the epoch of lowest validation loss. Training uses float32, evaluation float64, on
+A30/A100 GPUs of ASU's Sol cluster. All 89 foundation elements are kept, so every budget uses the same
+model.
+
+\paragraph{Metrics.} The force error is the mean absolute error over Cartesian components,
+\begin{equation}
+  \mathrm{MAE}_F = \frac{1}{3\sum_{b\in S} N_b}\sum_{b\in S}\sum_{i=1}^{N_b}\sum_{\alpha=1}^{3}
+  \bigl|\hat F_{bi\alpha} - F_{bi\alpha}\bigr|,
+  \label{eq:fmae}
+\end{equation}
+over test frames $S$ with $\max_i \lVert\mathbf F_{bi}\rVert > 10^{-3}$~eV/\AA; this removes 5-atom cubic
+cells, whose forces are zero by symmetry. Energies are scored after removing each composition's mean error:
+\begin{equation}
+  \delta_b = \frac{\hat E_b - E_b}{N_b}, \qquad
+  \mathrm{MAE}_E^{\mathrm{c}} = \frac{1}{|S_E|}\sum_{c}\sum_{b\in c}\bigl|\delta_b - \bar\delta_c\bigr|,
+  \label{eq:emae}
+\end{equation}
+where $\bar\delta_c$ is the mean $\delta_b$ over the scored frames of composition $c$ in the same split and
+$S_E$ holds frames of compositions with at least two frames. Our potassium PAW potential (\texttt{K\_pv})
+differs from the one used for MPtrj (\texttt{K\_sv}), which can shift total energies by a nearly constant
+amount per K atom; centering removes any constant per-atom offset and leaves the shape of the energy surface
+within a composition. It says nothing about energies across compositions, and on held-out data only
+\ce{K2OHX} and the SCN compounds contribute.
+
+Cross-composition energies are tested with 42 balanced decomposition reactions of an antiperovskite $A$
+into reference compounds $p$ (e.g.\ \ce{Li3OCl -> Li2O + LiCl}), built from 71 DFT static calculations, none
+in the training pool; 30 involve seen and 12 held-out compositions (no \ce{K2OHX} statics were computed).
+The reaction energy per atom of $A$ is
+\begin{equation}
+  \Delta E_{\mathrm{r}} = \frac{1}{n_A}\Bigl(\sum_p \nu_p\, \varepsilon_p - \varepsilon_A\Bigr),
+  \label{eq:rxn}
+\end{equation}
+with energies $\varepsilon$ per formula unit, balancing coefficients $\nu_p$ and $n_A$ atoms per formula
+unit of $A$; a negative value means decomposition is downhill. We report the MAE of
+$\Delta E_{\mathrm r}^{\mathrm{MACE}} - \Delta E_{\mathrm r}^{\mathrm{DFT}}$ and the number of reactions
+whose predicted sign differs from DFT. In a balanced reaction any constant per-element shift cancels, so
+this test complements the centered MAE. Finally, we score 1{,}050 frames (every 10th step) of \ce{Na3OCl}
+ab initio molecular dynamics (AIMD), a seen composition in an unseen thermal state. The runs started at
+800~K without a thermostat and settled near 460~K; they used \texttt{PREC=Normal} and a single
+$\Gamma$-point, so they were excluded from training and only differences between models are meaningful. No
+parameter is fitted on any test set, except in the diagnostic oracle control of Sec.~\ref{sec:results}.
+
+\paragraph{Controls and extra tests.} \emph{Molecular dynamics:} six models (zero-shot; full on 200 frames,
+seed 0; full on 3{,}632 frames, seeds 0--2; frozen on 3{,}632, seed 0) ran Langevin NVT at 464~K (the mean
+temperature of the AIMD continuation run; 1~fs step) in the 40-atom \ce{Na3OCl} cell for 2~ps of
+equilibration and 10~ps of production, then 5~ps of NVE. Stability flags fixed in advance were a minimum
+interatomic distance below 1.0~\AA, a force above 20~eV/\AA, or a temperature above 3{,}000~K. Structure is
+compared through the Na--O, Na--Cl and Na--Na radial distribution functions $g(r)$, scored against 800
+AIMD frames by $\int |g_{\mathrm{MD}} - g_{\mathrm{AIMD}}|\,\mathrm{d}r$, with the same distance between
+the two halves of the AIMD run as an empirical reference for sampling variability.
+\emph{Force rescaling:} \citet{deng2025systematic} reduced the force errors of universal potentials with a
+single linear rescaling, so as a control for the held-out gain we fit one factor
+$s = \sum \mathbf F^{\mathrm{DFT}}\cdot\hat{\mathbf F} \,/ \sum |\hat{\mathbf F}|^2$ to the zero-shot forces
+on the pool, and score $s\,\hat{\mathbf F}$ on the test frames, with no test frame in the fit. We repeat the
+fit on the late 30\% of each pool run, with an $L_1$ criterion, and on the test frames themselves (an
+oracle), and report the force MAE of predicting zero force. \emph{Multihead replay:} we repeated full
+fine-tuning at 200 and 3{,}632 frames (seeds 0--2) with the replay scheme of the MACE-MP authors
+\cite{batatia2025foundation}: a second readout head trains at the same time on 1{,}000 randomly selected
+MPtrj structures. In mace-torch 0.3.17 this switches the loss to a Huber loss on energy, forces and stress
+(weights 10, 100, 1) and raises the step count to about 20{,}000 and 11{,}000, so a control run uses the same
+loss and about the same steps (439 and 13 epochs) with a single head and no replay data.
+
+\paragraph{Zero-shot foundation models.} To ask whether fine-tuning is needed at all, we score three other
+pretrained potentials without any training on the same test frames, AIMD frames and 71 statics:
+MACE-OMAT-0-medium, GRACE-2L-OMAT and GRACE-3L-OMAT-large-ft-AM. GRACE \cite{lysogorskiy2025grace} and
+MACE-OMAT-0 are trained on the OMat24 dataset \cite{barrosoluque2024omat24}, which includes rattled and
+high-temperature AIMD structures; the model card suggests that the GRACE-3L checkpoint is fine-tuned on
+Alexandria and MPtrj, which we could not verify. To see which compositions a model may already have seen,
+we matched all 71 compositions by reduced formula against the full MPtrj and the 42 reaction compounds
+against the Alexandria PBE release 2023.12.29 (a formula match; structures were not compared; OMat24 itself
+was not scanned).

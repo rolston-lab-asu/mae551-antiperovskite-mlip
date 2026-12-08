@@ -1,0 +1,463 @@
+path,bytes,sha256,category,in_repo
+results/lofo/F1/full/n1600/seed0/eval/frames.csv,200503,04df4a9aa66328443ec33a13ce8387bb078d902ad329d41421a1873dc12f94c7,per-structure with DFT labels,False
+results/lofo/F1/full/n1600/seed0/eval/metrics.json,15108,a715b32e8b23588fa79d384b8fe47522518a0ebe97d9d510fd0f49b1b1b735f9,config/aggregate,True
+results/lofo/F1/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9164,eea8778c8005ab709ddb62dde100694806a77d947d00ce4d9dd13a7cd708b07c,redundant mace log,False
+results/lofo/F1/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,18181,91f0192bf793af15b7d99f15694587381f39ec64f7f69a80de6965df84b01cb5,redundant mace log,False
+results/lofo/F1/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,314531,9c8a98c2d6c8fbe1361f4aebac81a59e74df31090a71b5f409f68314999c2c4c,other,False
+results/lofo/F1/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,394274,46c78e200bbc3b6bc86ee9208723407740f1c72f7a9ce79bd6f903fc73c9dea7,other,False
+results/lofo/F1/full/n1600/seed0/run.json,1338,522061bb9d207a82885138a8b84094907d522efe35a2e585b19b1880fa8cd6d0,config/aggregate,True
+results/lofo/F1/full/n1600/seed0/train.log,10863,d272941c2e23e7faf46df29d9e56789a2b1673faf4b06d5f43ec364e2ec64168,config/aggregate,True
+results/lofo/F1/full/n1600/seed1/eval/frames.csv,200368,3efe4d05e33d368a6d3d49bda66ab7536cf688004a0cc749cfe93998ff13375a,per-structure with DFT labels,False
+results/lofo/F1/full/n1600/seed1/eval/metrics.json,15064,2168503177514c07fc5252e010af1edd6a9a4badab8cb7c74a88c1bfa1c0df0c,config/aggregate,True
+results/lofo/F1/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9164,355f4dfa56dd33fec3b569a2779d4c6300fd610b6c905ea4b127d7da90d4e6d6,redundant mace log,False
+results/lofo/F1/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,16303,9edeba7a55cf87fe784d1615b659224de8156d348a282a52833dcb364077c334,redundant mace log,False
+results/lofo/F1/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,314253,66097069ee575b6e9c4f7df2281969d67b58d7e6a9c68059e8f2a158f2bd63fa,other,False
+results/lofo/F1/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,471095,3648e0537e7e79f665a0266759b64e9da58076894776065947c94a93c9a7f8f1,other,False
+results/lofo/F1/full/n1600/seed1/run.json,1338,ba7566ddee4d031588dae0c8843b122a43aa2dc8954053edc354d296b57bd821,config/aggregate,True
+results/lofo/F1/full/n1600/seed1/train.log,10863,de364381136fd2039038acc89645410b6f3e0c1f182da6e9f049814343d0ca08,config/aggregate,True
+results/lofo/F1/full/n1600/seed2/eval/frames.csv,200525,fdc963bec2745ae3a62107844819c072dc05ad480fce5d10ddb3ebdb52bf5a88,per-structure with DFT labels,False
+results/lofo/F1/full/n1600/seed2/eval/metrics.json,15045,695ac67eb1ee5a45c2c4850e3d31e819eea8306b1a7196c80267d6737fc98fa9,config/aggregate,True
+results/lofo/F1/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9165,999d53d1db97184fb43a96327e5200aaf102ea6e50b74c014157e6a04f56725a,redundant mace log,False
+results/lofo/F1/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,15991,923a6a671ce432ad7305c73c89ff3ecef08c1bc6e5d060cc628964e88740d888,redundant mace log,False
+results/lofo/F1/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,313746,f588245786b85d7769f524afa471227e1582c509c2a76d29a573f3185aaa493e,other,False
+results/lofo/F1/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,372624,dfae9ecde01ddb1817e1ba9de4b70768616fe1e20d3b46b77a0322a3a4f5a443,other,False
+results/lofo/F1/full/n1600/seed2/run.json,1339,5fdde1281c1f45e2d63e2ebd580051f009aa3cedb0ef1ad43a4493d524c60cbe,config/aggregate,True
+results/lofo/F1/full/n1600/seed2/train.log,10864,9cb6da9d3b4ca0b4485ab90e8f68549a633bf88dd95258908be6f62180d8d522,config/aggregate,True
+results/lofo/F1/full/n200/seed0/eval/frames.csv,199775,9d28411814c2756225102612be0c0ade093f0488aa7af941b718ac03202ff28d,per-structure with DFT labels,False
+results/lofo/F1/full/n200/seed0/eval/metrics.json,15045,81201303f9054060f7e54b5f1832dc68375176d8c053592f9ea1427a29bef1fa,config/aggregate,True
+results/lofo/F1/full/n200/seed0/logs/full_n200_s0_run-0.log,20810,01539b114502cb407ae7301b9a5d3e357496afa9be88fb9b5eda50a0032a3131,redundant mace log,False
+results/lofo/F1/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,28235,8307dd1491d9169051993ffc8754dd913c949e1fdf71d4b12ff3967a2950dbaa,redundant mace log,False
+results/lofo/F1/full/n200/seed0/results/full_n200_s0_run-0_train.txt,293126,97385b0368c880af553d54b7d4591bb291e46d853f9194955f123f4af9ce256e,other,False
+results/lofo/F1/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,445776,eff8ec2eee5531473e1103f53c37aad0fe9da86bf87b0b94894cc5d0aab9a3a7,other,False
+results/lofo/F1/full/n200/seed0/run.json,1330,ede987eb3072ebfd2ba1a9c6af068190efd25295f94005a4df4336d778d26882,config/aggregate,True
+results/lofo/F1/full/n200/seed0/train.log,22509,fe994a5c7965c1219f871d2810dc2ba11b58aff8eac2459decf18d85f6fdb51b,config/aggregate,True
+results/lofo/F1/full/n200/seed1/eval/frames.csv,200548,545da8064f677ffed520a8ec8fa2c86ad1754da8a2eb56d7f2e6aa7b0a2e8d8d,per-structure with DFT labels,False
+results/lofo/F1/full/n200/seed1/eval/metrics.json,15113,3df8a369be910299f935caa9a44ed035dd6a4eaf1d4755df762e4a3e1ccd8ffa,config/aggregate,True
+results/lofo/F1/full/n200/seed1/logs/full_n200_s1_run-1.log,16323,c6de641af72ad76f851ce249d6e6b6bfbb85148908c31b357b599eb275d6c3f1,redundant mace log,False
+results/lofo/F1/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,36799,f835d31c3b8b5e5fe94a043c8630e5504256b2f3fa27771b55c6e2eb218f9a1d,redundant mace log,False
+results/lofo/F1/full/n200/seed1/results/full_n200_s1_run-1_train.txt,293604,6868b4ba657eb45bc1d7268c4f50b50b3253ce9f2f5b80d21e767ec04ba652fd,other,False
+results/lofo/F1/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,439191,51f0ef94a1a3cef9b2acdc8892a1f1b72fd1e128c80db8c641735fb2d7698257,other,False
+results/lofo/F1/full/n200/seed1/run.json,1330,1e8a3f2019e78d4f09a81c56bd60f7c04e03c50ef18d00e995420fb35b35120e,config/aggregate,True
+results/lofo/F1/full/n200/seed1/train.log,18022,1d3346a22791787030b8ae760e850c941c665cc54889d947f1364d191fdd5fdf,config/aggregate,True
+results/lofo/F1/full/n200/seed2/eval/frames.csv,200037,d43ebd11266bb61ae1377b46290931377ee9b979278d7e4c6fa51a529603e033,per-structure with DFT labels,False
+results/lofo/F1/full/n200/seed2/eval/metrics.json,15080,e3eb6170eaf246e0af01c0ca04f69cc6c84b96f831fa4226555194cb22fd9bde,config/aggregate,True
+results/lofo/F1/full/n200/seed2/logs/full_n200_s2_run-2.log,16322,53a2847be04541292a12ac4b76077ab1d7dda6510a03d4325c056d7edfe2a4a0,redundant mace log,False
+results/lofo/F1/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,33997,f5dd873e7bb64811c608a95ccde80b237214185b21579e9e69f8b1d31d56cfc5,redundant mace log,False
+results/lofo/F1/full/n200/seed2/results/full_n200_s2_run-2_train.txt,292541,c85d5a79f4862234a8e8997ad7ccbde1c90a4c7e211957f8d300f082fad39e6b,other,False
+results/lofo/F1/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,404241,bcc0fd883fe708fcf279f5aa1874b75b8849bd3667de8338f47f1a6f96d94cad,other,False
+results/lofo/F1/full/n200/seed2/run.json,1330,b1982bda3ee55adb81bf38df99abf1d14fe5043c2b9e4541283af164e661c051,config/aggregate,True
+results/lofo/F1/full/n200/seed2/train.log,18021,a132176ad1b1400672ef1fb1ad0dd43427346f40abc9fea828691f54fd3ee54c,config/aggregate,True
+results/lofo/F10/full/n1600/seed0/eval/frames.csv,294843,dcadae2e247935078e26a12f955d716c11b39e9a874f0531cada7229e3b53e1f,per-structure with DFT labels,False
+results/lofo/F10/full/n1600/seed0/eval/metrics.json,15184,c5935ff96995025476aba26a5f418d53de76a8e9e4d1dff7fece69aaddc129d8,config/aggregate,True
+results/lofo/F10/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9167,b489161d5ebbc9cc6c8f4b59267c9652e88db80ee9522e008f6fabf3fded2883,redundant mace log,False
+results/lofo/F10/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,17583,1633b2c753d53bdc13479901bd42a97f6598bd42269ecefacb6de0d3622f632f,redundant mace log,False
+results/lofo/F10/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,315648,4feec93985764e2f50d14f6aae3682179f07af00f18cf681759df0f660cb9a3c,other,False
+results/lofo/F10/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,400132,2702e3ee44904e3d07f245f1e72f8649d551f206f71b834298d9b219f1f1dc20,other,False
+results/lofo/F10/full/n1600/seed0/run.json,1344,9060b2eca3dce5c09340302768465378f49efe7dc7e9cd2b29ced20770a41e39,config/aggregate,True
+results/lofo/F10/full/n1600/seed0/train.log,10866,9f0e2c178eae7c7603f165aee3fc450a36f061dc456df16cae98de302a876969,config/aggregate,True
+results/lofo/F10/full/n1600/seed1/eval/frames.csv,294833,1ef5b15e8331d29582fb0f59b57dd060de7840f981528e1a7b54c2f37abb2e31,per-structure with DFT labels,False
+results/lofo/F10/full/n1600/seed1/eval/metrics.json,15144,44b6c35ab8b59eca47b5f42ce0c24cb11a43481f26aeb6451b4759bd65ef58b5,config/aggregate,True
+results/lofo/F10/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9167,1f20ed773e5aaf9e571a74ae05ae87452e143efadda1a0b0426775d92f0f5b1c,redundant mace log,False
+results/lofo/F10/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,18528,6be4719de932511ea4429c39c0c5c1e14f4740d21492c76251075f8fe26652cd,redundant mace log,False
+results/lofo/F10/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,315305,317cc40e942e03e5654df9dc481c56a4ba3f938af524d4949b765c81b4cf01b3,other,False
+results/lofo/F10/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,403597,0d4a1f222dc333393e54b5237978d7f9d29fe7b0aac9c82d008e635042904263,other,False
+results/lofo/F10/full/n1600/seed1/run.json,1342,a81d4f5e2919f4a7ee589c8be77142cfb5b22d909f7e2d7d82ea674d6c470800,config/aggregate,True
+results/lofo/F10/full/n1600/seed1/train.log,10866,c5214dd0a223e2c48cc4a94537504315c92e42242334fb6f735ab4b0b7fed680,config/aggregate,True
+results/lofo/F10/full/n1600/seed2/eval/frames.csv,294894,17f0e56a1fea57f3859a0e650153055bcf1e1db9fbf6f49ad517ae07c22529d1,per-structure with DFT labels,False
+results/lofo/F10/full/n1600/seed2/eval/metrics.json,15181,28dc360a5645e82326fac8b4ed2761c21188a324179cd678f41bb105db8f46f6,config/aggregate,True
+results/lofo/F10/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9166,180a37224a082548fb03da238048b826b0f56ca78a834c3fa0de606d5fc3dd0e,redundant mace log,False
+results/lofo/F10/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,16637,7de9d91419b9ce725b68b074412368c28fa4d6a2482083147c6eca41c0fedefa,redundant mace log,False
+results/lofo/F10/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,315305,a4fe4859618af66565671535563daaa235779699f28d2ddcfdf0edd0a32c209b,other,False
+results/lofo/F10/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,439909,0c07f17a23a492d2433cb2e13e6ed579657a5c66694bcd9ce15e81d7bdedaaa1,other,False
+results/lofo/F10/full/n1600/seed2/run.json,1344,e1db70356ba621b67c09ea5aa03e5bed73ba2c80e134980a9d1bdc7269919ca1,config/aggregate,True
+results/lofo/F10/full/n1600/seed2/train.log,10865,973ddad31700de3844c491b4892a68d1ba232d23376a21bccc062366b840ac0d,config/aggregate,True
+results/lofo/F10/full/n200/seed0/eval/frames.csv,294943,a2c071cee97d5b87b4a4531d95dc686e2bd22b69ac9d72c75d18d6d11342eff6,per-structure with DFT labels,False
+results/lofo/F10/full/n200/seed0/eval/metrics.json,15161,207e798fc5e6e45c7ad0c4f9922b1d02d1299bf3cd7c6a0794d64d8f9c5da8b6,config/aggregate,True
+results/lofo/F10/full/n200/seed0/logs/full_n200_s0_run-0.log,16326,9500947c5703b4222b2f671bf06594a4bc55b8a8feba88679810fc1b635f7b0c,redundant mace log,False
+results/lofo/F10/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,36903,8d2b19a868d72d00aca96111824376caf4b84735935142b779a39aee7c9dab04,redundant mace log,False
+results/lofo/F10/full/n200/seed0/results/full_n200_s0_run-0_train.txt,293923,666578b95b01acaa42c29f9f2a7957c71ac95dc4be77334762ba7cfc5cf88648,other,False
+results/lofo/F10/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,419547,185464207a80e684817d8e10950833c58aa44a5c802567619244c2f7f0062804,other,False
+results/lofo/F10/full/n200/seed0/run.json,1335,4158852de09539a2b2ad420700cfa231f375ce74092b7fdbc7783d24225c3fee,config/aggregate,True
+results/lofo/F10/full/n200/seed0/train.log,18025,ed5677ca7aa15c716112f8124532fbf629d66b5b21f50f555aceae66befa96ae,config/aggregate,True
+results/lofo/F10/full/n200/seed1/eval/frames.csv,294648,0eb703e9b6e26c5ce36ebd46beacdb9954dbc297dc19d436159e5cb682bae4a3,per-structure with DFT labels,False
+results/lofo/F10/full/n200/seed1/eval/metrics.json,15171,ac351de09b7b5b01cc0b910b97f86e84e20f8997c3a493908216b758da5d7a5e,config/aggregate,True
+results/lofo/F10/full/n200/seed1/logs/full_n200_s1_run-1.log,16327,c8cf700e78f6acfe39c151c900a5c635e0de325db8356b4c03222e2e745747c9,redundant mace log,False
+results/lofo/F10/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,31585,655dccd70165dd4e4f97cf5a16085382acb153e1606b8904e62651473bb4079a,redundant mace log,False
+results/lofo/F10/full/n200/seed1/results/full_n200_s1_run-1_train.txt,293880,44e80e982df5dd8967d44126a894473c1fc1fd7e9ffd3962b5443c9e420bbfdb,other,False
+results/lofo/F10/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,408760,08caf658bcd693fefb142b37bde4cfde9735059342155c462f9e802d4377f651,other,False
+results/lofo/F10/full/n200/seed1/run.json,1336,5ca4e65a8f62226296a03d26d56caf9c7ec7a7e47f3bd4d46af8524721e037da,config/aggregate,True
+results/lofo/F10/full/n200/seed1/train.log,18026,b92772282fcf0b009783131b8b4caa0f9c900b595065e6c9fa7b40464f3809aa,config/aggregate,True
+results/lofo/F10/full/n200/seed2/eval/frames.csv,294772,0b063bb6cfcaef08583be41205c43bdd3577077e1bfda55ea5b55a87142d1d96,per-structure with DFT labels,False
+results/lofo/F10/full/n200/seed2/eval/metrics.json,15197,cb06b6d1620cf54262c9e21e3e49685be4daa84b822ce65371388fef48c1d96f,config/aggregate,True
+results/lofo/F10/full/n200/seed2/logs/full_n200_s2_run-2.log,16678,65949f4ca2358e6213395f0752bfa7c276e9b67a209e777cdc0a6f3f6a30639d,redundant mace log,False
+results/lofo/F10/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,32560,3e5036ea36b341e65ebadae108788fe0f4d94f9bf8c5ec9d376f9a19d092612e,redundant mace log,False
+results/lofo/F10/full/n200/seed2/results/full_n200_s2_run-2_train.txt,294065,26c2caae55e14357b5143dedaa0bd221d412e4122ccbad50aef1ba1aebd896b2,other,False
+results/lofo/F10/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,418290,8093d08bf8408ff2430c8947e0776ecdf0c2547b4d3b35925ba33b49321ff93a,other,False
+results/lofo/F10/full/n200/seed2/run.json,1336,d565939a38adb6928fa190c4e9ae5532d5cccf0a6b2ac810354bc2cec1a5a7a5,config/aggregate,True
+results/lofo/F10/full/n200/seed2/train.log,18377,120d16bee4ffd52b0ca64e4300de91b6480a04634c1e1897612bf38a765659ce,config/aggregate,True
+results/lofo/F5/full/n1600/seed0/eval/frames.csv,200069,62d1560b5f4f5d8b030805780f3e9884f3a9f3568b495366dded28c934552876,per-structure with DFT labels,False
+results/lofo/F5/full/n1600/seed0/eval/metrics.json,15117,6384c4c7d55a4341b33ba65ec054f6a6c31b71e418630d646250a647f7843302,config/aggregate,True
+results/lofo/F5/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9165,a532afc52e28b830cc89644d3db4f874051f577f3c868ba5b9adbdbfbfa31bdc,redundant mace log,False
+results/lofo/F5/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,16930,6fe5b878af5cee340a95fac8af5a7ae83e70929ded82d533af4f0a27dd4660f1,redundant mace log,False
+results/lofo/F5/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,315039,e443c2cdd1d8e0b660b43e9ae29685a8fad8d65a12ceed3024fdc4f9ea8b8a47,other,False
+results/lofo/F5/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,408753,a4dc8d0ce95414e0c06e441ac5bd09279deadcbd428eeca62a67ccfd6ddb1416,other,False
+results/lofo/F5/full/n1600/seed0/run.json,1338,fece1932c5388d53ff7bfd5a6bfa33e2ef28b4dae361bd2649f6a1b330689e3a,config/aggregate,True
+results/lofo/F5/full/n1600/seed0/train.log,10864,d41b7acc2bd489711add767cf7891be78b3a7bedcc9d3e3a623845d19ff8a5fc,config/aggregate,True
+results/lofo/F5/full/n1600/seed1/eval/frames.csv,200251,00b9d4903ae21dc79478b83c9376eb246fcec72f7a4613fa3367083051c93f20,per-structure with DFT labels,False
+results/lofo/F5/full/n1600/seed1/eval/metrics.json,15137,3275e2aa2771e0552d12121dc17bde9fc39ae2cb35bba48d134d7deb9969cc6d,config/aggregate,True
+results/lofo/F5/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9164,7ae2f21670a433b8c57f76d87d7955e26bf2b2bf5a2925c0141011d204ffb11c,redundant mace log,False
+results/lofo/F5/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,17868,cd98de63b9a280e9e5d7eaa47b338ef9aca2dd22257791474494b06b367de840,redundant mace log,False
+results/lofo/F5/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,315456,675cebff59c66cc1af734afc95e042ce342f0f25672c88c2766d6e847739e031,other,False
+results/lofo/F5/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,401465,65f3fdfb832c4efd4adcbd52ee5e70760ae44407deb3f0bde13689abeefe2944,other,False
+results/lofo/F5/full/n1600/seed1/run.json,1338,0acfd55f942a23fb8aa7bbe9409325a077b76e84414dc2a48afd30c698770e2b,config/aggregate,True
+results/lofo/F5/full/n1600/seed1/train.log,10863,2f0803cc163aee4540ddd4223e33101fb00f238c272c15accd287248124ee930,config/aggregate,True
+results/lofo/F5/full/n1600/seed2/eval/frames.csv,200222,c73c1afc97fa1d851c92a1e7504532b2a296b2ab7503e513dd4d34bffc17124f,per-structure with DFT labels,False
+results/lofo/F5/full/n1600/seed2/eval/metrics.json,15133,b1013a64431836a5723b9ca7e834637e3f94568b01bf17d58338f084bb2096de,config/aggregate,True
+results/lofo/F5/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9164,7b5ea2e39ed474746999161a23e2de0c1dfabef12cd91f021ebdd8dcf4ad48d2,redundant mace log,False
+results/lofo/F5/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,18494,ba5f61560d9f62ea8232c53c6a3a5d99e2960a5aeacdad33aecd86d260fccdfe,redundant mace log,False
+results/lofo/F5/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,315553,2197f736340f8bec60c1afef7eb30eae930b824b99e5861dc7448326fd985aca,other,False
+results/lofo/F5/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,371841,0399d39ae52f1068a95e0b74338a1abfe2e3da87cd60f6528d5154eaa43ced24,other,False
+results/lofo/F5/full/n1600/seed2/run.json,1338,6025cad8d9ba9ceb7a684d5a99d313e04ba0b6feeb163d408a7fe826a0c69a6a,config/aggregate,True
+results/lofo/F5/full/n1600/seed2/train.log,10863,c1642636410ccf2e22a089f1bcaef15b5cb9abc1c2a0f558403d1ad712572840,config/aggregate,True
+results/lofo/F5/full/n200/seed0/eval/frames.csv,200009,7216511191de3e4a687c306f671222472fa7d1f3a91e5ca4bb794aa3218ead24,per-structure with DFT labels,False
+results/lofo/F5/full/n200/seed0/eval/metrics.json,15105,0af56e990a14e23d6f4fb40a07b9d728e2208837dd8df22c5ccd0a20ef2b24e9,config/aggregate,True
+results/lofo/F5/full/n200/seed0/logs/full_n200_s0_run-0.log,17819,dea2e0bec1d4287c5437613fdf304f00e6bfbfd83c289fadbb0a97177ef3d4db,redundant mace log,False
+results/lofo/F5/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,31455,f5b8ffe6199bad96ba5a1acd267a1bf5159d4acf252c67ce13e6cd3d5431acae,redundant mace log,False
+results/lofo/F5/full/n200/seed0/results/full_n200_s0_run-0_train.txt,293100,babe3ede6544e88f035a64f326d81e65eb868ca797d4e6a596acdcf67eb4ae38,other,False
+results/lofo/F5/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,439349,1fd30e8d6f5837de2a0e715232b95e2333611379599dde85b169d95f2dce07f5,other,False
+results/lofo/F5/full/n200/seed0/run.json,1330,e368ce0839f6a8bd866fa1c04a58f0b91d27a10d5649e0c58a4aff940ab56953,config/aggregate,True
+results/lofo/F5/full/n200/seed0/train.log,19518,c6055db6ddfa0cd266ee41db711e35e9492156f97b530e996c4dff6c07da1396,config/aggregate,True
+results/lofo/F5/full/n200/seed1/eval/frames.csv,199789,5ea62d4780aac8990592405b1ae2e59bddedf2dfc6543360531443880ba7e309,per-structure with DFT labels,False
+results/lofo/F5/full/n200/seed1/eval/metrics.json,15097,ba36621e1d98609794e228944ad362e09b102f56d491a9410744f8a7269228c1,config/aggregate,True
+results/lofo/F5/full/n200/seed1/logs/full_n200_s1_run-1.log,18855,c91f30204c0f620c8cd268aefa5bc7b0949de2458d1714004098151db2b97112,redundant mace log,False
+results/lofo/F5/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,31243,536317774d02f0e0f77510504b3874b81722497e8d359c120c5262d7857e870b,redundant mace log,False
+results/lofo/F5/full/n200/seed1/results/full_n200_s1_run-1_train.txt,293317,20e6bc7c66883b62c0d781cb33ed4a5f0f450299dff3e035547c100a43f74d73,other,False
+results/lofo/F5/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,443770,1b84a5df90c12e2858e4bf0d88d2bebf03ec8570ae0cd91af4d066df29f196cb,other,False
+results/lofo/F5/full/n200/seed1/run.json,1330,bd6f3c429c6534c781b821e50f34c426c62a0556340e43a29798c4bef0480da4,config/aggregate,True
+results/lofo/F5/full/n200/seed1/train.log,20554,6699b4c118a731a20cf6b5a7ecda365662d24f0f0e998a9f0803e846783425ed,config/aggregate,True
+results/lofo/F5/full/n200/seed2/eval/frames.csv,199807,b81df4b3267ddc42c76340840709fd580fbc39a69f5aa5b1a7d69e4bbe3333f1,per-structure with DFT labels,False
+results/lofo/F5/full/n200/seed2/eval/metrics.json,15099,7e2ca64cc9160674c4f6a32b86d1a4da68d04ccb60279100e111e2c3630f9227,config/aggregate,True
+results/lofo/F5/full/n200/seed2/logs/full_n200_s2_run-2.log,18523,3ddbb41160e3784a3b2629225f12e22f9f147ef577661bd31a479c781ca331bb,redundant mace log,False
+results/lofo/F5/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,29671,77196f724e220f7fbeb4e358aab776c480874999b378a39f5e7ebacd20f7cd23,redundant mace log,False
+results/lofo/F5/full/n200/seed2/results/full_n200_s2_run-2_train.txt,293162,05b072fca7362ae751e136d8a09d691e8a60f0c61fcfb244fe4fe7cbf258cc19,other,False
+results/lofo/F5/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,389345,732c7bccc5b324279cc74728fbeb9aa88bacaa5577c263040bbe40be60237141,other,False
+results/lofo/F5/full/n200/seed2/run.json,1330,a5721873a346e3bd03baacf5aeb8ff5997ea5d32f5d268ea10d303bb2e3159dc,config/aggregate,True
+results/lofo/F5/full/n200/seed2/train.log,20222,d1dc63770a92911971337fc3b1d7793b27f9be355233e35a5e3570ff0e1f5d98,config/aggregate,True
+results/lofo/F7/full/n1600/seed0/eval/frames.csv,265071,423073fe3a83780523c772b9de43c6e9e47912ca151dedb632b1229788c1a580,per-structure with DFT labels,False
+results/lofo/F7/full/n1600/seed0/eval/metrics.json,15235,6cf3552a21bf092a40dd995b989255dabf1bd753fd54f4ae56edefd31d431eba,config/aggregate,True
+results/lofo/F7/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9165,b2835799c8c83381083805252530a0f97dfdabca3a8ba7605ae8c5f77c9e180f,redundant mace log,False
+results/lofo/F7/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,18495,dc75ffc9fdbbec368e22a551edccf8bc2cda86178521459ca1ed9f75ce5c74e8,redundant mace log,False
+results/lofo/F7/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,313922,01ddb9eedc245c4bce27471da3af43a2d9783871c7df3fe8fab7af16571c71b9,other,False
+results/lofo/F7/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,379796,8982273b7b6af32e93650400bb2276fba26ddcf75d5f0e35ae977d20932b74c4,other,False
+results/lofo/F7/full/n1600/seed0/run.json,1339,c36781204cc7b6fb31b5a4ceae26e60e83b69e4e9c37fb7f3a4fa1996107b3e3,config/aggregate,True
+results/lofo/F7/full/n1600/seed0/train.log,10864,2aac29ea6fb5ec4e4a5578714c7d02cbcedc76b76d0a6258e592392f7282cfd0,config/aggregate,True
+results/lofo/F7/full/n1600/seed1/eval/frames.csv,265093,c9c415a4ddc8b752ba39f78d0212ec3ae78e30ed6afb2f6144552c65bcf1b0ad,per-structure with DFT labels,False
+results/lofo/F7/full/n1600/seed1/eval/metrics.json,15178,d8d226c19aab42b06b329ad92fe75b4ffb4a3e1a780154662b9faaf49d84a7c9,config/aggregate,True
+results/lofo/F7/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9164,b3c57cea07500bb6212988a59f8e285f52ce6b5f013a419646775b527fffa8e1,redundant mace log,False
+results/lofo/F7/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,17555,b504d1b84cd7aa311916a37857761df3fa4780f83fe2d930298062e633ce99fa,redundant mace log,False
+results/lofo/F7/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,315562,c4ddd0b9b6d8d7f339a5baf8f33e8ef7244c6c4503ac51dbcb9ff9dd9dcd354d,other,False
+results/lofo/F7/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,416950,a44e159c6ee69a2d29b67054ab52771bff3a9b9bf6357adbcaa54c3d027d504b,other,False
+results/lofo/F7/full/n1600/seed1/run.json,1339,b8844fc9151680f19d4b892576888e8118ad92fba4775f60f8346c97fe91e3cc,config/aggregate,True
+results/lofo/F7/full/n1600/seed1/train.log,10863,d01d732afa4357e06eff64b52cfbba911c1f7a668589d9ec29fcd92c13760551,config/aggregate,True
+results/lofo/F7/full/n1600/seed2/eval/frames.csv,265013,9b09f5e2fb874cfdd1bc0143df7c22797a12b6e76256d11993d0eab15ccd1c1c,per-structure with DFT labels,False
+results/lofo/F7/full/n1600/seed2/eval/metrics.json,15190,f9217a4a73e9b8f5005d768968a8a9a01543b37f5aafe40738583397803133ba,config/aggregate,True
+results/lofo/F7/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9163,11038cf6c9c9f025385ab8a6a098bf50a2e4d10eb91e0545bd9703d2292f50e5,redundant mace log,False
+results/lofo/F7/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,17867,3a53f7f039f7cfcd1b3837ecb25ed5bb02bb2de4f2e90d31c68e24a34211ae94,redundant mace log,False
+results/lofo/F7/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,314338,d91971633a9082bfc1fb87eab03726c98b2691298f49f168cfee5a5516c50a39,other,False
+results/lofo/F7/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,382467,18ec3401d4199f9293ecbce33bff3a3867fac40a928487ca8284c290170385af,other,False
+results/lofo/F7/full/n1600/seed2/run.json,1338,a50977e256fc7a0b31aebaee62c9fd2c0a1a77cedcb2d8f22555aad2c7ba11f8,config/aggregate,True
+results/lofo/F7/full/n1600/seed2/train.log,10862,c5c822440c5da5922ef4b5dc2fe075118c90dd5162a8ae6b9f98c30ff122a04f,config/aggregate,True
+results/lofo/F7/full/n200/seed0/eval/frames.csv,263861,c68204ff2d8fd60abe6db8fabbc6026a32d3b5a8ab0691bf9e3a77a24cede465,per-structure with DFT labels,False
+results/lofo/F7/full/n200/seed0/eval/metrics.json,15097,b56c1a54726fb7d5ebd920e63e74769028fbe7b34f4a12e65b35d2ce8522b94c,config/aggregate,True
+results/lofo/F7/full/n200/seed0/logs/full_n200_s0_run-0.log,21074,dcdc0ad18b234f25fc38f6662f9942824aaad09f073c7f18579df19ce5ac7539,redundant mace log,False
+results/lofo/F7/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,27572,7d271c3382183378a689c7166b5e2ebed925d40e4d7a8f317e1ec624dacc50c7,redundant mace log,False
+results/lofo/F7/full/n200/seed0/results/full_n200_s0_run-0_train.txt,293418,e60ad6941f8f3868e56013b1c468d59e6d9d0a0d47b3f65e33acbd570c05ec6e,other,False
+results/lofo/F7/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,437897,781666516305efab01c6bdc42b80692e89978eafa3dcb534be1b0d35e22cfc83,other,False
+results/lofo/F7/full/n200/seed0/run.json,1330,684e44a21589c4dcd07388b8d623b85ea153d544e33b07fa233c85cb2b3bf3a6,config/aggregate,True
+results/lofo/F7/full/n200/seed0/train.log,22773,c8898c11d5ce603d60a61791ad1d436f3ee953339f67200c7da950802328e061,config/aggregate,True
+results/lofo/F7/full/n200/seed1/eval/frames.csv,264959,43fdff6b15a51588654f632f5ec1d3748a28b78cc71e1e62f60788fa86257db9,per-structure with DFT labels,False
+results/lofo/F7/full/n200/seed1/eval/metrics.json,15206,0a2dc45ff238af825a052170b915aa7e4f76613aef7ac33682bc5086541621b3,config/aggregate,True
+results/lofo/F7/full/n200/seed1/logs/full_n200_s1_run-1.log,16323,be70c71c0a29bec38d023beeeb9f43a9ee15284d1fcab130af93550a382b531b,redundant mace log,False
+results/lofo/F7/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,36486,57d3f73c24d6613b3ce412b4c89ed494363a478ce19463fe2a6f10a2b2397201,redundant mace log,False
+results/lofo/F7/full/n200/seed1/results/full_n200_s1_run-1_train.txt,293186,a633e6f6fa167f18c26962c7fee44713d428bc087eb7e0fb709a41f51883c8ec,other,False
+results/lofo/F7/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,448468,b426044f40725688c96a52a5b1132fd0e2c93c987bfe23568e4986798e958dfc,other,False
+results/lofo/F7/full/n200/seed1/run.json,1330,4bb283e5684b00a4d9b2762d9fe0944ddb154f53d902a050e10186c5bb30bd9a,config/aggregate,True
+results/lofo/F7/full/n200/seed1/train.log,18022,2deef44705addb80fd38770e9278aba6497006dbcc12f8771885f6a11c1b9d7f,config/aggregate,True
+results/lofo/F7/full/n200/seed2/eval/frames.csv,264514,4611adad5fce9bcb4b044c397e0e86668d812319a8e36082cbc28cf204c237be,per-structure with DFT labels,False
+results/lofo/F7/full/n200/seed2/eval/metrics.json,15153,113ae006b3f71eeeeae79aa460c13d8594f20b036101fcbf47f3d22d775053b7,config/aggregate,True
+results/lofo/F7/full/n200/seed2/logs/full_n200_s2_run-2.log,20019,d24c14c1009fc31dbc4cb543f77895125b147db383cdbfec1345ee0318368cbb,redundant mace log,False
+results/lofo/F7/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,29301,f332f50ed67b840feb2dc3d079627926c94c187fb5526903d65b402b0a14aa6e,redundant mace log,False
+results/lofo/F7/full/n200/seed2/results/full_n200_s2_run-2_train.txt,294041,9173f0c2d6d8c0d9622fc0f8d776561490479acb1ac8b7adf348f21b0cd180a2,other,False
+results/lofo/F7/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,393853,548f917c31fa68df475694c4ea567d555227f35b1609f97da1518ac4f71627d2,other,False
+results/lofo/F7/full/n200/seed2/run.json,1330,f7e6675c5ed0c496b5f9e82b4da7f4f1d5ed59e2ea4559786ebb7f2747cc07dc,config/aggregate,True
+results/lofo/F7/full/n200/seed2/train.log,21718,fa46cb2fc6846c3287e00cf10789f88cc38ef0f9a7389e6ad5845a08200a842f,config/aggregate,True
+results/lofo/F8/full/n1600/seed0/eval/frames.csv,277658,9155ba7d593f88eea24ca11a19f742f4b3082f95109f72229194819fff06bf66,per-structure with DFT labels,False
+results/lofo/F8/full/n1600/seed0/eval/metrics.json,15176,cf7d87b0be4b5180fecf9bfb5b351965c595e4964d5ea82657698396b56432fe,config/aggregate,True
+results/lofo/F8/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9165,8a01a00de4c10490353fd836802e2d1f42f23e47d0f90040b16cd1e371b6e26d,redundant mace log,False
+results/lofo/F8/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,17243,0c6c48227873cdcc86f04db202311f3c722ca00b493b7c40bc859a8117ace4be,redundant mace log,False
+results/lofo/F8/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,313746,0eff565c6710ee11fe48cdf9ceb8241db4ebceaf8e988bb5f05c552f8b00fcf4,other,False
+results/lofo/F8/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,405742,7e0e6bd58081828e148cd878618d2dac4d8fe6db16af1070675f3285eabcf16d,other,False
+results/lofo/F8/full/n1600/seed0/run.json,1339,894a8b7c692cbdc3c8eb4e6534666487a961c71f0b3eaa711d2dcdee4e206510,config/aggregate,True
+results/lofo/F8/full/n1600/seed0/train.log,10864,f9a76d521374b20aa06a96e033c97a0084c677cbbf1d82ad156b5dc063c875a8,config/aggregate,True
+results/lofo/F8/full/n1600/seed1/eval/frames.csv,277697,5b6f6f695a8a6b254adb9d391db617d01541460016c1e40acde2edd5a8bf2470,per-structure with DFT labels,False
+results/lofo/F8/full/n1600/seed1/eval/metrics.json,15158,245e462ec7105672b8ae78807ae7522ed2c34d53aa9b5674e560fe9ee21ab69d,config/aggregate,True
+results/lofo/F8/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9164,4da2782226444e13e23805bcb496098ed4183b25c8f76b8dfbe5cdec2bc7330f,redundant mace log,False
+results/lofo/F8/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,16929,060eaed2aa9334d1fbe9303fc261fca0d89acb85868a872a89ebf4e50e1f65a4,redundant mace log,False
+results/lofo/F8/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,313920,0371352851fa28bb6d6a6eb1afc763aabc4571085e3aec4aceff03f9670a93c6,other,False
+results/lofo/F8/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,406185,732214bcd79fe21cfeefce857c7f207b26d7d4d834c4cba8aa542c5367998126,other,False
+results/lofo/F8/full/n1600/seed1/run.json,1338,0e88c7ed43bf8d47c9232890d994b12fcbc12e18618d9c9685b1d0e318155f15,config/aggregate,True
+results/lofo/F8/full/n1600/seed1/train.log,10863,ac75f1a5c6bddff79884c127415ef8b88e4d8add82a2e9b14f400cbb36eb08ec,config/aggregate,True
+results/lofo/F8/full/n1600/seed2/eval/frames.csv,277449,466edba07a4ad63dcf34dba60ccb04b94616ef097eed465a5208d50adfca1ab3,per-structure with DFT labels,False
+results/lofo/F8/full/n1600/seed2/eval/metrics.json,15189,9d5a9eca4ec549c44290dfb73812cd2962a6a8d12da7a614c19a0d07fd45efc2,config/aggregate,True
+results/lofo/F8/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9175,7e854527701e5d489c1a04766937f4282f6ae2b3478b4f741c92488ce69778d9,redundant mace log,False
+results/lofo/F8/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,16627,498036020cd1abc5d701417ddbd0219a5b7cdd02501e3757f481aa11ec7d7abe,redundant mace log,False
+results/lofo/F8/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,314510,57250bbdf611bb711277763b8062b312c4278c52b7936d42b38a5209a549d82c,other,False
+results/lofo/F8/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,412169,74f4d62db615cd1418932e72d48e13577d6aad861a2be0ec4292bdfe9a55ec88,other,False
+results/lofo/F8/full/n1600/seed2/run.json,1338,bf4469ca14c384f59f982e829c459c24df262295de2adaa31491c24a59cff0fe,config/aggregate,True
+results/lofo/F8/full/n1600/seed2/train.log,10874,922961ac910e7b50741e1eee1e89eb3024e976a4b3f827abca15ae1915c653e4,config/aggregate,True
+results/lofo/F8/full/n200/seed0/eval/frames.csv,277432,094bd510ce02493b00e60bce6c3d3e27a493994e9f0b0ae22cb861be1c135434,per-structure with DFT labels,False
+results/lofo/F8/full/n200/seed0/eval/metrics.json,15144,342c688f9a21c38bf570035228ea3b0865b0b4c181495cb26df679e9e865bfb5,config/aggregate,True
+results/lofo/F8/full/n200/seed0/logs/full_n200_s0_run-0.log,19932,4a37b18c349c2e4570f333bd4d5bd043f376eeb0fa31a5cd270e26b63a8bc37d,redundant mace log,False
+results/lofo/F8/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,30143,59a20533762d721caf7c74b6f1e4caaf1007122251eeb87b4e4d50fa616fcaa7,redundant mace log,False
+results/lofo/F8/full/n200/seed0/results/full_n200_s0_run-0_train.txt,293422,ab9a9edb3c6e89440e90027db834c123fe522ec94836a960bfa82d071a7fe092,other,False
+results/lofo/F8/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,410683,972e8446397d232aa8208d000bd54f8e07b649a356594448253014bd5e84aa7a,other,False
+results/lofo/F8/full/n200/seed0/run.json,1331,16a114ef740ea19a345198aabd8ed16f2d951f23e39224114f95a392866abed4,config/aggregate,True
+results/lofo/F8/full/n200/seed0/train.log,21631,83b29df8acae6b9f720dbf94966de2e375467b9e086a72c63100ed87669f81a0,config/aggregate,True
+results/lofo/F8/full/n200/seed1/eval/frames.csv,277430,23f69cbab61ada14206a4feca850c76c38194aa7665ec4303ada082d0b7e8440,per-structure with DFT labels,False
+results/lofo/F8/full/n200/seed1/eval/metrics.json,15170,772f30973d7cffd5ff4f34cef1d7ef5e7924d81697185eb97c59300f8f9192a4,config/aggregate,True
+results/lofo/F8/full/n200/seed1/logs/full_n200_s1_run-1.log,16588,5338f64c9bfcc84e4ca3e6f20a1642fdcc7894c24374952b75263be7af04bdf8,redundant mace log,False
+results/lofo/F8/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,33330,6f5096a5884d9261765a4005c1988c889d6588c93e7aad4d67ccad105ac5e5aa,redundant mace log,False
+results/lofo/F8/full/n200/seed1/results/full_n200_s1_run-1_train.txt,293441,0e55cad7bd471fd31a8761b57311d17053923e7a0f0125ef02847efd0d8a4c18,other,False
+results/lofo/F8/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,396142,99f79e718339ce126e37b6935f07dd86714fd38cf05b877dc0d4228e149a56bf,other,False
+results/lofo/F8/full/n200/seed1/run.json,1331,ff05b5fa35c49a20cc32b1a038b2ba675435e009aeb7300f7be136b5a55f4e9a,config/aggregate,True
+results/lofo/F8/full/n200/seed1/train.log,18287,38baf8685944e46df264adefb9ec8ab1438e875a8de6a82a48c71758bedbca57,config/aggregate,True
+results/lofo/F8/full/n200/seed2/eval/frames.csv,277402,edea6cf1f6c8fdd948edc78658c5470ee3a5a82727dd569776524ceba8c236cf,per-structure with DFT labels,False
+results/lofo/F8/full/n200/seed2/eval/metrics.json,15181,f0cccdd4b5f29dbdf5d43c626ddc703dba759ded0b67234ac7bdff9c2e118892,config/aggregate,True
+results/lofo/F8/full/n200/seed2/logs/full_n200_s2_run-2.log,16499,b3f8e3fbbe017acea0ba46f551bb63615539a9b7dfb925f81152d0eab6faa3df,redundant mace log,False
+results/lofo/F8/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,30763,6e24213461269cb15e41f02de4ec148af286bcc9d7fde49a172bedd5e3796b8f,redundant mace log,False
+results/lofo/F8/full/n200/seed2/results/full_n200_s2_run-2_train.txt,293526,f58c901d9d5d95aebe906561416a4a95bc475ea9ed4cfcc7700d63340abe2cb5,other,False
+results/lofo/F8/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,400935,7ed16d4b54c7aa06d26db70cc537fc2a01f7de886a2c3a482140fcbfd38b7628,other,False
+results/lofo/F8/full/n200/seed2/run.json,1330,78e81678fdeb7017e861668d6a39b7169ecc0bf3bc3e5ebcc11e5b973c692562,config/aggregate,True
+results/lofo/F8/full/n200/seed2/train.log,18198,9bda229a07eea24dc6dcbb57ec0758c394b76735353d3c9153dc7eb1d3f6571f,config/aggregate,True
+results/lofo/F9/full/n1600/seed0/eval/frames.csv,662848,79a8de2cfb7b6cd570e37858bb95903519d636492f9b31c3c681e7b95756fbd1,per-structure with DFT labels,False
+results/lofo/F9/full/n1600/seed0/eval/metrics.json,15173,9c5098a5e37da7c3375443e11270e08528939c6523da2e953608f680fc38ae57,config/aggregate,True
+results/lofo/F9/full/n1600/seed0/logs/full_n1600_s0_run-0.log,9164,07c0bd277183ef9c46916412128130a51519b897e745f356c2db3e3378f27c92,redundant mace log,False
+results/lofo/F9/full/n1600/seed0/logs/full_n1600_s0_run-0_debug.log,16929,e0b332ad791391fbac7bae509c82b00ee9f07a69ea78551de075357f53942887,redundant mace log,False
+results/lofo/F9/full/n1600/seed0/results/full_n1600_s0_run-0_train.txt,314900,f8ba3462c728124e3783f9a477f1887377e3322163dc86b3c267613d27d3c530,other,False
+results/lofo/F9/full/n1600/seed0/results/full_n1600_s0_run-0_train_Default_stage_one.png,404423,9d19598cd89cc5e1f7df339984c27e32b69284c25677222d75def23402234adf,other,False
+results/lofo/F9/full/n1600/seed0/run.json,1338,18a4f421439845a0b6a6accd4e66030ae793f45af8425ed34e93f654ba94a3d5,config/aggregate,True
+results/lofo/F9/full/n1600/seed0/train.log,10863,490b43c1415025ab2c34fc66d86cedec6ed0ba0cfdfdfc35a7677742c13beb4e,config/aggregate,True
+results/lofo/F9/full/n1600/seed1/eval/frames.csv,662657,1548da45ae303a18ae35a7b55a61aac794cbd1f2af50cce49d54de641d495170,per-structure with DFT labels,False
+results/lofo/F9/full/n1600/seed1/eval/metrics.json,15132,c30ba04d4ef71f37bd10118386a42e3899592cd59181ad3499ef36f6e8fbc874,config/aggregate,True
+results/lofo/F9/full/n1600/seed1/logs/full_n1600_s1_run-1.log,9165,4950657430ab95271e9c409970dfc65b316e44a16d76ec83b0232226586708ba,redundant mace log,False
+results/lofo/F9/full/n1600/seed1/logs/full_n1600_s1_run-1_debug.log,18495,c8151bb96ddf6d9229264c3faad25059c60d13c261be03948f3a40fb72342c5a,redundant mace log,False
+results/lofo/F9/full/n1600/seed1/results/full_n1600_s1_run-1_train.txt,314329,f9f3d4d0c69fd6fcb286e4f9c49489c589d7877f1f9a7f2d8af325b1040f49d8,other,False
+results/lofo/F9/full/n1600/seed1/results/full_n1600_s1_run-1_train_Default_stage_one.png,343591,99e3177101b2220a00be3d9efe6d2d06d8a6efd08b6667622e89c87d5db76e95,other,False
+results/lofo/F9/full/n1600/seed1/run.json,1338,ef351c3fc06d4d58cf90f8d7aa18b0b3ce91b9ebca85912890062e31a9cef0ce,config/aggregate,True
+results/lofo/F9/full/n1600/seed1/train.log,10864,05036ca5a8a011d9ff16cb9a008b3e77fa5418f918396cd7d2d169a940675818,config/aggregate,True
+results/lofo/F9/full/n1600/seed2/eval/frames.csv,662480,902cd6cbc4fa82c938aeddf12508e22c6a8c3981d87e0a17fdd0c218e5e01366,per-structure with DFT labels,False
+results/lofo/F9/full/n1600/seed2/eval/metrics.json,15196,82445f4ad7806eddb8d052bfbc4bae99fd3839ea3d90a69510e1a284a03dd4a2,config/aggregate,True
+results/lofo/F9/full/n1600/seed2/logs/full_n1600_s2_run-2.log,9165,463265bac52f8da48762c9a06aa9792a8065cd4112c5ee8e19e72ed415f5fd59,redundant mace log,False
+results/lofo/F9/full/n1600/seed2/logs/full_n1600_s2_run-2_debug.log,17556,0573fcd6cef9c5f7fcd4fe4c189fc320d68b531232c8f6368e84ee488ee7ebb4,redundant mace log,False
+results/lofo/F9/full/n1600/seed2/results/full_n1600_s2_run-2_train.txt,314570,55649ee01ac3717e56997f875f6a2482b8d710960216180a083884dcff77df11,other,False
+results/lofo/F9/full/n1600/seed2/results/full_n1600_s2_run-2_train_Default_stage_one.png,336665,8ef058a417929e8544c24a14412e9fe5690d39f3155b78b0ec277f05ee983a34,other,False
+results/lofo/F9/full/n1600/seed2/run.json,1338,56757a425f694aad9a6a8feaa282c11b62a02712acb8c4c3a2bb3b89e1cb628a,config/aggregate,True
+results/lofo/F9/full/n1600/seed2/train.log,10864,55382943c3a12f979c942ca50864f6496f06fad4780ac133090db3154a1e21a8,config/aggregate,True
+results/lofo/F9/full/n200/seed0/eval/frames.csv,662712,17be7416053183d38038fb363ef3a39d1a8bdc07e11f80b18b475ebabce65f21,per-structure with DFT labels,False
+results/lofo/F9/full/n200/seed0/eval/metrics.json,15190,02da691bb4da0d24f1f63f10ad031a54c4eeafc75e51f68367c2cb01f263e8c0,config/aggregate,True
+results/lofo/F9/full/n200/seed0/logs/full_n200_s0_run-0.log,18347,31ba03fae69be759c5d14e06e4f1f83d1236cb3f165a71f87afcebc64dfbb86f,redundant mace log,False
+results/lofo/F9/full/n200/seed0/logs/full_n200_s0_run-0_debug.log,28877,1e82aa88d8ea48eabb1d0378acd3ab85c711db2c174e088f54c9a025001c865d,redundant mace log,False
+results/lofo/F9/full/n200/seed0/results/full_n200_s0_run-0_train.txt,294025,de230db1f0009e8add00cb5ccaa54f13dec97f7691197ee44337d262294a8824,other,False
+results/lofo/F9/full/n200/seed0/results/full_n200_s0_run-0_train_Default_stage_one.png,444476,19226741eac03f7c1d24ebda95f8447f0a9cf1fa9e42cb1ee2a5c9f4ea190e94,other,False
+results/lofo/F9/full/n200/seed0/run.json,1330,a057c79e82be8c0a12803a2c0097a89b1f880b016bd7ae87bb898d4759bde708,config/aggregate,True
+results/lofo/F9/full/n200/seed0/train.log,20046,c40a2af529af6ba71acd67d32e765fc0d70a6e326226b065ad35798862294c78,config/aggregate,True
+results/lofo/F9/full/n200/seed1/eval/frames.csv,663041,e05c7781500c77391804f2baf12d6360335b264c029af012304d3c429c815a5f,per-structure with DFT labels,False
+results/lofo/F9/full/n200/seed1/eval/metrics.json,15162,61c3389cde8d6f547a59ad86eac515b2433faf7a661673ec7ae314f8d6cc6224,config/aggregate,True
+results/lofo/F9/full/n200/seed1/logs/full_n200_s1_run-1.log,16851,6f88167bd9abe2824f1e4556a7c59eecc38b00aef9307ae8a5e2b429ca94ab47,redundant mace log,False
+results/lofo/F9/full/n200/seed1/logs/full_n200_s1_run-1_debug.log,32351,1239f7b73f2ea4b5d941fdff628ac1a03fa7886d602358db8b1f60fe4da1f2a6,redundant mace log,False
+results/lofo/F9/full/n200/seed1/results/full_n200_s1_run-1_train.txt,295048,d92b290069d725b767699a9662ff96bbf8ab5bc596f7cc927478cf9f682b33cb,other,False
+results/lofo/F9/full/n200/seed1/results/full_n200_s1_run-1_train_Default_stage_one.png,424798,1f811e44c25dffe6e16258daf2e13cd1e037c55369b543f24226741d53629dee,other,False
+results/lofo/F9/full/n200/seed1/run.json,1330,b47f38c81f5542f70d1f9ea1f2f9b38de0af9f3165a6ccd805a32d397d7c0bd3,config/aggregate,True
+results/lofo/F9/full/n200/seed1/train.log,18550,d067034148c6596f8a13ee10700d24173e1ccc63b569001f60e32b32fa3c0479,config/aggregate,True
+results/lofo/F9/full/n200/seed2/eval/frames.csv,662632,34917fc206294581bb8d23e64c5421f52ff25c010e2cd662741a38e15e41f94e,per-structure with DFT labels,False
+results/lofo/F9/full/n200/seed2/eval/metrics.json,15170,c36fc1336834b55b5a45faa1227acb85f8bbf85645dc9c37ae210740348b45fe,config/aggregate,True
+results/lofo/F9/full/n200/seed2/logs/full_n200_s2_run-2.log,16324,cd40fda2a40c2190ec1e0a2d711c664147207d23ad50503dfabbb1adfa463399,redundant mace log,False
+results/lofo/F9/full/n200/seed2/logs/full_n200_s2_run-2_debug.log,34932,186d5a25f99510e7e62dda04bb576bf74b163719afff1c6c1e8b1d959e9d9bd7,redundant mace log,False
+results/lofo/F9/full/n200/seed2/results/full_n200_s2_run-2_train.txt,294815,f041ed3eee73d43d5ad7e4286e10c1dee7ac53af994eb85284bb1ccd7356865e,other,False
+results/lofo/F9/full/n200/seed2/results/full_n200_s2_run-2_train_Default_stage_one.png,397217,9466773102f6bc72066b5bd71c4fa1ee661200d26f1db0ac875bdf243f36cf48,other,False
+results/lofo/F9/full/n200/seed2/run.json,1331,fafd43ffff6c8d1b2f174466a22814ed333ad53aa15484d557f76a60cadebd7f,config/aggregate,True
+results/lofo/F9/full/n200/seed2/train.log,18023,e4aa1eb148e3056ea67f8a3e58a1847bb5c18044ccc606c3343bf48bc9abc434,config/aggregate,True
+results/reactions_lofo/F1/full_n1600_s0/predictions.json,80301,ec1637ad9f58df6817dc8ea3849f6091f5d982914fc090ba759c2f35688aca45,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s0/reactions.csv,4100,9c44cacd5cd748b003acdc528e2779138da4757ee6b891123d8b86e7f52eac85,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s0/run.json,1086,7d88ac2875ef7a1d2803d5bba91dc0623888f3f0a123fe7ee77c85ef206fb4f4,config/aggregate,True
+results/reactions_lofo/F1/full_n1600_s0/structures.csv,12588,a622f8f2cbf28ca5ad1891edcf7a2c4d8984f962ca69fbdf4b64d4ed0717e56d,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s1/predictions.json,80127,8722244e67b097f4ab61d270f7570bf4aa72e006504f3e591285edf46bff5edf,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s1/reactions.csv,4101,e257b2f1534f20d2e5683fea1caeeca3f4eb9320bb2105f1dc1c1504c77c4e63,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s1/run.json,1087,d6fde432217edc37197b4bb31027cec5a5aeb594b3204a78d9e4bf9c489190e4,config/aggregate,True
+results/reactions_lofo/F1/full_n1600_s1/structures.csv,12588,2fb14931bf553538aecc648d5929f11f475442d3d2b4e9b6093513b4c0fb4647,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s2/predictions.json,79925,13fa7cb2dbb36f7c38000d768a961b20812065c6b8c0c761f8db8aed30968f45,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s2/reactions.csv,4099,b7e96c63c19232150e7f59fdc595473bd254697ae34a49a51e63893f31573498,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n1600_s2/run.json,1086,e1f359c46facb5f9657a34508e72958d566975af3f98d779bf94b11a81137b17,config/aggregate,True
+results/reactions_lofo/F1/full_n1600_s2/structures.csv,12584,5cf4268137d32d792b7cf69fe0dc46e3ca371bdac85e3b79255e26357e0d2844,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s0/predictions.json,79673,c7c508f91c02551fed7bb8e235d13686c699907f14195926133418df6cebc84c,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s0/reactions.csv,4099,0d4a13e39f48d61127301b0025391326acfb8af60e90ddcb74b2e7c49aee7b0a,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s0/run.json,1082,a75a011b60596ff05e80463cd133bdb684c7c45b6969f43594b4cd7d52e7b5f9,config/aggregate,True
+results/reactions_lofo/F1/full_n200_s0/structures.csv,12567,caebcd96ba21096a32e679aecde348d1497b8b6ac2625dfa5b90f8e745394508,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s1/predictions.json,80138,cda2a8fddcb41ab8969a30601925fd54862d09557921cf813b1ce9ede6caf5a7,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s1/reactions.csv,4099,c39270e818ac5ca2ac64f265f7044cfd4640ed97a5853d6734aad2c18580f5a3,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s1/run.json,1084,f9e070ed7028672a0774bd80a57863e2a3e6788013b4e6779c3ab4f537cdf196,config/aggregate,True
+results/reactions_lofo/F1/full_n200_s1/structures.csv,12613,5c7230baf047c9bfddc6002aae9af804326e763e56a548a3ad2aacb8b925e6fe,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s2/predictions.json,80118,363d3cffe36d7bd01269ad6b77cb93a57d61820b37d5d8d2add317c381589249,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s2/reactions.csv,4093,606aa74aae94174a1bd4c67d35d4b62093c1dad0412cf990947914c2ec4138af,per-structure with DFT labels,False
+results/reactions_lofo/F1/full_n200_s2/run.json,1085,1b238cb9ffd1b4a1a7da004fedd1ceb40c81151e007442a89396a0f551acd8e9,config/aggregate,True
+results/reactions_lofo/F1/full_n200_s2/structures.csv,12616,0d54d93732141ec2a69e20a644d407cd931e107d4b40de5b534ad6d3d2a57a9f,per-structure with DFT labels,False
+results/reactions_lofo/F1/summary.csv,1576,c54ad4190e4a628da05306f356766cab0b4c608c15e7da473d8a8de757eb8ebf,config/aggregate,True
+results/reactions_lofo/F1/zeroshot/predictions.json,79566,cf0ea106fee05847d0d6de71490f17c6b0c3da7512e377ae35a41b0318910b1f,per-structure with DFT labels,False
+results/reactions_lofo/F1/zeroshot/reactions.csv,4096,6a5e755a904881fe6aa37bcead7c9d8463ec0f824c28d0a87c4e32f6b312365e,per-structure with DFT labels,False
+results/reactions_lofo/F1/zeroshot/run.json,1080,0203e005fe7cb9303db3df454e186934e731c1ba97cce6ba62d43ee3ccfe0896,config/aggregate,True
+results/reactions_lofo/F1/zeroshot/structures.csv,12528,78fbf0df2b7f0123a5d489b51b3e0c1cf375fc5247e11cce2f5f780ba8cff0d1,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s0/predictions.json,80180,4ed18d68e84fecb9d215ed879af44721e40408b20a3c334bc7a26217d556fc9b,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s0/reactions.csv,4102,45fceb24dcbcda75ef3b9ac31cb85fb7e3bce7743c598ada699fa0e06d12c712,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s0/run.json,1087,3c8153eaf23ceca7c40469f5a0830cc87e103bb09e9da9fee4c7e650285fbd76,config/aggregate,True
+results/reactions_lofo/F10/full_n1600_s0/structures.csv,12622,997d6566ed79d1b596ae480e0025454115b5fdb23a0feb6f4a1337a6cba88c2f,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s1/predictions.json,80080,7328a51f10e58a690546932aaac9df5bf73828f467ca7fb81186d58abb6b4505,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s1/reactions.csv,4101,35caab6e1c192cd6cbf4a901c920975388e932c57725c4ec01b0634f79bdb260,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s1/run.json,1087,4f1df3a39045ace19e098e4fa9da1cb95028933e587109dbbd7834abd4c78653,config/aggregate,True
+results/reactions_lofo/F10/full_n1600_s1/structures.csv,12621,5d635fb17a69c0a61b16c9885611dc18efdccfcbb359d2fde27188b17210e0d0,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s2/predictions.json,80221,2d6f64b6d36c1223d0feef9e090b32d9522225e4783ae6d53034af4d96c8badb,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s2/reactions.csv,4104,d6fe3bb0d429d864c5aa0bcfb5be6b970758195c49640003257eb5da6d5ee7f0,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n1600_s2/run.json,1088,358378e742fef53d9292c5c0d7253e660da94b3f972808ab6031d5c0efab918c,config/aggregate,True
+results/reactions_lofo/F10/full_n1600_s2/structures.csv,12627,03b870a5825973dafff29664c0cb8eb4cf79f82b3478b6d7845cc101a054d538,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s0/predictions.json,80020,4740e598f92355ca52d013db6940d3df273122ff84e833ba5a67c4a9122bd539,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s0/reactions.csv,4095,16fa2362bd8e6fcb58e310a4a5f371a482f11698c1746dd0983931a60fc85dd8,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s0/run.json,1084,c8349d39c2d72ffad96beaaa82c9cf89030dae4632e31753d733fbc70b56255e,config/aggregate,True
+results/reactions_lofo/F10/full_n200_s0/structures.csv,12617,4af61bce7e52c20fdcd6b4479f89125586081c1c68c995d9613ae3989fa405dd,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s1/predictions.json,80129,c3671fa0ce6593395849216c8957f482a1a8498e80a5c5ef2541fb0ed74745ab,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s1/reactions.csv,4098,b7d0507a8322240632966cb8e7781d9dfc6d70cee87f901300295ec117456be8,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s1/run.json,1084,bc53c959d87716315e860bc3af3c83fcb062943f5b24c544339f3a8848bc3eee,config/aggregate,True
+results/reactions_lofo/F10/full_n200_s1/structures.csv,12594,3ef1452271633e5d5bb9086b200b56d971db58c28bc0f66b53a90d7ef174dfb7,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s2/predictions.json,79988,3e5dc52228051dc7057ec6777b71bae9dad6e91586b1bfce0b8a3d891fd44b18,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s2/reactions.csv,4096,b0f3875895bd104133673272b75d87abd5bb50392bb263d45f53b1a8c8b29d0a,per-structure with DFT labels,False
+results/reactions_lofo/F10/full_n200_s2/run.json,1083,51ee3e7f4aaae08adbb5c7c7a9981678df3ee6363265e3731e04de2928b8bc84,config/aggregate,True
+results/reactions_lofo/F10/full_n200_s2/structures.csv,12596,85926a5e1f8395d77ea654feffef8acc0ae73c9f0d382440cf1925a0167f4624,per-structure with DFT labels,False
+results/reactions_lofo/F10/summary.csv,1537,e12f3b4441d0eb9fcb1566bd76339ff41810fc33f9303c20dda1c0a3aa229147,config/aggregate,True
+results/reactions_lofo/F10/zeroshot/predictions.json,79669,2498262868f4912ba3679c65709d9b8a594aca9aa7d2b38cb9f0461dda99d50a,per-structure with DFT labels,False
+results/reactions_lofo/F10/zeroshot/reactions.csv,4103,3817d638d0f550fa38eee5ab7fca71d060cd0100d8745daa13031e7877a80e89,per-structure with DFT labels,False
+results/reactions_lofo/F10/zeroshot/run.json,1080,83e5d07deb15433bbdad715ae52594909e0e7704bf6b74f6322b4ed31c06c6ee,config/aggregate,True
+results/reactions_lofo/F10/zeroshot/structures.csv,12549,863bbe5c62f381f61789761d9af02f3d9a53f1dca3d298c519a503b9f2a573d9,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s0/predictions.json,80094,61da5cebbe34a88577d92970a71bfb0d8cac468b771cb1d7f428180d18bb8d8f,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s0/reactions.csv,4112,ee7f751992396ed94de2ce6752b21a178ec7d7f3349b4f2bb2dd0f5ae4ed2623,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s0/run.json,1087,73cec6dac73cf464c6f986b63fff6853be4ba61e942c52526bec65c24247551f,config/aggregate,True
+results/reactions_lofo/F5/full_n1600_s0/structures.csv,12591,95e2e47ffab00be6e7ddd09ba7b78d262ec0f5e916e1cb0ff0e046ab34a745a5,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s1/predictions.json,80303,2985c730339e0ddbd67f22b43deb07342cce44b4890198cd0e1f41ddf3c8aa13,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s1/reactions.csv,4098,be4d993d0c6db463dc1f33b5fad35fece61ac9e8531b52f2ebaeb9067b678630,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s1/run.json,1086,b21481201680c1488b41b27b6431fcc910c593babc57a26056b4f47ea664c257,config/aggregate,True
+results/reactions_lofo/F5/full_n1600_s1/structures.csv,12625,5ed1159d8a8b0f94005c69e45127424d7f5022df3b3ee88364ab218a491f1582,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s2/predictions.json,80282,223e7a0920e899651941c7b9dd80d89012b3ef819a0d26f2913ecc3b2c0069c9,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s2/reactions.csv,4106,f4c8bfe17a6faa1c9d67985263311a1487e074b2799a38c2501595d67eba55f9,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n1600_s2/run.json,1086,232a4b94deed80900f722b94435b612346f9211e7bc51218fdd85ac8fe5b20eb,config/aggregate,True
+results/reactions_lofo/F5/full_n1600_s2/structures.csv,12628,0fc576ed2f97341a4d880dfd906ad4311cf59898f5e72c175f28b1e82becfb85,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s0/predictions.json,80045,11866bbc6dd4ac9bda13d0acd15281f09c577a09f6c7ec157b7634ff7d848b62,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s0/reactions.csv,4095,e817efbea3c403152296a0740c6210351d8e7c1cc34f49e4d220113bf949037c,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s0/run.json,1083,c72f455f24a804db3109a0b8d3f77a7bcb32172c6b0e785135515dc2cdc664ac,config/aggregate,True
+results/reactions_lofo/F5/full_n200_s0/structures.csv,12603,831aaab61e452da822febdb160b6806e674190265b31e02713fc4dc6c6a1c99c,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s1/predictions.json,79998,a2eab179f71755b54c4b1526da5b4cb56cb620fc53edf31016b00c4fc5c6f4f4,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s1/reactions.csv,4096,feabe03afbdf1f5e879fe6a34e0b6e0b4b2004a0cf7053cc64b22a7e8ce89997,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s1/run.json,1085,ea3bc8d57839dd6c790d7cd2760e5322cf1458cab3f052f48a8379e9f438b9fd,config/aggregate,True
+results/reactions_lofo/F5/full_n200_s1/structures.csv,12616,9c8ac9bfb99929850bf91da02634aa5219aa2263ead5ac25cbea513878e407c9,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s2/predictions.json,79961,c0cce613346d84aaa6e0916b752efde7c8f396cb5719e25e5fff1f784bc0a4a3,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s2/reactions.csv,4098,681637c0ee51ba3c539de53d24894ae4e2000a6b4cf26f972b546cf780bcb3b0,per-structure with DFT labels,False
+results/reactions_lofo/F5/full_n200_s2/run.json,1085,412922cb8428cdbdeb9e08ea8db6759d0208eabc031e876fcd456d10a796a403,config/aggregate,True
+results/reactions_lofo/F5/full_n200_s2/structures.csv,12600,14160ee63f6e1c3769afae89b49722044cb91d64ddb7b9bc6b3cb143e7c55554,per-structure with DFT labels,False
+results/reactions_lofo/F5/summary.csv,1724,ec2c955e1a67b77a6168ed721876cfd43086c8d14357dffe4b29d51d82116a49,config/aggregate,True
+results/reactions_lofo/F5/zeroshot/predictions.json,79565,22c539541c6b74a1f0e10210a3392a2c65ccd2a7ca5053bc31afdc43ed3c22e2,per-structure with DFT labels,False
+results/reactions_lofo/F5/zeroshot/reactions.csv,4096,8399a2d780c6db0111061b6daec87b01780526d151a0a29b12f61e847786f058,per-structure with DFT labels,False
+results/reactions_lofo/F5/zeroshot/run.json,1081,84bd86099eab532571929707913f3df82903f7fdcb2b7d32c3556776f0cd4c78,config/aggregate,True
+results/reactions_lofo/F5/zeroshot/structures.csv,12541,e353caac3a2a711a6bb49c22a859ac7093e6e8f55820cc5f591dc41723870781,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s0/predictions.json,80316,fa79a890c70bee8dcb4528ac768789e93e517d69c8e0de30fe2db9767af7e29b,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s0/reactions.csv,4096,b78fae60aaafdba5085aca462e182f20d6cae2ce001a66e978bcc4896e6b8b0c,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s0/run.json,1087,6735321699f61da8b569d05566a4363ab7c2cc59878a072dd28e84374cf1590a,config/aggregate,True
+results/reactions_lofo/F7/full_n1600_s0/structures.csv,12604,4c5615a9e927ea23da231d6484bb9420aeb69da1af3c858210688fed774155c8,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s1/predictions.json,80315,2069272f575772149459de14c6bcdeff0fae96efec293b6fd70ec73740306522,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s1/reactions.csv,4093,cf54576039550d7c96a794b91692abf8b11fd66d1fe605f38b0453a5eda36d69,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s1/run.json,1087,7243b492020edb91ba988f906303a3954a30f64a59c74db374dbe9b6d8233798,config/aggregate,True
+results/reactions_lofo/F7/full_n1600_s1/structures.csv,12607,32655df8111f60a7b0fee42e546b30ea99433e830c84fe45d1d7b37de137992d,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s2/predictions.json,80182,29fff3b23886ca2ef2bf7b0fecb48f68d8b700d3a1a2f7e4d6ac936fe1669be8,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s2/reactions.csv,4101,9103a9d9fadd149fd835ae084c20c1abd500c743eadc30955efc103b23043412,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n1600_s2/run.json,1086,ae636f80fa62cd1d2a03863ffd423ceaa5b8c0b1b34b82642c7e0f5fce47188c,config/aggregate,True
+results/reactions_lofo/F7/full_n1600_s2/structures.csv,12610,c5acfeee4e488dbb5c73180c427af595b2a5928f5558f72420258f09dbd2f624,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s0/predictions.json,79594,9455aba3318c7281c1bde74e4ef6718a85fe3661dacbdb4a6d71939ffee0a830,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s0/reactions.csv,4089,5b69d04c10cbe7509465847e80d9da22bf0c1747f50ebda6e17eb137e75ad2dd,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s0/run.json,1084,dff9a5aa372d54eac98c679c4b4fb536aaa909fb311869257ba7a54f7f34b3a5,config/aggregate,True
+results/reactions_lofo/F7/full_n200_s0/structures.csv,12525,a3830ca5210c7ce30ec9d9e7b9af83c62bd67bb4b782cb9ce913d70faced0f66,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s1/predictions.json,80034,229fdf158dd24b79bfb1e7eb5dbc270d2027910fc4a6fd7c510b8937759d0398,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s1/reactions.csv,4095,cc08c2606efd30cf6aa58d7e3ab4350b057bae2ac16be5b66a522717644e8046,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s1/run.json,1080,3b164d03187e3e680d19ef4bdffeb18235cf747080109299e205a38a1a702870,config/aggregate,True
+results/reactions_lofo/F7/full_n200_s1/structures.csv,12614,67f9e4918f61da625e119930ce776b5efc3c56210fdb8a9fa3e700b9155407f5,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s2/predictions.json,79843,e80a054c3ac6517d4b92432b5512d7315ea7360cb51543392994b8c8d33a1a5c,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s2/reactions.csv,4096,ce1197443a363966749cf074bb4d4a6a3efc30d8ed1aa882ed8d20f246bf6254,per-structure with DFT labels,False
+results/reactions_lofo/F7/full_n200_s2/run.json,1085,020b007aeaea3081de9027f61b7c14bd69bf9a9d5b6380b96685d8549b0a1df0,config/aggregate,True
+results/reactions_lofo/F7/full_n200_s2/structures.csv,12598,e50b5d722b6acc55b08e7f8482168a25826acc09913eba65247db9ae2acfe1e2,per-structure with DFT labels,False
+results/reactions_lofo/F7/summary.csv,1547,1c377d028285d35f9da9ab7a51892496216f2d59c4697af724ead8b60ee91315,config/aggregate,True
+results/reactions_lofo/F7/zeroshot/predictions.json,79500,9b79b6e628b8b94e4aceb4d7818682d156959644b603c68f60d17a6b4c176905,per-structure with DFT labels,False
+results/reactions_lofo/F7/zeroshot/reactions.csv,4094,3575bd8a163143a19c91d244e34bff8e4dc4fecfc85aa44ed8ca89e6cbba420e,per-structure with DFT labels,False
+results/reactions_lofo/F7/zeroshot/run.json,1082,74a3e9212ebb80b9a061179df93efe0f194c902feee6806d17070f6c20d92aa8,config/aggregate,True
+results/reactions_lofo/F7/zeroshot/structures.csv,12535,965b3642bf62ae56e974837ec02c9766798313cc5d0a20abf371324874effcec,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s0/predictions.json,80160,baf11a21ab893e2cc912f7304415f9089df3aba00121dbbd0cd8572a9e10fa90,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s0/reactions.csv,4092,0c6ba10a7ac5830d4fe13bb597917062a54b48283352583ab63ac6530cb6a177,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s0/run.json,1086,f58418ed45db9a54549433352f384d1de523b8e67c848816a7ffc784e94f0a6a,config/aggregate,True
+results/reactions_lofo/F8/full_n1600_s0/structures.csv,12585,90c76f81f26f8820484e77aaa9e25666cfc0cf536f6d8eff1a0f5bc21d990a59,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s1/predictions.json,80150,87b306ecf5f60664c5d97328799b9900a8840727f4eadc500119f0ca7c9c5f41,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s1/reactions.csv,4110,9b43f2268009a8eb54744dc4c2a6f114e300fb2ee7e71c77c2247caf593bed15,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s1/run.json,1085,5753bcab5bf603c16531706ab2b9b11ec81db1f36ba9d5c840d0f2df4de6b542,config/aggregate,True
+results/reactions_lofo/F8/full_n1600_s1/structures.csv,12586,cd9d8842a3695e8c20c94d51f44a0ab6d574c0ae1de6698ffe443d545f067b6a,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s2/predictions.json,80060,72fbf20ae76c1596f5341074b11f1cb296d797358a30e24062f9b62e7785235e,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s2/reactions.csv,4106,47f30df3c0ed050d254b07ab98ab76e607d0737f3432325cfbe9e92356078330,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n1600_s2/run.json,1085,f30bcd02e2aab3595c9e33614640f20ab3e1cd01ee004fc458aa0146e85aa5ab,config/aggregate,True
+results/reactions_lofo/F8/full_n1600_s2/structures.csv,12604,c65b201d591a3c50d07c20887ebef8264f098721da605211730b27a0e60fe69f,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s0/predictions.json,79784,019be5524e169624b78bd87e74ad87e47789bbd1347fb5406cb14d4284fb19fb,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s0/reactions.csv,4092,4b08dbc50f4a93a75ba309a08cbd9b6229f0a94604ada095486190d46a0dde2b,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s0/run.json,1084,4be4ffe2a656b295db62069a84ebdd0406649dd310c8a178d715693eed78dde1,config/aggregate,True
+results/reactions_lofo/F8/full_n200_s0/structures.csv,12578,93d7ccfe2e12f0ecd69ccdcd1540f105f717bbb52c5d5afd37d2939f821133cd,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s1/predictions.json,80066,e7e488fd68051ec28a59376c6146e6f5fcb24fff9ee82c7f820bcab98c825966,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s1/reactions.csv,4098,3931f5368aada987daec1e2d022674ce380307ea89ba5d6ac78275994832a91a,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s1/run.json,1083,b0b26a08ac2c6b5984d877d7708436f3f25b5f48cd40de8c08a3d02ad2266eae,config/aggregate,True
+results/reactions_lofo/F8/full_n200_s1/structures.csv,12597,7ea7249ef432649eb7b326099df91e8e1dfa621115a70306909ff3e6f3774a43,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s2/predictions.json,79894,514034fd1e2b743ebcfd20a792ee0f3e8404a6d07edcdcb3b2f70aacd4ca6eca,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s2/reactions.csv,4099,6c8609bcc519f8c02fc00c7e7e6ee4fb6f0b7084ab12626158307926bf59614b,per-structure with DFT labels,False
+results/reactions_lofo/F8/full_n200_s2/run.json,1083,a766adf4184839fdea01cb0393b139dede9c255d90084dc03d91ab677ce3ebd4,config/aggregate,True
+results/reactions_lofo/F8/full_n200_s2/structures.csv,12562,24c547d8a64b875e0b2509fbabe2d248c3d16dbb379b706e3f69f80b40e08b7a,per-structure with DFT labels,False
+results/reactions_lofo/F8/summary.csv,1598,3873e8e582009bd274a93de909e670196e8c2d1e20664d22af02b1c555b5a12d,config/aggregate,True
+results/reactions_lofo/F8/zeroshot/predictions.json,79548,bb36e5c990c164b362aea9467122fc3a4d93eaafc32d77dc6fea53c4bed72d01,per-structure with DFT labels,False
+results/reactions_lofo/F8/zeroshot/reactions.csv,4097,1983bf6c86d35eb1be049657a4ab01ed44a4f37c5c8e539f0cac88fe023dd086,per-structure with DFT labels,False
+results/reactions_lofo/F8/zeroshot/run.json,1081,4aab2a644cea4a5937ac3462b9b2b41273ba808bc827f76c2273a264d63fdd1f,config/aggregate,True
+results/reactions_lofo/F8/zeroshot/structures.csv,12545,f48edb0ead77c470d8631a1dbbfb5f028345b674d6e31cd6387a206724185707,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s0/predictions.json,79753,ade177d105cddb643773233019584c764197c3c7be0c910cbdc4708302192538,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s0/reactions.csv,4101,8574197d4317ae3a053c1825dcfda4f0715a69b91103fbf0066ade0b788c33e6,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s0/run.json,1084,ef6a70fa39a3ffca22ccaa93aeefcaace47ad1b7a9edab2652324c992b302206,config/aggregate,True
+results/reactions_lofo/F9/full_n1600_s0/structures.csv,12558,49fa9b414ccaf8729b5f88ad1fe41ed343c6dc44e9ea2dc8f049a8c4e5280169,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s1/predictions.json,79841,a4b69c200a820fb324e014ea73fc20077dd1d830f391f98fa56e4ff02b70b18a,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s1/reactions.csv,4105,648a8dee8291aa812ca78d8e686604d734702f351eba0155c6b0716917cc043f,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s1/run.json,1086,0ee9af36eb93f4bcd2aa2859d277e643bfa3b1b1952537557ebd00f404d1ac7f,config/aggregate,True
+results/reactions_lofo/F9/full_n1600_s1/structures.csv,12571,a18dd7dc1e038196c5b6d22c58ccafbca155af9ee4da90cf5fb212d2f1269415,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s2/predictions.json,79791,5286c6d77bf0d0bda9a871ef830a5b4ed8c23b7566616f40aa4cabfb3ad4db0d,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s2/reactions.csv,4106,5c94ff1f78b7c8e79654cace2ade99c0801cbb28714c136cc2d91a563981d7da,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n1600_s2/run.json,1086,5dda48160621a57d658d35930a43d909f272a08eab993ce993b72e9ccfcbbd8f,config/aggregate,True
+results/reactions_lofo/F9/full_n1600_s2/structures.csv,12553,3d87b1820e2cb3c1ce457259f7049d6c4c798d8174ca6e748850e5acabb39ddd,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s0/predictions.json,79706,e64e1b5d0248f87afa9fcc76db9dade69751c568a790473c9e4374708a76069f,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s0/reactions.csv,4097,d179b683d6eb29393ab0a3222b5692535afe22277d9de06d5672329499631057,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s0/run.json,1085,c68008bdbd4ffb0deec8a99ad31568bd3e5c52281724d80fa7526c50075a00a5,config/aggregate,True
+results/reactions_lofo/F9/full_n200_s0/structures.csv,12570,fd7ecba777b8ca83d8912fb84edd34e7890d7bb3e900419b861313f13fd7b8cf,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s1/predictions.json,79852,9ca8884682375f4ba1e44cf6a276a3b2eb106063cfb1ebf371b68664b1fe6a4e,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s1/reactions.csv,4106,73163bf7311fdfa38c1dc1e611a792e177043b159ca3e6c58f4595e1b9b8b70f,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s1/run.json,1085,367bf24c20d7888b02a63f60fcb8910bf69991a37de06bec127800f63b8cbb15,config/aggregate,True
+results/reactions_lofo/F9/full_n200_s1/structures.csv,12564,e524a2734ec88a8db2e565d8a990c77695a2cb220c2a37b954f207dab3d3b190,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s2/predictions.json,79906,a61805a40d7bdff0f7b2c561df157fca3ce3ab249fec50b4fd72647e7c4fae3e,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s2/reactions.csv,4113,f77da0a965193c33248cbf36a9e36fac51902ba6435e84a18c9f9e04ceb38b52,per-structure with DFT labels,False
+results/reactions_lofo/F9/full_n200_s2/run.json,1084,463e5812a11f5e3cfc3d2cbbd766c26876b8667d9adabf30b84af2f41abb631f,config/aggregate,True
+results/reactions_lofo/F9/full_n200_s2/structures.csv,12586,9018b4c95483cf164978ace31e8b061f227982716bc990f656e526ec3e044822,per-structure with DFT labels,False
+results/reactions_lofo/F9/summary.csv,1610,a49992271d4c8422d9be9afc4f259ea900a107b1ef4c7926c2bd36aab146b1db,config/aggregate,True
+results/reactions_lofo/F9/zeroshot/predictions.json,79652,b48234196389f9131e99baaf748c044d7afa6a61e8530d44ccbec2ccd3639b5e,per-structure with DFT labels,False
+results/reactions_lofo/F9/zeroshot/reactions.csv,4099,c10c1a6ce4c9251ebe5a7a25fffd757adf8b75fd67d6e550c674ef14a5f3ea4c,per-structure with DFT labels,False
+results/reactions_lofo/F9/zeroshot/run.json,1082,34d6b7e376f9409d911c0ee09af13ec35c754c2f9ff69a08e6406ca0bb8d57ed,config/aggregate,True
+results/reactions_lofo/F9/zeroshot/structures.csv,12545,cfd14c0bd79441781b18fb91a01e6c0eb979191e39aa175c1bbab8c7d0f3d0cb,per-structure with DFT labels,False

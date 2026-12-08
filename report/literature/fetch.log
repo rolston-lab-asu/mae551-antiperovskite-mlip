@@ -1,0 +1,31 @@
+FAIL batatia2022mace https://doi.org/10.52202/068431-0830
+ok batzner2022nequip
+ok bartok2010gaussian
+FAIL unke2021machine https://doi.org/10.1021/acs.chemrev.0c01111
+FAIL kovacs2023evaluation https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0155322/18065016/044118_1_5.0155322.pdf
+FAIL batatia2025foundation https://doi.org/10.1063/5.0297006
+ok deng2023chgnet
+ok chen2022universal
+ok park2024scalable
+ok riebesell2025framework
+FAIL jain2013materials https://aip.scitation.org/doi/pdf/10.1063/1.4812323
+ok deng2025systematic
+ok radova2025finetuning
+FAIL kaur2025dataefficient https://pubs.rsc.org/en/content/articlepdf/2025/fd/d4fd00107a
+ok kim2025forgetting
+ok mohandas2026steels
+FAIL kirkpatrick2017overcoming https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101/
+FAIL smith2019approaching https://doi.org/10.1038/s41467-019-10827-4
+FAIL fang2017cluster https://www.pnas.org/content/pnas/114/42/11046.full.pdf
+FAIL wang2020hydroxyl https://pmc.ncbi.nlm.nih.gov/articles/PMC10949204/pdf/nihms-1918329.pdf
+ok yin2020synthesis
+FAIL meredig2018can https://pubs.rsc.org/en/content/articlepdf/2018/me/c8me00012c
+ok omee2024structure
+ok li2025probing
+ok frey2023neural
+ok focassio2025performance
+FAIL larsen2017atomic https://iopscience.iop.org/article/10.1088/1361-648X/aa680e/pdf
+ok yang2024mattersim
+ok neumann2024orb
+ok liu2025finetuning
+ok deng2024overcoming_arxiv
